@@ -1,0 +1,1253 @@
+{
+ "idweb": "26-111809",
+ "exemple_invente": false,
+ "annonce": {
+  "idweb": "26-111809",
+  "objet": "2619 - MAINTENANCE, EXTENSION ET MODERNISATION DU SYSTÈME DE VIDÉOPROTECTION DE LA COMMUNE DE BEZONS (95870)",
+  "acheteur": "COMMUNE DE BEZONS",
+  "departements": [
+   "95"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-11-19",
+  "date_limite": "2026-12-18T11:00:00",
+  "descripteurs": [
+   "Maintenance"
+  ],
+  "lots": [
+   {
+    "numero": "2619",
+    "intitule": "MAINTENANCE, EXTENSION ET MODERNISATION DU SYSTÈME DE VIDÉOPROTECTION DE LA COMMUNE DE BEZONS (95870)",
+    "montant_estime": null
+   }
+  ],
+  "lien_consultation": "https://marches.maximilien.fr/entreprise/consultation/950233?orgAcronyme=z6n",
+  "montant_estime": null,
+  "annonces_liees": []
+ },
+ "methode": "fixe",
+ "decision_attendue": "go",
+ "analyses": {
+  "fixe": {
+   "methode": "fixe",
+   "analyse": {
+    "idweb": "26-111809",
+    "decision": "a_verifier",
+    "decision_agent": "a_verifier",
+    "raisons": [
+     "Heure limite incohérente : l'annonce indique 18/12/2026 à 11:00, le RC (pages 1 et 9) indique 12h00. À confirmer sur Maximilien. En attendant, déposer avant 11:00.",
+     "Aucune condition de participation bloquante dans les pages lues : pas de qualification imposée, pas de chiffre d'affaires ni d'effectif minimum, pas de visite obligatoire. Les pages du CCTP reçues sont techniques. Le CCAP et l'avis de marché n'ont pas été fournis et pourraient contenir des exigences (assurances, insertion sociale).",
+     "Adéquation au profil : Volta Bièvre (25 salariés, CA 3,2 M€, Qualifelec CFA, vidéoprotection, département 95 couvert) correspond à l'objet. Le plafond de 300 000 € HT par an est dans sa fourchette de 40 k€ à 1,5 M€.",
+     "Points de vigilance : le marché demande un outil de ticketing/GMAO, de la télémaintenance, de la supervision et la compatibilité Genetec Security Center. Il inclut aussi du génie civil, de la fibre, de la radio et des travaux sur voirie (DICT, signalisation). Le profil ne mentionne ni Genetec ni le génie civil. Une cotraitance ou une sous-traitance est à envisager.",
+     "Marché non alloti, mono-attributaire, de 4 ans au plus. Des obligations d'insertion sociale (5 points) sont notées, mais leur détail est dans le CCAP, non fourni.",
+     "Aucune consigne parasite détectée dans les pages lues."
+    ],
+    "exigences": [
+     {
+      "texte": "Réponse électronique obligatoire via la plateforme Maximilien ; les plis papier sont éliminés d'office.",
+      "type": "administratif",
+      "eliminatoire": true,
+      "piece": "2619-RC-261117",
+      "page": 7,
+      "citation": "La réponse sous format électronique est obligatoire via la plateforme « Maximilien ».",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir les formulaires DC1 et DC2 ou le DUME.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2619-RC-261117",
+      "page": 6,
+      "citation": "Les formulaires DC1 et DC2 ou DUME.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir une déclaration sur l'honneur attestant l'absence de cas d'exclusion (art. L2141-1 à L2141-5 et L2141-7 à L2141-11 CCP).",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2619-RC-261117",
+      "page": 6,
+      "citation": "Une déclaration sur l'honneur pour justifier que le candidat n’entre dans aucun des cas mentionnés aux articles L2141-1 à L2141-5 et L2141-7 à L2141-11 du Code de la",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Le cas échéant, fournir la copie du jugement de redressement judiciaire autorisant la poursuite d'activité.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2619-RC-261117",
+      "page": 6,
+      "citation": "une copie du ou des jugements prononcés, si le candidat est en redressement judiciaire",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Le cas échéant, fournir les délégations de pouvoir des personnes habilitées à représenter le candidat ou chaque membre du groupement.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2619-RC-261117",
+      "page": 6,
+      "citation": "Le cas échéant, les délégations de pouvoir des personnes habilitées à représenter le candidat ou chaque membre du groupement.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir une liste des principales prestations réalisées au cours des trois dernières années (montant, date, destinataire).",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2619-RC-261117",
+      "page": 6,
+      "citation": "Présentation d’une liste des principales prestations réalisées au cours des trois dernières années, indiquant notamment le montant, la date et le destinataire public ou",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir une déclaration du chiffre d'affaires global (et du domaine d'activité) sur les trois derniers exercices disponibles (aucun minimum chiffré n'est fixé).",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2619-RC-261117",
+      "page": 6,
+      "citation": "Déclaration concernant le chiffre d'affaires global du candidat et, le cas échéant, le chiffre d'affaires du domaine d'activité faisant l'objet du marché public",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir une déclaration des effectifs moyens annuels et de l'importance du personnel d'encadrement sur les trois dernières années (aucun minimum chiffré n'est fixé).",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2619-RC-261117",
+      "page": 6,
+      "citation": "Une déclaration indiquant les effectifs moyens annuels du candidat et l'importance du personnel d'encadrement pendant les trois dernières années.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir l'Acte d'Engagement complété et ses annexes.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2619-RC-261117",
+      "page": 6,
+      "citation": "L’Acte d’Engagement (A.E) dûment complété et ses annexes",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir le Bordereau des Prix Unitaires complété.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2619-RC-261117",
+      "page": 6,
+      "citation": "Le Bordereau des Prix Unitaires (B.P.U.), dûment complété.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir le mémoire technique et les annexes sollicitées.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2619-RC-261117",
+      "page": 6,
+      "citation": "Le Mémoire Technique du titulaire et les annexes éventuelles sollicitées.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "En cas de recours aux capacités d'un autre opérateur, produire un engagement écrit de celui-ci.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2619-RC-261117",
+      "page": 7,
+      "citation": "En outre, pour justifier qu’il disposera des capacités de cet opérateur économique pour l’exécution du marché public, le candidat produit un engagement écrit de l’opérateur économique.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Justifier la compatibilité des caméras proposées avec Genetec Security Center (performances, licences, maintenance, garanties).",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "2619-RC-261117",
+      "page": 7,
+      "citation": "Le titulaire doit également justifier, dans son mémoire technique ou dans ses fiches produits, la compatibilité des caméras proposées avec Genetec Security Center",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir les CV des intervenants avec leurs références sur prestations similaires.",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "2619-RC-261117",
+      "page": 11,
+      "citation": "L’effectif mobilisé, en fournissant les CV de chacun des intervenants et en précisant les références de chacun d’entre eux sur des prestations similaires ;",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Offres valables 120 jours à compter de la date limite de réception.",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "2619-RC-261117",
+      "page": 4,
+      "citation": "Le délai de validité des offres est fixé à cent-vingt (120) jours à compter de la date limite de réception des offres.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Les variantes proposées à l'initiative du candidat ne sont pas autorisées.",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "2619-RC-261117",
+      "page": 4,
+      "citation": "Les propositions de variantes à l’initiative du candidat ne sont pas autorisées.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Interdiction de candidater à la fois seul et en groupement, ou dans plusieurs groupements.",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "2619-RC-261117",
+      "page": 4,
+      "citation": "le pouvoir adjudicateur interdit aux candidats de présenter leurs offres en agissant à la fois en qualité de candidats individuels et de membres d’un ou plusieurs groupements",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Mettre à disposition du maître d'ouvrage un outil d'administration et de suivi des demandes d'intervention de maintenance (tickets, GTI/GTR).",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "2619-CCTP-261117",
+      "page": 175,
+      "citation": "Le titulaire devra mettre à disposition du maître d’ouvrage un outil d’administration et de suivi des demandes d’intervention de maintenance.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Préavis écrit d'au moins huit jours au représentant de la ville avant chaque visite de maintenance préventive.",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "2619-CCTP-261117",
+      "page": 163,
+      "citation": "Sur la base de ce planning annuel, le titulaire est tenu d’avertir, par tous moyens, le représentant de la ville de Bezons, au minimum huit jours avant son intervention, du jour exact, de l’heure et du lieu de son passage.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Installations conformes à l'arrêté du 3 août 2007 sur les normes techniques des systèmes de vidéoprotection.",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "2619-CCTP-261117",
+      "page": 28,
+      "citation": "Les installations devront être conformes à l’arrêté du 3 août 2007 portant définition des normes techniques des systèmes de vidéosurveillance / vidéoprotection",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Sécurité et signalisation des chantiers à la charge du titulaire, comprises dans les prix unitaires de génie civil.",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "2619-CCTP-261117",
+      "page": 60,
+      "citation": "Les prestations liées à la sécurité des chantiers sont à la charge du titulaire et sont comprises dans les prix unitaires de génie civil.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     }
+    ],
+    "dates": [
+     {
+      "nature": "remise",
+      "date": "2026-12-18T12:00:00",
+      "piece": "2619-RC-261117",
+      "page": 1,
+      "citation": "Date limite de remise des plis (candidatures et offres) : 18 décembre 2026 à 12h00",
+      "citation_verifiee": true
+     },
+     {
+      "nature": "questions",
+      "date": "2026-12-08T00:00:00",
+      "piece": "2619-RC-261117",
+      "page": 1,
+      "citation": "Date limite des questions : 8 décembre 2026",
+      "citation_verifiee": true
+     },
+     {
+      "nature": "autre",
+      "date": "2026-12-11T00:00:00",
+      "piece": "2619-RC-261117",
+      "page": 1,
+      "citation": "Date limite des réponses : 11 décembre 2026",
+      "citation_verifiee": true
+     },
+     {
+      "nature": "autre",
+      "date": "2026-12-18T12:00:00",
+      "piece": "2619-RC-261117",
+      "page": 9,
+      "citation": "La copie de sauvegarde ne pourra être prise en considération qu’à la seule et unique condition qu’elle soit parvenue à l’adresse susmentionnée au plus tard le 18 décembre 2026 à 12 heures.",
+      "citation_verifiee": true
+     }
+    ],
+    "criteres": [
+     "Critère 1 : Prix des prestations (DQE non communiqué, basé sur le BPU) : 40 points",
+     "Critère 2 : Valeur technique : 50 points",
+     "Sous-critère 2.1 : Méthodologie de réalisation des prestations (hors maintenance) : 20 points",
+     "Sous-critère 2.2 : Qualité des prestations de maintenance : 15 points",
+     "Sous-critère 2.3 : Qualité du système de vidéoprotection : 10 points",
+     "Sous-critère 2.4 : Moyens humains et matériels pour la modernisation et l'extension : 5 points",
+     "Critère 3 : Développement durable : 10 points",
+     "Sous-critère 3.1 : Mesures de protection de l'environnement : 5 points",
+     "Sous-critère 3.2 : Valeur sociale de l'offre (insertion) : 5 points"
+    ],
+    "pieces_illisibles": [
+     "2619-AE-261117 (page 1)",
+     "2619-BPU-261117 (page 1)",
+     "2619-CCAP-261117 (page 35)"
+    ],
+    "partiel": false,
+    "alertes": [
+     "Éliminatoire à vérifier à la main : « Réponse électronique obligatoire via la plateforme Maximilien ; les plis papier sont éliminés d'office. » (2619-RC-261117 p.7) : aucune règle du code ne s'applique.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Le cas échéant, fournir les délégations de pouvoir des personnes habilitées à représenter le candidat ou chaque membre du groupement. » (2619-RC-261117 p.6) : aucune règle du code ne s'applique.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Fournir une déclaration du chiffre d'affaires global (et du domaine d'activité) sur les trois derniers exercices disponibles (aucun minimum chiffré n'est fixé). » (2619-RC-261117 p.6) : chiffre d'affaires demandé sans montant lisible.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Fournir une déclaration des effectifs moyens annuels et de l'importance du personnel d'encadrement sur les trois dernières années (aucun minimum chiffré n'est fixé). » (2619-RC-261117 p.6) : effectif d'une catégorie de personnel, que le profil ne donne pas.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Fournir les CV des intervenants avec leurs références sur prestations similaires. » (2619-RC-261117 p.11) : effectif demandé sans nombre lisible.",
+     "Pages scannées non lues dans le 2619-AE-261117 : p. 1.",
+     "Pages scannées non lues dans le 2619-BPU-261117 : p. 1.",
+     "Pages scannées non lues dans le 2619-CCAP-261117 : p. 35."
+    ],
+    "alertes_niveau": [
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Réponse électronique obligatoire via la plateforme Maximilien ; les plis papier sont éliminés d'office. » (2619-RC-261117 p.7) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Exigence notée non éliminatoire par l'agent, à vérifier : « Le cas échéant, fournir les délégations de pouvoir des personnes habilitées à représenter le candidat ou chaque membre du groupement. » (2619-RC-261117 p.6) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Exigence notée non éliminatoire par l'agent, à vérifier : « Fournir une déclaration du chiffre d'affaires global (et du domaine d'activité) sur les trois derniers exercices disponibles (aucun minimum chiffré n'est fixé). » (2619-RC-261117 p.6) : chiffre d'affaires demandé sans montant lisible.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Exigence notée non éliminatoire par l'agent, à vérifier : « Fournir une déclaration des effectifs moyens annuels et de l'importance du personnel d'encadrement sur les trois dernières années (aucun minimum chiffré n'est fixé). » (2619-RC-261117 p.6) : effectif d'une catégorie de personnel, que le profil ne donne pas.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Exigence notée non éliminatoire par l'agent, à vérifier : « Fournir les CV des intervenants avec leurs références sur prestations similaires. » (2619-RC-261117 p.11) : effectif demandé sans nombre lisible.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Pages scannées non lues dans le 2619-AE-261117 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 2619-BPU-261117 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 2619-CCAP-261117 : p. 35.",
+      "niveau": "info",
+      "bloquante": false
+     }
+    ],
+    "nb_etapes": 2,
+    "cout_usd": 0.195106,
+    "duree_s": 59.01271379098762,
+    "modele": "claude-sonnet-5-5",
+    "date_reference": "2026-11-19",
+    "analyse_id": "ce8d6d638e4245d3ab39d62fb5d451fc"
+   },
+   "trace": {
+    "analyse_id": "ce8d6d638e4245d3ab39d62fb5d451fc",
+    "modele": "claude-sonnet-5-5",
+    "debut": "2026-11-30T13:10:04.393645+00:00",
+    "fin": "2026-11-30T13:11:03.406370+00:00",
+    "nb_etapes": 2,
+    "cout_usd": 0.195106,
+    "raison_arret": "termine",
+    "decision": "a_verifier"
+   },
+   "etapes": [
+    {
+     "n": 1,
+     "outil": "fixe_appel_1",
+     "entree": {
+      "pages": 12
+     },
+     "sortie": "{\"exigences\": [{\"texte\": \"Réponse électronique obligatoire via la plateforme Maximilien ; les plis papier sont éliminés d'office.\", \"type\": \"administratif\", \"eliminatoire\": true, \"piece\": \"2619-RC-261117\", \"page\": 7, \"citation\": \"La réponse sous format électronique est obligatoire via la plateforme…",
+     "jetons_entree": 12759,
+     "jetons_sortie": 4763,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.073148,
+     "duree_s": 26.023715375049505
+    },
+    {
+     "n": 2,
+     "outil": "fixe_appel_2",
+     "entree": {
+      "pages": 9
+     },
+     "sortie": "{\"exigences\": [{\"texte\": \"Réponse électronique obligatoire via la plateforme Maximilien ; les plis papier sont éliminés d'office.\", \"type\": \"administratif\", \"eliminatoire\": true, \"piece\": \"2619-RC-261117\", \"page\": 7, \"citation\": \"La réponse sous format électronique est obligatoire via la plateforme…",
+     "jetons_entree": 30504,
+     "jetons_sortie": 6095,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.121958,
+     "duree_s": 32.9768620840041
+    }
+   ],
+   "memoire": null
+  },
+  "agent": {
+   "methode": "agent",
+   "analyse": {
+    "idweb": "26-111809",
+    "decision": "a_verifier",
+    "decision_agent": "a_verifier",
+    "raisons": [
+     "Aucune qualification, aucun chiffre d'affaires minimum, aucune référence minimale ni visite obligatoire n'est exigé dans le RC. Le métier de l'entreprise (vidéoprotection, courants faibles) correspond à l'objet.",
+     "Accord-cadre mono-attributaire de 300 000 € HT max par an, sur 4 ans au plus. Ce montant est compatible avec la fourchette visée (40 k€ à 1,5 M€) et la zone (95).",
+     "Assurance RCP exigée de l'attributaire : l'entreprise a une RCP à 5 M€. Il reste à vérifier que cette garantie est suffisante, le dossier n'en fixe pas le montant.",
+     "Dates : le RC fixe la remise au 18/12/2026 à 12h00, alors que l'annonce indique 11h00. Il faut s'aligner sur l'heure la plus tôt, soit 11h00. Il reste 29 jours. Le dépôt se fait sur Maximilien uniquement, les plis papier sont éliminés.",
+     "Point à vérifier : les références proches de l'objet sont faibles. Les seules trouvées sont un lot d'électricité de logements (640 k€) et un câblage de lycée avec un peu de vidéosurveillance (145 k€). Aucune référence de vidéoprotection urbaine ni de maintenance Genetec Security Center. Le marché demande une compétence confirmée sur Genetec, avec compatibilité obligatoire des caméras, et cela pèse sur la note technique (50 points).",
+     "À vérifier aussi : la capacité à fournir un mémoire technique complet (GMAO, astreinte, télémaintenance, CV, organigramme), l'engagement de 5 % d'heures d'insertion et les pénalités sans plafond (jusqu'à 1 000 € HT par heure de retard sur panne totale).",
+     "L'acte d'engagement (2619-AE) est illisible (fichier .odt non géré). Il faut le relire manuellement.",
+     "Critères : prix 40, valeur technique 50, développement durable 10."
+    ],
+    "exigences": [
+     {
+      "texte": "Dépôt électronique obligatoire sur la plateforme Maximilien ; plis papier éliminés d'office",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2619-RC-261117",
+      "page": 7,
+      "citation": "La réponse sous format électronique est obligatoire via la plateforme « Maximilien ».",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Formulaires DC1 et DC2 ou DUME à fournir",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2619-RC-261117",
+      "page": 6,
+      "citation": "Les formulaires DC1 et DC2 ou DUME.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Liste des principales prestations réalisées au cours des trois dernières années (montant, date, destinataire)",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2619-RC-261117",
+      "page": 6,
+      "citation": "Présentation d’une liste des principales prestations réalisées au cours des trois dernières années, indiquant notamment le montant, la date et le destinataire public ou privé",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Déclaration sur l'honneur (absence de cas d'exclusion)",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2619-RC-261117",
+      "page": 6,
+      "citation": "Une déclaration sur l'honneur pour justifier que le candidat n’entre dans aucun des cas mentionnés aux articles L2141-1 à L2141-5 et L2141-7 à L2141-11 du Code de la commande publique",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Mémoire technique prouvant la compatibilité des caméras avec Genetec Security Center",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "2619-RC-261117",
+      "page": 7,
+      "citation": "justifier, dans son mémoire technique ou dans ses fiches produits, la compatibilité des caméras proposées avec Genetec Security Center",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Assurance responsabilité civile professionnelle à justifier (attributaire)",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2619-CCAP-261117",
+      "page": 39,
+      "citation": "Une assurance responsabilité civile professionnelle, de manière à couvrir sa responsabilité civile autre que décennale en cas de préjudices causés à des tiers",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Clause d'insertion : 5 % des heures de travail par bon de commande réservées à un public en insertion",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "2619-CCAP-261117",
+      "page": 9,
+      "citation": "Le titulaire s’engage à réserver au minimum de cinq (5) % des heures de travail, pour chaque bon de commandes, à un public en difficulté d’insertion professionnelle.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Compatibilité Genetec Security Center obligatoire pour les caméras",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "2619-CCTP-261117",
+      "page": 68,
+      "citation": "Compatibilité Genetec Security Center obligatoire",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     }
+    ],
+    "dates": [
+     {
+      "nature": "remise",
+      "date": "2026-12-18T12:00:00",
+      "piece": "2619-RC-261117",
+      "page": 1,
+      "citation": "Date limite de remise des plis (candidatures et offres) : 18 décembre 2026 à 12h00",
+      "citation_verifiee": true
+     },
+     {
+      "nature": "questions",
+      "date": "2026-12-08T23:59:00",
+      "piece": "2619-RC-261117",
+      "page": 1,
+      "citation": "Date limite des questions : 8 décembre 2026",
+      "citation_verifiee": true
+     }
+    ],
+    "criteres": [
+     "Prix 40 points ; Valeur technique 50 points (méthodologie travaux 20, qualité maintenance 15, qualité du système 10, moyens humains et matériels 5) ; Développement durable 10 points (environnement 5, valeur sociale 5)"
+    ],
+    "pieces_illisibles": [
+     "2619-AE-261117 (page 1)",
+     "2619-BPU-261117 (page 1)",
+     "2619-CCAP-261117 (page 35)"
+    ],
+    "partiel": false,
+    "alertes": [
+     "Éliminatoire à vérifier à la main : « Dépôt électronique obligatoire sur la plateforme Maximilien ; plis papier éliminés d'office » (2619-RC-261117 p.7) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Assurance responsabilité civile professionnelle à justifier (attributaire) » (2619-CCAP-261117 p.39) : assurance décennale au profil ; responsabilité civile professionnelle au profil, mais la citation contient plusieurs demandes ou un choix.",
+     "Pages scannées non lues dans le 2619-AE-261117 : p. 1.",
+     "Pages scannées non lues dans le 2619-BPU-261117 : p. 1.",
+     "Pages scannées non lues dans le 2619-CCAP-261117 : p. 35."
+    ],
+    "alertes_niveau": [
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Dépôt électronique obligatoire sur la plateforme Maximilien ; plis papier éliminés d'office » (2619-RC-261117 p.7) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Assurance responsabilité civile professionnelle à justifier (attributaire) » (2619-CCAP-261117 p.39) : assurance décennale au profil ; responsabilité civile professionnelle au profil, mais la citation contient plusieurs demandes ou un choix.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Pages scannées non lues dans le 2619-AE-261117 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 2619-BPU-261117 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 2619-CCAP-261117 : p. 35.",
+      "niveau": "info",
+      "bloquante": false
+     }
+    ],
+    "nb_etapes": 38,
+    "cout_usd": 0.1672345,
+    "duree_s": 33.47418166598072,
+    "modele": "claude-sonnet-5-5",
+    "date_reference": "2026-11-19",
+    "analyse_id": "d618fdb89bcf442188eba8e642a6f206"
+   },
+   "trace": {
+    "analyse_id": "d618fdb89bcf442188eba8e642a6f206",
+    "modele": "claude-sonnet-5-5",
+    "debut": "2026-11-30T13:02:20.325747+00:00",
+    "fin": "2026-11-30T13:02:53.796480+00:00",
+    "nb_etapes": 38,
+    "cout_usd": 0.1672345,
+    "raison_arret": "termine",
+    "decision": "a_verifier"
+   },
+   "etapes": [
+    {
+     "n": 1,
+     "outil": "lister_pieces",
+     "entree": {},
+     "sortie": "- 2619-AE-261117 : 1 page(s)\n- 2619-Annexe 2 AE_RGPD-261117 : 15 page(s)\n- 2619-BPU-261117 : 1 page(s)\n- 2619-CCAP-261117 : 40 page(s)\n- 2619-CCTP-261117 : 179 page(s)\n- 2619-RC-261117 : 12 page(s)\n- 2619_BEZ - Engagement_confidentialite : 1 page(s)",
+     "jetons_entree": 341,
+     "jetons_sortie": 55,
+     "jetons_cache_lus": 3469,
+     "cout_usd": 0.0017474,
+     "duree_s": 0.8612702080281451
+    },
+    {
+     "n": 2,
+     "outil": "consulter_profil",
+     "entree": {},
+     "sortie": "Entreprise : Volta Bièvre (Arcueil (Val-de-Marne)), 25 salariés, chiffre d'affaires 3200000 €\nMétiers : électricité générale (courants forts) ; courants faibles (réseaux informatiques, contrôle d'accès, vidéosurveillance et vidéoprotection, alarmes intrusion et incendie) ; éclairage public et éclai…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 4.212500061839819e-05
+    },
+    {
+     "n": 3,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "2619-RC-261117",
+      "debut": 1,
+      "fin": 5
+     },
+     "sortie": "<piece nom=\"2619-RC-261117\" page=\"1\">\nMAINTENANCE, EXTENSION ET MODERNISATION DU \nSYSTÈME DE VIDÉOPROTECTION DE LA COMMUNE \nDE BEZONS (95870)\nMARCHÉ PUBLIC N°2619\nRÈGLEMENT DE LA CONSULTATION\n \n  (R.C.)\n \n \nAPPEL D’OFFRES OUVERT\nConsultation lancée en application des articles L.2124-1, L2124-2, R21…",
+     "jetons_entree": 719,
+     "jetons_sortie": 297,
+     "jetons_cache_lus": 3806,
+     "cout_usd": 0.0051471,
+     "duree_s": 1.9470174590242095
+    },
+    {
+     "n": 4,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "2619-RC-261117",
+      "debut": 6,
+      "fin": 10
+     },
+     "sortie": "<piece nom=\"2619-RC-261117\" page=\"6\">\n3 \nContenu du pli et modalités de remise\n 3.1 \nDocuments à produire\n 3.1.1 \nListe des documents\nCANDIDATURE\nPièces administratives\nSignature\nLes formulaires DC1 et DC2 ou DUME.\nLe cas échéant, une copie du ou des jugements prononcés, si le candidat est en \nredr…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.00012224999954923987
+    },
+    {
+     "n": 5,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "2619-RC-261117",
+      "debut": 11,
+      "fin": 12
+     },
+     "sortie": "<piece nom=\"2619-RC-261117\" page=\"11\">\nIl est attendu de chaque candidat la communication, dans son mémoire technique, des \ninformations suivantes :\n\nLes moyens humains mobilisés et l’organigramme proposé pour procéder aux \nprestations de maintenance (préventive, évolutive et curative) ;\n\nLes mét…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 5.000003147870302e-05
+    },
+    {
+     "n": 6,
+     "outil": "chercher",
+     "entree": {
+      "texte": "Qualifelec"
+     },
+     "sortie": "Aucun résultat.",
+     "jetons_entree": 11126,
+     "jetons_sortie": 267,
+     "jetons_cache_lus": 4523,
+     "cout_usd": 0.0309363,
+     "duree_s": 1.9566737919813022
+    },
+    {
+     "n": 7,
+     "outil": "chercher",
+     "entree": {
+      "texte": "visite obligatoire"
+     },
+     "sortie": "<piece nom=\"2619-CCTP-261117\" page=\"164\">\n2619 - Cahier des Clauses Techniques Particulières (C.C.T.P.) - Page 164  deux visites par an de vérification et de nettoyage du globe, de la bulle, de la vitre, du caisson ou de l’enveloppe de l’ensemble des caméras, incluant le nettoyage extérieur et, lo…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.006875166029203683
+    },
+    {
+     "n": 8,
+     "outil": "chercher",
+     "entree": {
+      "texte": "assurance"
+     },
+     "sortie": "<piece nom=\"2619-CCAP-261117\" page=\"39\">\nt du paiement des cotisations sociales auprès des organismes de sécurité sociale, des cotisations d’assurance vieillesse et d’assurance invalidité-décès, des cotisations de congés payés, et chômage intempéries, et celle prouvant la régularité au regard des o…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.0046369999763555825
+    },
+    {
+     "n": 9,
+     "outil": "chercher",
+     "entree": {
+      "texte": "certification"
+     },
+     "sortie": "<piece nom=\"2619-CCTP-261117\" page=\"116\">\n  mesures optiques ;  réflectométrie lorsque nécessaire ;  vérification des affaiblissements ;  certification ou test des liaisons RJ45 ;  vérification des brassages ;  vérification des modules optiques ;  vérification des liens cuivre ;  vérificati…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.0045407089637592435
+    },
+    {
+     "n": 10,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "2619-CCTP-261117",
+      "debut": 21,
+      "fin": 21
+     },
+     "sortie": "<piece nom=\"2619-CCTP-261117\" page=\"21\">\n2619 - Cahier des Clauses Techniques Particulières (C.C.T.P.) - Page 21 \n \n4.1.1 Obligation de moyens \nLe titulaire est soumis à une obligation de moyens renforcée pour l’ensemble des prestations de maintenance, \nd’assistance, de diagnostic, de conseil, d’ét…",
+     "jetons_entree": 2854,
+     "jetons_sortie": 347,
+     "jetons_cache_lus": 15647,
+     "cout_usd": 0.012168700000000001,
+     "duree_s": 2.0698044589953497
+    },
+    {
+     "n": 11,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "2619-AE-261117",
+      "debut": 1,
+      "fin": 1
+     },
+     "sortie": "<piece nom=\"2619-AE-261117\" page=\"1\">\n[page illisible ou sans texte : image ou scan] [illisible : type de fichier non géré (.odt)]\n</piece>",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.4458026271313429e-05
+    },
+    {
+     "n": 12,
+     "outil": "chercher",
+     "entree": {
+      "texte": "habilitation"
+     },
+     "sortie": "<piece nom=\"2619-CCTP-261117\" page=\"107\">\nité de service. Les interventions électriques devront être réalisées par du personnel disposant des habilitations nécessaires et conformément aux règles de sécurité applicables. 7.1.3.1 Coffrets, armoires et enveloppes techniques Les coffrets, armoires ou e…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.005857292038854212
+    },
+    {
+     "n": 13,
+     "outil": "chercher",
+     "entree": {
+      "texte": "qualification"
+     },
+     "sortie": "<piece nom=\"2619-RC-261117\" page=\"11\">\n de chacun des intervenants proposés ;  L’identité, les coordonnées, l’expérience et les titres de qualification du chef de chantier / conducteur de travaux, ainsi que celles de son (ou sa) suppléant(e) le cas échéant ;  L’identité, les coordonnées, l’expéri…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.004975292016752064
+    },
+    {
+     "n": 14,
+     "outil": "chercher",
+     "entree": {
+      "texte": "responsabilité civile"
+     },
+     "sortie": "<piece nom=\"2619-CCAP-261117\" page=\"39\">\nfication, ou l’un des documents énumérés à l’article D.8222-5 du Code du travail ; 3) Une assurance responsabilité civile professionnelle, de manière à couvrir sa responsabilité civile autre que décennale en cas de préjudices causés à des tiers, y compris le…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.0037031660322099924
+    },
+    {
+     "n": 15,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "2619-CCAP-261117",
+      "debut": 38,
+      "fin": 40
+     },
+     "sortie": "<piece nom=\"2619-CCAP-261117\" page=\"38\">\nEn cas de groupement solidaire, le paiement sera effectué sur un compte unique, géré par le mandataire du\ngroupement. Le groupement attributaire joindra à ce titre un RIB/IBAN dans les délais qui lui seront octroyés\npar le pouvoir adjudicateur.\nQuelle que so…",
+     "jetons_entree": 5011,
+     "jetons_sortie": 254,
+     "jetons_cache_lus": 18499,
+     "cout_usd": 0.0169164,
+     "duree_s": 1.7870820009266026
+    },
+    {
+     "n": 16,
+     "outil": "chercher",
+     "entree": {
+      "texte": "insertion sociale heures"
+     },
+     "sortie": "<piece nom=\"2619-CCAP-261117\" page=\"9\">\nelé que le recours à la sous-traitance n’exonérera pas le titulaire de ses obligations en matière d'insertion sociale, dans la mesure où il restera responsable de la bonne exécution de la présente clause et de la bonne remontée d'informations. À l'issue du ma…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.008905625029001385
+    },
+    {
+     "n": 17,
+     "outil": "chercher",
+     "entree": {
+      "texte": "pénalités"
+     },
+     "sortie": "<piece nom=\"2619-CCAP-261117\" page=\"25\">\n2.12.7 Pénalité pour absence de signalisation de chantier ou de non-conformité d’une obligation concernant la sécurité En cas d’absence de mesure, de mesures insuffisantes ou inadaptées pour signaler le chantier et garantir la sécurité des intervenants et au…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.0061927089700475335
+    },
+    {
+     "n": 18,
+     "outil": "chercher",
+     "entree": {
+      "texte": "délai d'intervention"
+     },
+     "sortie": "<piece nom=\"2619-CCAP-261117\" page=\"13\">\nplanning annuel d’intervention Transmission du rapport de diagnostic Cinq (5) jours avant la date d’intervention. Transmission du rapport d’intervention dans le cadre d’une opération de maintenance curative. Cinq (5) jours à compter de la date d’intervention…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.003819666977506131
+    },
+    {
+     "n": 19,
+     "outil": "chercher_references",
+     "entree": {
+      "sujet": "vidéoprotection urbaine maintenance commune Genetec"
+     },
+     "sortie": "- Électricité de la construction de 48 logements sociaux (Immobilière sociale de l'Essonne, 2023, 640000 €) : Lot électricité d'un programme neuf RE2020 avec parties communes, parking et pré-équipement des bornes de recharge.",
+     "jetons_entree": 5626,
+     "jetons_sortie": 493,
+     "jetons_cache_lus": 23508,
+     "cout_usd": 0.0213448,
+     "duree_s": 3.0963723749737255
+    },
+    {
+     "n": 20,
+     "outil": "calculer_delai",
+     "entree": {
+      "date_iso": "2026-12-18"
+     },
+     "sortie": "29 jours entre le 2026-11-19 (date de référence) et le 2026-12-18",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 4.150002496317029e-05
+    },
+    {
+     "n": 21,
+     "outil": "verifier_acheteur",
+     "entree": {
+      "nom_ou_siren": "COMMUNE DE BEZONS"
+     },
+     "sortie": "COMMUNE DE BEZONS (SIREN [SIREN masqué], nature juridique 7210, commune BEZONS)",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.37706637498922646
+    },
+    {
+     "n": 22,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "2619-CCTP-261117",
+      "debut": 23,
+      "fin": 24
+     },
+     "sortie": "<piece nom=\"2619-CCTP-261117\" page=\"23\">\n2619 - Cahier des Clauses Techniques Particulières (C.C.T.P.) - Page 23 \n \nIl ne pourra se prévaloir, après intervention ou en cours d’exécution, d’une méconnaissance des lieux, d’un \nmanque d’information ou d’une difficulté prévisible dès lors qu’une visite…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.0001520420191809535
+    },
+    {
+     "n": 23,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "2619-CCAP-261117",
+      "debut": 8,
+      "fin": 10
+     },
+     "sortie": "<piece nom=\"2619-CCAP-261117\" page=\"8\">\n•\nbénéficiaires de l'allocation spécifique de solidarité (ASS), de l'allocation adulte handicapé\n(AAH), de l'allocation d'insertion (AI), de l'allocation veuvage, ou de l'allocation d'invalidité ;\n•\njeunes de moins de 26 ans en recherche d'emploi, diplômés, j…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 6.108300294727087e-05
+    },
+    {
+     "n": 24,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "2619_BEZ - Engagement_confidentialite",
+      "debut": 1,
+      "fin": 1
+     },
+     "sortie": "<piece nom=\"2619_BEZ - Engagement_confidentialite\" page=\"1\">\nVILLE DE BEZONS   /   CONSULTATION N° 2619\nEngagement de confidentialité\nMaintenance, extension et modernisation du système de vidéoprotection\nEntreprise ou membre du groupement : ..........................................................…",
+     "jetons_entree": 7121,
+     "jetons_sortie": 393,
+     "jetons_cache_lus": 29132,
+     "cout_usd": 0.024644700000000002,
+     "duree_s": 3.0820183329633437
+    },
+    {
+     "n": 25,
+     "outil": "chercher_references",
+     "entree": {
+      "sujet": "vidéosurveillance caméras IP"
+     },
+     "sortie": "- Câblage courants faibles et contrôle d'accès du lycée (Lycée professionnel Gustave Eiffel (Région Île-de-France), 2024, 145000 €) : Réseau informatique de 3 bâtiments, wifi, vidéosurveillance et contrôle d'accès par badge.",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.0005967500037513673
+    },
+    {
+     "n": 26,
+     "outil": "chercher",
+     "entree": {
+      "texte": "chiffre d'affaires"
+     },
+     "sortie": "<piece nom=\"2619-RC-261117\" page=\"6\">\ne candidat est en redressement judiciaire, l’autorisant à poursuivre son activité durant la période d’exécution du marché public. OUI Une déclaration sur l'honneur pour justifier que le candidat n’entre dans aucun des cas mentionnés aux articles L2141-1 à L2141…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.006291459023486823
+    },
+    {
+     "n": 27,
+     "outil": "noter_date",
+     "entree": {
+      "nature": "remise",
+      "date": "2026-12-18T12:00:00",
+      "piece": "2619-RC-261117",
+      "page": 1,
+      "citation": "Date limite de remise des plis (candidatures et offres) : 18 décembre 2026 à 12h00"
+     },
+     "sortie": "Date notée (1 au total).",
+     "jetons_entree": 2596,
+     "jetons_sortie": 2500,
+     "jetons_cache_lus": 36251,
+     "cout_usd": 0.035114099999999995,
+     "duree_s": 12.371108207968064
+    },
+    {
+     "n": 28,
+     "outil": "noter_date",
+     "entree": {
+      "nature": "questions",
+      "date": "2026-12-08T23:59:00",
+      "piece": "2619-RC-261117",
+      "page": 1,
+      "citation": "Date limite des questions : 8 décembre 2026"
+     },
+     "sortie": "Date notée (2 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 3.729097079485655e-05
+    },
+    {
+     "n": 29,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Dépôt électronique obligatoire sur la plateforme Maximilien ; plis papier éliminés d'office",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2619-RC-261117",
+      "page": 7,
+      "citation": "La réponse sous format électronique est obligatoire via la plateforme « Maximilien »."
+     },
+     "sortie": "Exigence notée (1 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 4.158297087997198e-05
+    },
+    {
+     "n": 30,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Formulaires DC1 et DC2 ou DUME à fournir",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2619-RC-261117",
+      "page": 6,
+      "citation": "Les formulaires DC1 et DC2 ou DUME."
+     },
+     "sortie": "Exigence notée (2 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 3.3999967854470015e-05
+    },
+    {
+     "n": 31,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Liste des principales prestations réalisées au cours des trois dernières années (montant, date, destinataire)",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2619-RC-261117",
+      "page": 6,
+      "citation": "Présentation d’une liste des principales prestations réalisées au cours des trois dernières années, indiquant notamment le montant, la date et le destinataire public ou privé"
+     },
+     "sortie": "Exigence notée (3 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.7125043086707592e-05
+    },
+    {
+     "n": 32,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Déclaration sur l'honneur (absence de cas d'exclusion)",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2619-RC-261117",
+      "page": 6,
+      "citation": "Une déclaration sur l'honneur pour justifier que le candidat n’entre dans aucun des cas mentionnés aux articles L2141-1 à L2141-5 et L2141-7 à L2141-11 du Code de la commande publique"
+     },
+     "sortie": "Exigence notée (4 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.9000028260052204e-05
+    },
+    {
+     "n": 33,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Mémoire technique prouvant la compatibilité des caméras avec Genetec Security Center",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "2619-RC-261117",
+      "page": 7,
+      "citation": "justifier, dans son mémoire technique ou dans ses fiches produits, la compatibilité des caméras proposées avec Genetec Security Center"
+     },
+     "sortie": "Exigence notée (5 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 2.3833010345697403e-05
+    },
+    {
+     "n": 34,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Assurance responsabilité civile professionnelle à justifier (attributaire)",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2619-CCAP-261117",
+      "page": 39,
+      "citation": "Une assurance responsabilité civile professionnelle, de manière à couvrir sa responsabilité civile autre que décennale en cas de préjudices causés à des tiers"
+     },
+     "sortie": "Exigence notée (6 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 2.9542017728090286e-05
+    },
+    {
+     "n": 35,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Clause d'insertion : 5 % des heures de travail par bon de commande réservées à un public en insertion",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "2619-CCAP-261117",
+      "page": 9,
+      "citation": "Le titulaire s’engage à réserver au minimum de cinq (5) % des heures de travail, pour chaque bon de commandes, à un public en difficulté d’insertion professionnelle."
+     },
+     "sortie": "Exigence notée (7 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 3.5792007111012936e-05
+    },
+    {
+     "n": 36,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Compatibilité Genetec Security Center obligatoire pour les caméras",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "2619-CCTP-261117",
+      "page": 68,
+      "citation": "Compatibilité Genetec Security Center obligatoire"
+     },
+     "sortie": "Exigence notée (8 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 4.7625042498111725e-05
+    },
+    {
+     "n": 37,
+     "outil": "noter_critere",
+     "entree": {
+      "texte": "Prix 40 points ; Valeur technique 50 points (méthodologie travaux 20, qualité maintenance 15, qualité du système 10, moyens humains et matériels 5) ; Développement durable 10 points (environnement 5, valeur sociale 5)"
+     },
+     "sortie": "Critère noté (1 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.570803578943014e-05
+    },
+    {
+     "n": 38,
+     "outil": "terminer",
+     "entree": {
+      "decision": "a_verifier",
+      "raisons": [
+       "Aucune qualification, aucun chiffre d'affaires minimum, aucune référence minimale ni visite obligatoire n'est exigé dans le RC. Le métier de l'entreprise (vidéoprotection, courants faibles) correspond à l'objet.",
+       "Accord-cadre mono-attributaire de 300 000 € HT max par an, sur 4 ans au plus. Ce montant est compatible avec la fourchette visée (40 k€ à 1,5 M€) et la zone (95).",
+       "Assurance RCP exigée de l'attributaire : l'entreprise a une RCP à 5 M€. Il reste à vérifier que cette garantie est suffisante, le dossier n'en fixe pas le montant.",
+       "Dates : le RC fixe la remise au 18/12/2026 à 12h00, alors que l'annonce indique 11h00. Il faut s'aligner sur l'heure la plus tôt, soit 11h00. Il reste 29 jours. Le dépôt se fait sur Maximilien uniquement, les plis papier sont éliminés.",
+       "Point à vérifier : les références proches de l'objet sont faibles. Les seules trouvées sont un lot d'électricité de logements (640 k€) et un câblage de lycée avec un peu de vidéosurveillance (145 k€). Aucune référence de vidéoprotection urbaine ni de maintenance Genetec Security Center. Le marché d…",
+       "À vérifier aussi : la capacité à fournir un mémoire technique complet (GMAO, astreinte, télémaintenance, CV, organigramme), l'engagement de 5 % d'heures d'insertion et les pénalités sans plafond (jusqu'à 1 000 € HT par heure de retard sur panne totale).",
+       "L'acte d'engagement (2619-AE) est illisible (fichier .odt non géré). Il faut le relire manuellement.",
+       "Critères : prix 40, valeur technique 50, développement durable 10."
+      ]
+     },
+     "sortie": "Analyse terminée.",
+     "jetons_entree": 2977,
+     "jetons_sortie": 789,
+     "jetons_cache_lus": 38845,
+     "cout_usd": 0.019215,
+     "duree_s": 5.826460500014946
+    }
+   ],
+   "memoire": {
+    "sections": [
+     {
+      "critere": "Prix",
+      "titre": "Prix",
+      "texte": "[À compléter : le prix se remet dans l'acte d'engagement et le détail de prix, pas dans ce mémoire]",
+      "references_citees": [],
+      "a_completer": [
+       "Le prix se remet dans l'acte d'engagement et le détail de prix, pas dans ce mémoire"
+      ]
+     },
+     {
+      "critere": "Méthodologie travaux",
+      "titre": "Méthodologie travaux",
+      "texte": "Volta Bièvre intervient en électricité courants forts, en courants faibles, en éclairage et en rénovation électrique de bâtiments publics. Nous organisons nos chantiers en tenant compte de l'activité des occupants.\n\nNotre expérience des chantiers contraints :\n- Chantier en site occupé, par phases : au centre hospitalier intercommunal de Villeneuve-Saint-Georges, nous avons remplacé l'alarme incendie et les courants faibles du pavillon B (215 000 €, 2022) [R12].\n- Travaux calés sur la disponibilité des lieux : pour la Ville de Vitry-sur-Seine, nous avons rénové l'électricité du groupe scolaire Jules Ferry (tableaux, éclairage LED, mise en conformité de 14 classes) pendant les vacances d'été (285 000 €, 2025) [R1].\n- Logements occupés : nous avons réhabilité l'électricité de 120 logements de la résidence des Lilas pour l'Office public de l'habitat du Val-de-Marne (colonnes montantes, tableaux d'abonné, VMC ; 870 000 €, 2025) [R5].\n- Courants forts et faibles sur un bâtiment neuf : électricité de l'extension de l'école maternelle Les Bleuets à Créteil, avec réseau informatique et interphonie (168 000 €, 2024) [R2].\n\nPour ce marché, nous proposerons un déroulé des interventions par bon de commande, une coordination avec le maître d'ouvrage et les occupants, ainsi que des contrôles avant mise en service.\n\n[À compléter : description précise de la méthode propre à ce marché (nature des prestations par bon de commande, sites concernés, délais d'intervention, planning type, phasage, modalités de réception et de contrôle)]",
+      "references_citees": [
+       "Remplacement de l'alarme incendie et des courants faibles du pavillon B",
+       "Rénovation électrique du groupe scolaire Jules Ferry",
+       "Réhabilitation électrique de 120 logements, résidence des Lilas",
+       "Électricité de l'extension de l'école maternelle Les Bleuets"
+      ],
+      "a_completer": [
+       "Description précise de la méthode propre à ce marché (nature des prestations par bon de commande, sites concernés, délais d'intervention, planning type, phasage, modalités de réception et de contrôle)"
+      ]
+     },
+     {
+      "critere": "Qualité maintenance",
+      "titre": "Qualité maintenance",
+      "texte": "Volta Bièvre exerce les métiers de l'électricité et des courants faibles (réseaux informatiques, contrôle d'accès, vidéosurveillance et vidéoprotection, alarmes). Nous avons l'expérience de systèmes suivis à distance : pour la Communauté d'agglomération Grand Paris Sud, nous avons fourni, posé et raccordé 40 points de charge sur 12 parkings publics, avec supervision à distance (520 000 €, 2025) [R9]. Pour la Ville de Fontenay-sous-Bois, nous avons installé un éclairage sportif LED avec télécommande et comptage d'énergie au gymnase Léo Lagrange (92 000 €, 2024) [R3].\n\n[À compléter : organisation de la maintenance proposée pour ce marché (maintenance préventive et corrective, délais de prise en charge et d'intervention, astreinte, assistance téléphonique, suivi et traçabilité des interventions, rapports remis au maître d'ouvrage, gestion des pièces de rechange)]\n\n[À compléter : conditions de garantie et de maintenance du système de vidéoprotection compatible avec Genetec Security Center (mises à jour, support constructeur)]",
+      "references_citees": [
+       "Déploiement de 40 bornes de recharge pour véhicules électriques",
+       "Éclairage sportif du gymnase Léo Lagrange"
+      ],
+      "a_completer": [
+       "Organisation de la maintenance proposée pour ce marché (préventif, correctif, délais de prise en charge et d'intervention, astreinte, assistance téléphonique, suivi et traçabilité, rapports, pièces de rechange)",
+       "Conditions de garantie et de maintenance du système de vidéoprotection compatible avec Genetec Security Center (mises à jour, support constructeur)"
+      ]
+     },
+     {
+      "critere": "Qualité du système",
+      "titre": "Qualité du système",
+      "texte": "Le dossier exige que les caméras soient compatibles avec Genetec Security Center (CCTP p. 68) et que le mémoire le démontre.\n\n[À compléter : démonstration de la compatibilité des caméras proposées avec Genetec Security Center (marques et modèles de caméras, versions, preuves telles que fiches constructeur ou listes de compatibilité Genetec, architecture d'enregistrement et de supervision, cybersécurité)]\n\nNotre expérience des systèmes de courants faibles : pour le lycée professionnel Gustave Eiffel (Région Île-de-France), nous avons réalisé le câblage informatique de 3 bâtiments, le wifi, la vidéosurveillance et le contrôle d'accès par badge (145 000 €, 2024) [R11]. Nous avons aussi installé un système de sécurité incendie de catégorie A, un appel malade et le câblage associé au centre hospitalier intercommunal de Villeneuve-Saint-Georges (215 000 €, 2022) [R12].\n\nNous disposons de la qualification Qualifelec CFA (courants faibles).\n\n[À compléter : expérience de Volta Bièvre avec la plateforme Genetec Security Center, si elle existe, sinon la manière dont nous la prendrons en charge (formation, partenaire ou intégrateur)]",
+      "references_citees": [
+       "Câblage courants faibles et contrôle d'accès du lycée",
+       "Remplacement de l'alarme incendie et des courants faibles du pavillon B"
+      ],
+      "a_completer": [
+       "Démonstration de la compatibilité des caméras proposées avec Genetec Security Center (marques, modèles, versions, fiches constructeur ou listes de compatibilité, architecture, cybersécurité)",
+       "Expérience de Volta Bièvre avec Genetec Security Center, ou moyen de la prendre en charge (formation, partenaire, intégrateur)"
+      ]
+     },
+     {
+      "critere": "Moyens humains et matériels",
+      "titre": "Moyens humains et matériels",
+      "texte": "Volta Bièvre est une entreprise de 25 personnes, basée à Arcueil (Val-de-Marne), qui intervient en Île-de-France (Paris et départements 77, 78, 91, 92, 93, 94 et 95). Son chiffre d'affaires est de 3 200 000 €.\n\nNos qualifications : Qualifelec E2 (installations électriques, courants forts), Qualifelec CFA (courants faibles), Qualifelec IRVE (bornes de recharge), Qualifelec ECL (éclairage extérieur), RGE Qualifelec (rénovation énergétique, éclairage performant) et MASE (sécurité des entreprises extérieures).\n\nNos assurances : décennale en cours de validité (1 500 000 € par sinistre) et responsabilité civile professionnelle (5 000 000 € par sinistre). L'attestation de responsabilité civile professionnelle sera fournie si nous sommes attributaires, comme le demande le CCAP.\n\n[À compléter : composition de l'équipe affectée à ce marché (nombre de personnes, fonctions, noms et CV du responsable de marché et des chefs d'équipe, habilitations électriques)]\n\n[À compléter : matériel et véhicules affectés au marché, outils de suivi des bons de commande]\n\n[À compléter : dépôt électronique du dossier sur la plateforme Maximilien, les plis papier étant éliminés d'office, et joindre l'attestation de responsabilité civile professionnelle]",
+      "references_citees": [],
+      "a_completer": [
+       "Composition de l'équipe affectée à ce marché (nombre, fonctions, noms et CV, habilitations électriques)",
+       "Matériel et véhicules affectés au marché, outils de suivi des bons de commande",
+       "Dépôt électronique du dossier sur Maximilien (plis papier éliminés d'office) et attestation de responsabilité civile professionnelle à joindre"
+      ]
+     },
+     {
+      "critere": "Environnement",
+      "titre": "Environnement",
+      "texte": "Nous détenons la qualification RGE Qualifelec (rénovation énergétique, éclairage performant). Nos chantiers réduisent les consommations d'énergie :\n- Pour la Ville de Choisy-le-Roi, nous avons remplacé 420 luminaires par des LED avec abaissement nocturne sur trois quartiers (330 000 €, 2024) [R7].\n- Au gymnase Léo Lagrange de Fontenay-sous-Bois, nous avons installé des projecteurs LED à gradation, avec télécommande et comptage d'énergie (92 000 €, 2024) [R3].\n- Au parc de la Pie à Saint-Maur-des-Fossés, nous avons créé 60 points lumineux solaires et LED (78 000 €, 2022) [R8].\n- À l'hôtel de ville d'Ivry-sur-Seine, nous avons installé 8 bornes de recharge avec un tableau dédié et un délestage dynamique (30 000 €, 2023) [R10].\n\n[À compléter : mesures environnementales propres à ce marché (tri et valorisation des déchets de chantier, filière de reprise des équipements, limitation des déplacements, choix de matériels)]",
+      "references_citees": [
+       "Rénovation de l'éclairage public, quartiers nord",
+       "Éclairage sportif du gymnase Léo Lagrange",
+       "Éclairage public des allées du parc de la Pie",
+       "Installation de 8 bornes de recharge au parking de l'hôtel de ville"
+      ],
+      "a_completer": [
+       "Mesures environnementales propres à ce marché (déchets de chantier, filière de reprise des équipements, déplacements, choix de matériels)"
+      ]
+     },
+     {
+      "critere": "Valeur sociale",
+      "titre": "Valeur sociale",
+      "texte": "Le CCAP (p. 9) réserve 5 % des heures de travail de chaque bon de commande à un public en insertion. Nous nous engageons à respecter cette clause.\n\n[À compléter : modalités de mise en œuvre de la clause d'insertion (structure d'insertion ou facilitateur partenaire, type de postes proposés, suivi et comptage des heures par bon de commande, tutorat)]\n\n[À compléter : actions sociales déjà menées par Volta Bièvre (insertion, apprentissage, formation, emploi local), avec chiffres vérifiables]",
+      "references_citees": [],
+      "a_completer": [
+       "Modalités de mise en œuvre de la clause d'insertion de 5 % des heures par bon de commande (partenaire, postes, suivi, tutorat)",
+       "Actions sociales déjà menées par Volta Bièvre (insertion, apprentissage, formation, emploi local), avec chiffres vérifiables"
+      ]
+     }
+    ],
+    "alertes": [
+     "Section « Valeur sociale » : chiffre absent du profil (5 %)."
+    ],
+    "cout_usd": 0.120764,
+    "juge": {
+     "note": 3,
+     "informations_inventees": [
+      "Numéro de page « CCTP p. 68 » pour l'exigence de compatibilité Genetec, absent du profil comme des exigences relevées",
+      "Numéro de page « CCAP (p. 9) » pour la clause d'insertion, absent du profil comme des exigences relevées"
+     ],
+     "commentaire": "Tous les critères ont leur section et les manques (Genetec, maintenance, équipe, insertion) sont bien signalés, mais les numéros de page du CCTP et du CCAP ne viennent d'aucune source fournie. Plusieurs références ne justifient pas le critère : bornes IRVE et éclairage sportif donnés comme preuve de maintenance, bornes d'Ivry (30 000 €, sous le seuil) et éclairage public pour l'environnement, alors que le marché porte surtout sur la vidéoprotection."
+    }
+   }
+  }
+ }
+}

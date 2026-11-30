@@ -1,0 +1,57 @@
+{
+ "idweb": "26-109186",
+ "id": "26_109186",
+ "contractfolderid": null,
+ "objet": "Travaux d'électricité courants forts et courants faibles portant sur les alimentations relatives aux Ilot 04 Ouest et Ilot 03 de la Cité des sciences et de l'industrie",
+ "filename": "26-109186",
+ "famille": "FNS",
+ "code_departement": [
+  "75"
+ ],
+ "code_departement_prestation": null,
+ "famille_libelle": "Marchés entre 90 k€ et seuils européens",
+ "dateparution": "2026-11-10",
+ "datefindiffusion": "2026-12-01",
+ "datelimitereponse": "2026-12-01T12:00:00+00:00",
+ "nomacheteur": "Eppdcsi - Universcience Etablissement public à caractère industriel et commercial créé par décret interministériel du 3 décembre 2009",
+ "titulaire": null,
+ "perimetre": "FNSimple",
+ "type_procedure": "OUVERT",
+ "soustype_procedure": null,
+ "procedure_libelle": "Procédure Ouverte",
+ "procedure_categorise": "OUVERT/",
+ "nature": "APPEL_OFFRE",
+ "sousnature": null,
+ "nature_libelle": "Avis de marché",
+ "sousnature_libelle": null,
+ "nature_categorise": "appeloffre/standard",
+ "nature_categorise_libelle": "Avis de marché/",
+ "criteres": null,
+ "marche_public_simplifie": null,
+ "marche_public_simplifie_label": null,
+ "etat": "INITIAL",
+ "descripteur_code": [
+  "105"
+ ],
+ "dc": [
+  "105"
+ ],
+ "descripteur_libelle": [
+  "Electricité (travaux)"
+ ],
+ "type_marche": [
+  "TRAVAUX"
+ ],
+ "type_marche_facette": [
+  "Travaux"
+ ],
+ "type_avis": [
+  "5",
+  "1"
+ ],
+ "annonce_lie": null,
+ "annonces_anterieures": null,
+ "source_schema": "3.2.5",
+ "donnees": "{\"FNSimple\": {\"organisme\": {\"nomOfficiel\": \"Eppdcsi - Universcience Etablissement public à caractère industriel et commercial créé par décret interministériel du 3 décembre 2009\", \"typeIdentificationNational\": {\"siret\": \"\"}, \"codeIdentificationNational\": \"51958785100022\", \"ville\": \"Paris\", \"cp\": \"75008\", \"grpCommandes\": {\"non\": \"\"}}, \"initial\": {\"communication\": {\"urlDocConsul\": \"https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematent.login&type=Dce&Idm=1901406\", \"identifiantInterne\": \"26AT-DPAme-19693-B\", \"docSecurite\": {\"oui\": \"\"}, \"urlSecurite\": {\"non\": \"\"}, \"nomContact\": \"Stéphanie Zahn\", \"telContact\": \"[téléphone masqué]\"}, \"procedure\": {\"procedureAdapteeO\": \"\", \"capaciteExercice\": \"Renvoi au règlement de la consultation\", \"capaciteEcoFin\": \"Renvoi au règlement de la consultation\", \"capaciteTech\": \"Renvoi au règlement de la consultation\", \"techAchat\": {\"accordCadre\": \"\"}, \"dateReceptionOffres\": \"2026-12-01T12:00:00\", \"presOffres\": {\"interdite\": \"\"}, \"nbCandidatReduit\": {\"non\": \"\"}, \"attributionSansNegociation\": {\"oui\": \"\"}, \"variantes\": {\"non\": \"\"}, \"categorieAcheteur\": \"CITE DES SCIENCES ET DE L'INDUSTRIE\", \"criteresAttrib\": \"énoncé dans le Rc\"}, \"natureMarche\": {\"intitule\": \"Travaux d'électricité courants forts et courants faibles portant sur les alimentations relatives aux ILOT 04 OUEST et ILOT 03 de la Cité des sciences et de l'industrie\", \"codeCPV\": {\"objetPrincipal\": {\"classPrincipale\": \"45310000\"}}, \"natureMarche\": {\"travaux\": \"\"}, \"description\": \"Accord-cadre à bons de commande mono-attributaire comportant une part forfaitaire en application des articles R.2162-13 et R.2162-14 du code de la commande publique.\\nPour cette part à commandes, l'accord-cadre comprendra sur sa durée totale :\\n- Pas de montant minimum\\n- Un montant maximum sur la durée totale de l'accord-cadre fixé à 60 000 euro(s)  HT\\nProcédure adaptée en application des articles L. 2123-1 et R. 2123-1 du Code de la commande publique\", \"lieuExecution\": \"FR101 - Paris, CITE DES SCIENCES ET DE L'INDUSTRIE\", \"dureeMois\": \"24\", \"tranches\": {\"oui\": \"\"}, \"reservationMarche\": {\"non\": \"\"}, \"lotsMarche\": {\"non\": \"\"}}, \"informComplementaire\": {\"non\": \"\", \"autresInformComplementaire\": \"I - Une visite facultative des locaux peut être organisée au plus tard 6 jours avant la date et heure limites\\nde remise des dossiers.\\nPour toute information sur cette visite, le candidat devra contacter Monsieur Dominique BRUN\\n(dominique.brun@universcience.\\nII - Tranche ferme pour les travaux ILOT 4\\nTranche optionnelle pour les travaux ILOT 3 (articles 4 et suivants CCTP).\\nIII - Le présent accord-cadre prend effet à compter de sa date de notification pour une durée de vingt-quatre (24) mois\"}}}}",
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-109186"
+}

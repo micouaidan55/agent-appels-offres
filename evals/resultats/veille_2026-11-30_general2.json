@@ -1,0 +1,374 @@
+{
+ "26-105969": {
+  "garde": true,
+  "note": 80,
+  "lot_vise": "3",
+  "cout_usd": 0.0003605
+ },
+ "26-105602": {
+  "garde": true,
+  "note": 80,
+  "lot_vise": "Lot n°1",
+  "cout_usd": 0.00036839999999999996
+ },
+ "26-106572": {
+  "garde": true,
+  "note": 78,
+  "lot_vise": "1",
+  "cout_usd": 0.0003614
+ },
+ "26-106948": {
+  "garde": true,
+  "note": 80,
+  "lot_vise": "Lot 1",
+  "cout_usd": 0.0003638
+ },
+ "26-107259": {
+  "garde": true,
+  "note": 80,
+  "lot_vise": null,
+  "cout_usd": 0.0003748
+ },
+ "26-107614": {
+  "garde": true,
+  "note": 72,
+  "lot_vise": "lot 03",
+  "cout_usd": 0.0003855
+ },
+ "26-108542": {
+  "garde": true,
+  "note": 70,
+  "lot_vise": "3",
+  "cout_usd": 0.00038260000000000003
+ },
+ "26-109635": {
+  "garde": true,
+  "note": 15,
+  "lot_vise": "5",
+  "cout_usd": 0.00040439999999999996
+ },
+ "26-109750": {
+  "garde": true,
+  "note": 60,
+  "lot_vise": "5",
+  "cout_usd": 0.00039339999999999997
+ },
+ "26-110500": {
+  "garde": true,
+  "note": 72,
+  "lot_vise": "5",
+  "cout_usd": 0.0003886
+ },
+ "26-110699": {
+  "garde": true,
+  "note": 72,
+  "lot_vise": "5",
+  "cout_usd": 0.000383
+ },
+ "26-111571": {
+  "garde": true,
+  "note": 88,
+  "lot_vise": "2026-36-05",
+  "cout_usd": 0.0003925
+ },
+ "26-112240": {
+  "garde": true,
+  "note": 72,
+  "lot_vise": "2",
+  "cout_usd": 0.000363
+ },
+ "26-112362": {
+  "garde": true,
+  "note": 62,
+  "lot_vise": "lot APHPSU26-037 Lot 8",
+  "cout_usd": 0.0004313
+ },
+ "26-112464": {
+  "garde": true,
+  "note": 45,
+  "lot_vise": "lot 4",
+  "cout_usd": 0.0004002
+ },
+ "26-112765": {
+  "garde": true,
+  "note": 72,
+  "lot_vise": null,
+  "cout_usd": 0.000339
+ },
+ "26-113791": {
+  "garde": true,
+  "note": 72,
+  "lot_vise": "1",
+  "cout_usd": 0.00038310000000000004
+ },
+ "26-114149": {
+  "garde": true,
+  "note": 62,
+  "lot_vise": "3",
+  "cout_usd": 0.00036960000000000004
+ },
+ "26-114175": {
+  "garde": true,
+  "note": 80,
+  "lot_vise": null,
+  "cout_usd": 0.0003555
+ },
+ "26-111618": {
+  "garde": true,
+  "note": 62,
+  "lot_vise": "8",
+  "cout_usd": 0.0004539
+ },
+ "26-111694": {
+  "garde": true,
+  "note": 35,
+  "lot_vise": "S-PF-1904577",
+  "cout_usd": 0.0003744
+ },
+ "26-111809": {
+  "garde": true,
+  "note": 80,
+  "lot_vise": null,
+  "cout_usd": 0.0003575
+ },
+ "26-113885": {
+  "garde": true,
+  "note": 80,
+  "lot_vise": "1",
+  "cout_usd": 0.0003604
+ },
+ "26-114239": {
+  "garde": true,
+  "note": 40,
+  "lot_vise": null,
+  "cout_usd": 0.0003656
+ },
+ "26-109604": {
+  "garde": true,
+  "note": 25,
+  "lot_vise": null,
+  "cout_usd": 0.0003822
+ },
+ "26-106626": {
+  "garde": true,
+  "note": 80,
+  "lot_vise": null,
+  "cout_usd": 0.00039210000000000004
+ },
+ "26-106023": {
+  "garde": true,
+  "note": 70,
+  "lot_vise": "1",
+  "cout_usd": 0.00037089999999999996
+ },
+ "26-106712": {
+  "garde": true,
+  "note": 70,
+  "lot_vise": null,
+  "cout_usd": 0.0003548
+ },
+ "26-108329": {
+  "garde": true,
+  "note": 62,
+  "lot_vise": "2",
+  "cout_usd": 0.0003849
+ },
+ "26-109528": {
+  "garde": true,
+  "note": 72,
+  "lot_vise": "2",
+  "cout_usd": 0.0003763
+ },
+ "26-110449": {
+  "garde": true,
+  "note": 85,
+  "lot_vise": "5",
+  "cout_usd": 0.00037220000000000005
+ },
+ "26-107870": {
+  "garde": true,
+  "note": 62,
+  "lot_vise": "2",
+  "cout_usd": 0.00038110000000000005
+ },
+ "26-107211": {
+  "garde": false,
+  "note": null,
+  "lot_vise": null,
+  "cout_usd": 0.0
+ },
+ "26-110939": {
+  "garde": false,
+  "note": null,
+  "lot_vise": null,
+  "cout_usd": 0.0
+ },
+ "26-115156": {
+  "garde": false,
+  "note": null,
+  "lot_vise": null,
+  "cout_usd": 0.0
+ },
+ "26-113586": {
+  "garde": false,
+  "note": null,
+  "lot_vise": null,
+  "cout_usd": 0.0
+ },
+ "26-112045": {
+  "garde": false,
+  "note": null,
+  "lot_vise": null,
+  "cout_usd": 0.0
+ },
+ "26-106040": {
+  "garde": true,
+  "note": 4,
+  "lot_vise": null,
+  "cout_usd": 0.0003615
+ },
+ "26-108597": {
+  "garde": true,
+  "note": 0,
+  "lot_vise": null,
+  "cout_usd": 0.0007804999999999999
+ },
+ "26-113926": {
+  "garde": true,
+  "note": 22,
+  "lot_vise": "lot 3",
+  "cout_usd": 0.0003875
+ },
+ "26-113959": {
+  "garde": true,
+  "note": 12,
+  "lot_vise": null,
+  "cout_usd": 0.0007992
+ },
+ "26-106477": {
+  "garde": true,
+  "note": 62,
+  "lot_vise": "lot 14",
+  "cout_usd": 0.0004484
+ },
+ "26-114381": {
+  "garde": false,
+  "note": null,
+  "lot_vise": null,
+  "cout_usd": 0.0
+ },
+ "26-111190": {
+  "garde": false,
+  "note": null,
+  "lot_vise": null,
+  "cout_usd": 0.0
+ },
+ "26-113298": {
+  "garde": false,
+  "note": null,
+  "lot_vise": null,
+  "cout_usd": 0.0
+ },
+ "26-113902": {
+  "garde": false,
+  "note": null,
+  "lot_vise": null,
+  "cout_usd": 0.0
+ },
+ "26-115444": {
+  "garde": true,
+  "note": 30,
+  "lot_vise": null,
+  "cout_usd": 0.00038320000000000004
+ },
+ "26-114357": {
+  "garde": true,
+  "note": 45,
+  "lot_vise": "T-PA-1907841",
+  "cout_usd": 0.0003649
+ },
+ "26-109698": {
+  "garde": true,
+  "note": 55,
+  "lot_vise": "1",
+  "cout_usd": 0.0003948
+ },
+ "26-113066": {
+  "garde": false,
+  "note": null,
+  "lot_vise": null,
+  "cout_usd": 0.0
+ },
+ "26-108895": {
+  "garde": true,
+  "note": 40,
+  "lot_vise": "3",
+  "cout_usd": 0.00037720000000000006
+ },
+ "26-109534": {
+  "garde": true,
+  "note": 22,
+  "lot_vise": "1",
+  "cout_usd": 0.00039160000000000003
+ },
+ "26-109213": {
+  "garde": false,
+  "note": null,
+  "lot_vise": null,
+  "cout_usd": 0.0
+ },
+ "26-114963": {
+  "garde": false,
+  "note": null,
+  "lot_vise": null,
+  "cout_usd": 0.0
+ },
+ "26-112012": {
+  "garde": true,
+  "note": 8,
+  "lot_vise": null,
+  "cout_usd": 0.0003874
+ },
+ "26-107955": {
+  "garde": true,
+  "note": 35,
+  "lot_vise": null,
+  "cout_usd": 0.0003703
+ },
+ "26-113209": {
+  "garde": true,
+  "note": 8,
+  "lot_vise": "1",
+  "cout_usd": 0.00037789999999999997
+ },
+ "26-113652": {
+  "garde": true,
+  "note": 12,
+  "lot_vise": null,
+  "cout_usd": 0.00040730000000000003
+ },
+ "26-111387": {
+  "garde": true,
+  "note": 22,
+  "lot_vise": "2",
+  "cout_usd": 0.000365
+ },
+ "26-105448": {
+  "garde": true,
+  "note": 12,
+  "lot_vise": null,
+  "cout_usd": 0.00038639999999999996
+ },
+ "26-110525": {
+  "garde": false,
+  "note": null,
+  "lot_vise": null,
+  "cout_usd": 0.0
+ },
+ "26-105271": {
+  "garde": false,
+  "note": null,
+  "lot_vise": null,
+  "cout_usd": 0.0
+ }
+}

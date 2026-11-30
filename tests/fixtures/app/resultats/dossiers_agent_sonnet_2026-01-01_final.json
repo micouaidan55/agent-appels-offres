@@ -1,0 +1,76 @@
+{
+ "config": "agent_sonnet",
+ "agrege": {
+  "nb": 10,
+  "faux_go": 0,
+  "faux_go_agent": 1,
+  "decision_correcte": [
+   3,
+   10
+  ],
+  "decision_agent_correcte": [
+   7,
+   10
+  ],
+  "eliminatoires_trouvees": [
+   23,
+   31
+  ],
+  "dates_exactes": [
+   24,
+   36
+  ],
+  "pieces_trouvees": [
+   22,
+   114
+  ],
+  "citations_verifiees": [
+   95,
+   100
+  ],
+  "cout_moyen": 0.18,
+  "duree_moyenne": 35
+ },
+ "mesures": [
+  {
+   "idweb": "26-107259",
+   "decision_correcte": true
+  },
+  {
+   "idweb": "26-113791",
+   "decision_correcte": true
+  },
+  {
+   "idweb": "26-114149",
+   "decision_correcte": true
+  },
+  {
+   "idweb": "26-113172",
+   "decision_correcte": false
+  },
+  {
+   "idweb": "26-1",
+   "decision_correcte": false
+  },
+  {
+   "idweb": "26-2",
+   "decision_correcte": false
+  },
+  {
+   "idweb": "26-3",
+   "decision_correcte": false
+  },
+  {
+   "idweb": "26-4",
+   "decision_correcte": false
+  },
+  {
+   "idweb": "26-5",
+   "decision_correcte": false
+  },
+  {
+   "idweb": "26-6",
+   "decision_correcte": false
+  }
+ ]
+}

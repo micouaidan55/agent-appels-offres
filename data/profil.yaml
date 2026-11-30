@@ -1,0 +1,115 @@
+# Entreprise inventée : toute ressemblance avec une société réelle serait fortuite.
+nom: Volta Bièvre
+ville: Arcueil (Val-de-Marne)
+effectif: 25
+chiffre_affaires: 3200000
+metiers:
+  - électricité générale (courants forts)
+  - courants faibles (réseaux informatiques, contrôle d'accès, vidéosurveillance et vidéoprotection, alarmes intrusion et incendie)
+  - éclairage public et éclairage sportif
+  - installation de bornes de recharge pour véhicules électriques
+  - rénovation électrique de bâtiments publics
+mots_cles:
+  - électricité
+  - électrique
+  - courants forts
+  - courants faibles
+  - éclairage
+  - éclairage public
+  - LED
+  - borne de recharge
+  - IRVE
+  - mise en conformité électrique
+  - tableau électrique
+  - sécurité incendie
+  - câblage
+  - vidéoprotection
+  - vidéosurveillance
+  - contrôle d'accès
+  - alarme
+  - luminaire
+  - réhabilitation
+descripteurs:
+  - Électricité
+  - Éclairage
+  - Courants faibles
+  - Illumination
+  - Alarme
+  - Télésurveillance
+  - Détection incendie
+  - Bâtiment
+  - Rénovation
+departements: ["75", "77", "78", "91", "92", "93", "94", "95"]
+qualifications:
+  - Qualifelec E2 (installations électriques, courants forts)
+  - Qualifelec CFA (courants faibles)
+  - Qualifelec IRVE (bornes de recharge)
+  - Qualifelec ECL (éclairage extérieur)
+  - RGE Qualifelec (rénovation énergétique, éclairage performant)
+  - MASE (sécurité des entreprises extérieures)
+assurances:
+  - Assurance décennale en cours de validité (garantie 1 500 000 € par sinistre)
+  - Responsabilité civile professionnelle (garantie 5 000 000 € par sinistre)
+montant_min: 40000
+montant_max: 1500000
+references:
+  - maitre_ouvrage: Ville de Vitry-sur-Seine
+    objet: Rénovation électrique du groupe scolaire Jules Ferry
+    montant: 285000
+    annee: 2025
+    description: Remplacement des tableaux, passage à l'éclairage LED et mise en conformité de 14 classes, travaux réalisés pendant les vacances d'été.
+  - maitre_ouvrage: Ville de Créteil
+    objet: Électricité de l'extension de l'école maternelle Les Bleuets
+    montant: 168000
+    annee: 2024
+    description: Électricité courants forts et faibles d'une extension de 4 classes, réseau informatique et interphonie.
+  - maitre_ouvrage: Ville de Fontenay-sous-Bois
+    objet: Éclairage sportif du gymnase Léo Lagrange
+    montant: 92000
+    annee: 2024
+    description: Remplacement de l'éclairage de la salle par des projecteurs LED à gradation, avec télécommande et comptage d'énergie.
+  - maitre_ouvrage: Département du Val-de-Marne
+    objet: Électricité de la construction du gymnase du collège Pablo Neruda
+    montant: 410000
+    annee: 2023
+    description: Lot électricité complet (courants forts, éclairage, sécurité incendie) d'un gymnase neuf de 1 800 m².
+  - maitre_ouvrage: Office public de l'habitat du Val-de-Marne
+    objet: Réhabilitation électrique de 120 logements, résidence des Lilas
+    montant: 870000
+    annee: 2025
+    description: Mise aux normes des colonnes montantes, remplacement des tableaux d'abonné et des VMC dans 120 logements occupés.
+  - maitre_ouvrage: Immobilière sociale de l'Essonne
+    objet: Électricité de la construction de 48 logements sociaux
+    montant: 640000
+    annee: 2023
+    description: Lot électricité d'un programme neuf RE2020 avec parties communes, parking et pré-équipement des bornes de recharge.
+  - maitre_ouvrage: Ville de Choisy-le-Roi
+    objet: Rénovation de l'éclairage public, quartiers nord
+    montant: 330000
+    annee: 2024
+    description: Remplacement de 420 luminaires par des LED avec abaissement nocturne, sur trois quartiers.
+  - maitre_ouvrage: Ville de Saint-Maur-des-Fossés
+    objet: Éclairage public des allées du parc de la Pie
+    montant: 78000
+    annee: 2022
+    description: Création de 60 points lumineux solaires et LED, tranchées et raccordement au réseau.
+  - maitre_ouvrage: Communauté d'agglomération Grand Paris Sud
+    objet: Déploiement de 40 bornes de recharge pour véhicules électriques
+    montant: 520000
+    annee: 2025
+    description: Fourniture, pose et raccordement de 40 points de charge sur 12 parkings publics, avec supervision à distance.
+  - maitre_ouvrage: Ville d'Ivry-sur-Seine
+    objet: Installation de 8 bornes de recharge au parking de l'hôtel de ville
+    montant: 30000
+    annee: 2023
+    description: Création de 8 points de charge, tableau dédié et délestage dynamique.
+  - maitre_ouvrage: Lycée professionnel Gustave Eiffel (Région Île-de-France)
+    objet: Câblage courants faibles et contrôle d'accès du lycée
+    montant: 145000
+    annee: 2024
+    description: Réseau informatique de 3 bâtiments, wifi, vidéosurveillance et contrôle d'accès par badge.
+  - maitre_ouvrage: Centre hospitalier intercommunal de Villeneuve-Saint-Georges
+    objet: Remplacement de l'alarme incendie et des courants faibles du pavillon B
+    montant: 215000
+    annee: 2022
+    description: Système de sécurité incendie de catégorie A, appel malade et câblage, chantier en site occupé par phases.

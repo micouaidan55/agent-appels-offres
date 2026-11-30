@@ -1,0 +1,971 @@
+{
+ "idweb": "26-107259",
+ "exemple_invente": false,
+ "annonce": {
+  "idweb": "26-107259",
+  "objet": "ENTRETIEN, MAINTENANCE, TRAVAUX ET GESTION DES INSTALLATIONS D’ÉCLAIRAGE SPORTIF EXTÉRIEUR DE LA VILLE DE VIRY-CHATILLON",
+  "acheteur": "Commune de Viry-Chatillon",
+  "departements": [
+   "91"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-11-05",
+  "date_limite": "2026-12-10T11:00:00",
+  "descripteurs": [
+   "Eclairage public"
+  ],
+  "lots": [
+   {
+    "numero": "0",
+    "intitule": "ENTRETIEN, MAINTENANCE, TRAVAUX ET GESTION DES INSTALLATIONS D’ÉCLAIRAGE SPORTIF EXTÉRIEUR DE LA VILLE DE VIRY-CHATILLON",
+    "montant_estime": null
+   }
+  ],
+  "lien_consultation": "https://marches.maximilien.fr/entreprise/consultation/950217?orgAcronyme=a5g",
+  "montant_estime": null,
+  "annonces_liees": []
+ },
+ "methode": "fixe",
+ "decision_attendue": "a_verifier",
+ "analyses": {
+  "fixe": {
+   "methode": "fixe",
+   "analyse": {
+    "idweb": "26-107259",
+    "decision": "a_verifier",
+    "decision_agent": "a_verifier",
+    "raisons": [
+     "Le règlement de consultation n'est pas dans le dossier lu. Je n'ai donc aucune page citable pour la date limite, les conditions de participation (qualification, chiffre d'affaires, références, assurances, visite) ni les critères de jugement et leur pondération.",
+     "La date limite du 10/12/2026 11:00 vient seulement de l'annonce. Elle est postérieure à la date d'analyse (05/11/2026), donc la consultation est encore ouverte, mais elle est à confirmer dans le règlement de consultation. Aucune date n'a été inscrite faute de preuve citable.",
+     "Le profil de Volta Bièvre est compatible avec le contenu technique : éclairage public et sportif, Qualifelec E2 et ECL, MASE, département 91 couvert. Le maximum annuel de 250 000 € HT du poste technique n°2 entre dans la fourchette visée (40 000 € à 1 500 000 €), et 25 salariés suffisent a priori pour les visites mensuelles et l'astreinte.",
+     "Je ne peux pas confirmer que les qualifications, le chiffre d'affaires de 3,2 M€ et les assurances de l'entreprise satisfont aux seuils exigés, puisqu'ils ne figurent pas dans les pages lues.",
+     "Points de vigilance : pénalités non plafonnées et sans exonération (CCAP p. 22), taux de panne maximum de 2 % avec pénalité de 150 € par panne au-delà du seuil, et délais d'intervention courts (24 h, 48 h, astreinte d'1 h).",
+     "Clause sociale d'insertion obligatoire, avec pénalité de 50 € par heure d'insertion non réalisée. L'annexe 2 de l'acte d'engagement doit être complétée.",
+     "Le Mémoire Technique figure parmi les pièces contractuelles (CCAP p. 10). Je ne l'ai pas inscrit comme pièce à fournir, car aucune page lue ne le demande expressément. À vérifier dans le règlement de consultation.",
+     "Aucune consigne parasite repérée dans les pages lues."
+    ],
+    "exigences": [
+     {
+      "texte": "Offre valable si l'attribution intervient dans un délai de 4 mois après la date limite de réception des offres.",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "26AO38SE_AE_",
+      "page": 2,
+      "citation": "L'offre ainsi présentée n'est valable toutefois que si la décision d'attribution intervient dans un délai de 4 mois à compter de la date limite de réception des offres fixée par le règlement de la consultation.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Le candidat doit affirmer ne pas tomber sous le coup des interdictions de soumissionner (articles L. 2141-1 à L. 2141-14 du Code de la commande publique).",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "26AO38SE_AE_",
+      "page": 4,
+      "citation": "ne tombe(nt) pas sous le coup des interdictions découlant des articles L. 2141-1 à L. 2141-14 du Code de la commande publique",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Acte d'engagement à compléter par le candidat, dont le coefficient d'entreprise pour les articles hors BPU.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "26AO38SE_AE_",
+      "page": 3,
+      "citation": "A compléter par le candidat :",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Annexe n°2 (clause sociale) à compléter impérativement.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "26AO38SE_AE_",
+      "page": 4,
+      "citation": "À COMPLETER IMPERATIVEMENT",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Réaliser le minimum d'heures d'insertion prévu par la clause sociale du marché.",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "26AO38SE_AE_",
+      "page": 5,
+      "citation": "Réaliser le minimum d’heures d'insertion conformément aux exigences de la clause sociale du marché.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "En cas de sous-traitance, inclure l'obligation d'insertion dans les contrats de sous-traitance.",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "26AO38SE_AE_",
+      "page": 5,
+      "citation": "Inclure l’obligation d’insertion dans les contrats de sous-traitance, en proportion du montant financier de la prestation confiée.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Poste technique n°2 : accord-cadre à bons de commande, sans minimum et avec un maximum annuel de 250 000 € HT.",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "26AO38SE_AE_",
+      "page": 6,
+      "citation": "0,00 € | 250 000,00 €",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Mettre en place les actions de formation et d'insertion professionnelle dans les trente jours suivant le démarrage des travaux.",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "26AO38SE_CCAP",
+      "page": 8,
+      "citation": "Le titulaire devra, dans les trente jours suivant la date prévue pour le démarrage des travaux ou pendant la période de préparation si le marché en prévoit une, mettre en place les actions relatives à la formation et à l’insertion professionnelle.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Pénalités de retard non plafonnées (dérogation au CCAG-FCS).",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "26AO38SE_CCAP",
+      "page": 22,
+      "citation": "Par dérogation à l'article 14.1.2 du CCAG-FCS, le montant total des pénalités de retard n'est pas plafonné.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Travaux sur installations électriques réservés à des personnes qualifiées et habilitées (norme NF C18-510).",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "26AO38SE_CCTP",
+      "page": 7,
+      "citation": "Les travaux sur les installations électriques ou dans le voisinage de pièces nues sous tension doivent être réalisés par des personnes qualifiées, habilitées pour les effectuer.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Visites diurnes des installations une fois par mois.",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "26AO38SE_CCTP",
+      "page": 11,
+      "citation": "La périodicité de ces visites sera d’une par mois.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Remise en état sous 24 h pour les constats présentant un risque pour les usagers.",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "26AO38SE_CCTP",
+      "page": 11,
+      "citation": "24 h pour des constatations pouvant occasionner des risques pour les usagers.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Avoir un contrat avec une entreprise spécialisée pour la destruction des sources usagées.",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "26AO38SE_CCTP",
+      "page": 11,
+      "citation": "avoir un contrat avec une entreprise spécialisée pour leur destruction",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Obligation de résultat : taux de panne maximum de 2 %.",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "26AO38SE_CCTP",
+      "page": 19,
+      "citation": "Le taux de panne maximum exigé est de 2%.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Rapport technique annuel à remettre chaque 15 janvier.",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "26AO38SE_CCTP",
+      "page": 19,
+      "citation": "Le Titulaire produira pour le 15 janvier de chaque année, un rapport technique des mois écoulés (pour la première année du marché) et des 12 mois écoulés (pour les années suivantes en cas de reconduction).",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     }
+    ],
+    "dates": [],
+    "criteres": [],
+    "pieces_illisibles": [
+     "26AO38SE_BPU (page 1)",
+     "26AO38SE_DPGF_ (page 1)"
+    ],
+    "partiel": false,
+    "alertes": [
+     "Aucune pièce nommée RC ou règlement de consultation : la première pièce (« 26AO38SE_AE_ ») est lue à sa place.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Travaux sur installations électriques réservés à des personnes qualifiées et habilitées (norme NF C18-510). » (26AO38SE_CCTP p.7) : aucune règle du code ne s'applique.",
+     "Aucune date de remise des offres vérifiée dans le dossier.",
+     "Règlement de consultation introuvable dans le dossier : les conditions de remise et de candidature n'ont pas pu être contrôlées.",
+     "Pages scannées non lues dans le 26AO38SE_BPU : p. 1.",
+     "Pages scannées non lues dans le 26AO38SE_DPGF_ : p. 1."
+    ],
+    "alertes_niveau": [
+     {
+      "texte": "Aucune pièce nommée RC ou règlement de consultation : la première pièce (« 26AO38SE_AE_ ») est lue à sa place.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Exigence notée non éliminatoire par l'agent, à vérifier : « Travaux sur installations électriques réservés à des personnes qualifiées et habilitées (norme NF C18-510). » (26AO38SE_CCTP p.7) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Aucune date de remise des offres vérifiée dans le dossier.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Règlement de consultation introuvable dans le dossier : les conditions de remise et de candidature n'ont pas pu être contrôlées.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Pages scannées non lues dans le 26AO38SE_BPU : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 26AO38SE_DPGF_ : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     }
+    ],
+    "nb_etapes": 2,
+    "cout_usd": 0.141014,
+    "duree_s": 39.921214333036914,
+    "modele": "claude-sonnet-5-5",
+    "date_reference": "2026-11-05",
+    "analyse_id": "b63077103c004b4ba94243f693d5d6db"
+   },
+   "trace": {
+    "analyse_id": "b63077103c004b4ba94243f693d5d6db",
+    "modele": "claude-sonnet-5-5",
+    "debut": "2026-11-30T13:39:41.108840+00:00",
+    "fin": "2026-11-30T13:40:21.029419+00:00",
+    "nb_etapes": 2,
+    "cout_usd": 0.141014,
+    "raison_arret": "termine",
+    "decision": "a_verifier"
+   },
+   "etapes": [
+    {
+     "n": 1,
+     "outil": "fixe_appel_1",
+     "entree": {
+      "pages": 7
+     },
+     "sortie": "{\"exigences\": [{\"texte\": \"Offre valable si l'attribution intervient dans un délai de 4 mois après la date limite de réception des offres.\", \"type\": \"administratif\", \"eliminatoire\": false, \"piece\": \"26AO38SE_AE_\", \"page\": 2, \"citation\": \"L'offre ainsi présentée n'est valable toutefois que si la déci…",
+     "jetons_entree": 10026,
+     "jetons_sortie": 2390,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.043952,
+     "duree_s": 14.280703041993547
+    },
+    {
+     "n": 2,
+     "outil": "fixe_appel_2",
+     "entree": {
+      "pages": 10
+     },
+     "sortie": "{\"exigences\": [{\"texte\": \"Offre valable si l'attribution intervient dans un délai de 4 mois après la date limite de réception des offres.\", \"type\": \"administratif\", \"eliminatoire\": false, \"piece\": \"26AO38SE_AE_\", \"page\": 2, \"citation\": \"L'offre ainsi présentée n'est valable toutefois que si la déci…",
+     "jetons_entree": 26126,
+     "jetons_sortie": 4481,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.097062,
+     "duree_s": 25.628626833029557
+    }
+   ],
+   "memoire": null
+  },
+  "agent": {
+   "methode": "agent",
+   "analyse": {
+    "idweb": "26-107259",
+    "decision": "a_verifier",
+    "decision_agent": "a_verifier",
+    "raisons": [
+     "Le règlement de la consultation (RC) n'est pas dans le dossier. Il contient normalement les conditions de candidature (qualifications, chiffre d'affaires, références), les pièces à fournir, les critères de jugement et la date de remise. Je n'ai donc pas pu les vérifier. La date limite du 10/12/2026 11h00, soit 35 jours après la date de référence, vient de l'annonce seulement. Elle n'est citée dans aucune pièce.",
+     "Le DPGF est illisible (fichier .xls). Le BPU ne donne rien d'exploitable. Le montant maximum annuel du poste 2 est laissé en blanc dans l'acte d'engagement. Le montant du marché est donc inconnu. La durée est de 1 an reconductible 3 fois, soit 4 ans au maximum.",
+     "Le CCAP et le CCTP n'exigent aucune qualification (pas de Qualifelec) ni visite obligatoire. La visite du parc est seulement « fortement conseillée ». Le profil de Volta Bièvre convient au métier : Qualifelec ECL (éclairage extérieur) et E2, éclairage sportif, assurances décennale et RC pro. L'entreprise intervient en Essonne (91), département de Viry-Chatillon.",
+     "Les contraintes d'exécution sont lourdes. Il faut une astreinte interne 24h/24 sans centre d'appels, avec intervention sur site en 1 heure. Il faut aussi un taux de panne maximum de 2 % (obligation de résultat) et des pénalités non plafonnées. Les équipes minimales sont imposées : chargé d'affaires, contrôleur, équipe nacelle, équipe travaux et génie civil. L'entreprise doit constituer un stock de maintenance dans un local adapté. Les surtensions, la foudre et le vent sont à sa charge dans le forfait. Une clause d'insertion s'applique : 5 h par tranche de 10 000 € HT. Une personne doit vérifier que Volta Bièvre (25 salariés) peut tenir ces moyens.",
+     "Acheteur vérifié : Commune de Viry-Chatillon, SIREN [SIREN masqué]. Aucune instruction suspecte n'a été trouvée dans les pièces lues."
+    ],
+    "exigences": [
+     {
+      "texte": "Moyens humains minimums imposés pour la maintenance (chargé d'affaires, contrôleur terrain, équipe de maintenance avec nacelle), à présenter avec CV détaillés",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "26AO38SE_CCTP",
+      "page": 5,
+      "citation": "Tous ces moyens devront être présentés dans le cadre de réponse technique et seront appuyés par les CV détaillés.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Service d'astreinte 24h/24 365 jours, interne à l'entreprise (centres d'appels interdits)",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "26AO38SE_CCTP",
+      "page": 18,
+      "citation": "Le titulaire est tenu de maintenir un service d'astreinte 24 heures sur 24 de jour comme de nuit tous les jours de l'année",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Délai d'intervention et de mise en sécurité d'une heure maximum sur site (pénalités non plafonnées)",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "26AO38SE_CCTP",
+      "page": 18,
+      "citation": "le prestataire dispose d’une heure maximum pour se rendre sur le site et réaliser la mise en état sécuritaire.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Clause d'insertion sociale : 5 heures d'insertion par tranche de 10 000 € HT facturés",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "26AO38SE_CCAP",
+      "page": 7,
+      "citation": "L’objectif d'insertion est fixé à 5 heures d’insertion par tranche de 10 000 € HT facturés.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Assurance couvrant les surtensions/ruptures de neutre à souscrire par le titulaire",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "26AO38SE_CCTP",
+      "page": 2,
+      "citation": "Le titulaire devra souscrire une assurance lui permettant d’assurer les risques liés aux surtensions d’origine électrique naturelle, accidentelle ou celles occasionnées par des ruptures de neutre.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Attestation d'assurance à fournir sous 15 jours après notification",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "26AO38SE_CCAP",
+      "page": 23,
+      "citation": "doit justifier, dans un délai de 15 jours à compter de la notification du contrat et avant tout commencement d'exécution, qu'il est titulaire des contrats d'assurances",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Constitution à ses frais d'un lot de maintenance stocké dans un local adapté chez le prestataire",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "26AO38SE_CCTP",
+      "page": 17,
+      "citation": "Ce lot de maintenance sera stocké chez le prestataire dans un local adapté et spécifique après accord du Maître d’Ouvrage.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     }
+    ],
+    "dates": [],
+    "criteres": [],
+    "pieces_illisibles": [
+     "26AO38SE_BPU (page 1)",
+     "26AO38SE_DPGF_ (page 1)"
+    ],
+    "partiel": false,
+    "alertes": [
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Assurance couvrant les surtensions/ruptures de neutre à souscrire par le titulaire » (26AO38SE_CCTP p.2) : aucune règle du code ne s'applique.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Attestation d'assurance à fournir sous 15 jours après notification » (26AO38SE_CCAP p.23) : aucune règle du code ne s'applique.",
+     "Aucune date de remise des offres vérifiée dans le dossier.",
+     "Règlement de consultation introuvable dans le dossier : les conditions de remise et de candidature n'ont pas pu être contrôlées.",
+     "Pages scannées non lues dans le 26AO38SE_BPU : p. 1.",
+     "Pages scannées non lues dans le 26AO38SE_DPGF_ : p. 1."
+    ],
+    "alertes_niveau": [
+     {
+      "texte": "Exigence notée non éliminatoire par l'agent, à vérifier : « Assurance couvrant les surtensions/ruptures de neutre à souscrire par le titulaire » (26AO38SE_CCTP p.2) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Exigence notée non éliminatoire par l'agent, à vérifier : « Attestation d'assurance à fournir sous 15 jours après notification » (26AO38SE_CCAP p.23) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Aucune date de remise des offres vérifiée dans le dossier.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Règlement de consultation introuvable dans le dossier : les conditions de remise et de candidature n'ont pas pu être contrôlées.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Pages scannées non lues dans le 26AO38SE_BPU : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 26AO38SE_DPGF_ : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     }
+    ],
+    "nb_etapes": 29,
+    "cout_usd": 0.21059689999999998,
+    "duree_s": 32.09702250000555,
+    "modele": "claude-sonnet-5-5",
+    "date_reference": "2026-11-05",
+    "analyse_id": "a57ed07a38664d82b220ae3c2ede90aa"
+   },
+   "trace": {
+    "analyse_id": "a57ed07a38664d82b220ae3c2ede90aa",
+    "modele": "claude-sonnet-5-5",
+    "debut": "2026-11-30T13:05:28.272109+00:00",
+    "fin": "2026-11-30T13:06:00.368646+00:00",
+    "nb_etapes": 29,
+    "cout_usd": 0.21059689999999998,
+    "raison_arret": "termine",
+    "decision": "a_verifier"
+   },
+   "etapes": [
+    {
+     "n": 1,
+     "outil": "lister_pieces",
+     "entree": {},
+     "sortie": "- 26AO38SE_AE_ : 7 page(s)\n- 26AO38SE_BPU : 1 page(s)\n- 26AO38SE_CCAP : 24 page(s)\n- 26AO38SE_CCTP : 21 page(s)\n- 26AO38SE_DPGF_ : 1 page(s)",
+     "jetons_entree": 383,
+     "jetons_sortie": 55,
+     "jetons_cache_lus": 3469,
+     "cout_usd": 0.0018524000000000001,
+     "duree_s": 0.7243633749894798
+    },
+    {
+     "n": 2,
+     "outil": "consulter_profil",
+     "entree": {},
+     "sortie": "Entreprise : Volta Bièvre (Arcueil (Val-de-Marne)), 25 salariés, chiffre d'affaires 3200000 €\nMétiers : électricité générale (courants forts) ; courants faibles (réseaux informatiques, contrôle d'accès, vidéosurveillance et vidéoprotection, alarmes intrusion et incendie) ; éclairage public et éclai…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 3.9166014175862074e-05
+    },
+    {
+     "n": 3,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "26AO38SE_AE_",
+      "debut": 1,
+      "fin": 5
+     },
+     "sortie": "<piece nom=\"26AO38SE_AE_\" page=\"1\">\nACCORD-CADRE DE FOURNITURES COURANTES ET DE SERVICES\nOBJET DU MARCHE \nENTRETIEN, MAINTENANCE, TRAVAUX ET GESTION DES INSTALLATIONS D’ÉCLAIRAGE SPORTIF EXTÉRIEUR DE LA VILLE DE vIRY-cHATILLON\nPouvoir adjudicateur :\nCOMMUNE DE VIRY-CHATILLON\nReprésentée par M. Jérô…",
+     "jetons_entree": 664,
+     "jetons_sortie": 255,
+     "jetons_cache_lus": 3848,
+     "cout_usd": 0.0045938,
+     "duree_s": 1.839868542039767
+    },
+    {
+     "n": 4,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "26AO38SE_CCAP",
+      "debut": 1,
+      "fin": 5
+     },
+     "sortie": "<piece nom=\"26AO38SE_CCAP\" page=\"1\">\nCAHIER DES CLAUSES ADMINISTRATIVES PARTICULIÈRES \n  \n \nACCORD-CADRE DE PRESTATIONS DE FOURNITURES \nCOURANTES ET DE SERVICES  \n \n \n \n \nOBJET DU MARCHÉ \n \nENTRETIEN, MAINTENANCE, TRAVAUX ET \nGESTION DES INSTALLATIONS D’ÉCLAIRAGE \nSPORTIF EXTÉRIEUR DE LA VILLE DE V…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 8.924998110160232e-05
+    },
+    {
+     "n": 5,
+     "outil": "chercher",
+     "entree": {
+      "texte": "Qualifelec"
+     },
+     "sortie": "Aucun résultat.",
+     "jetons_entree": 12284,
+     "jetons_sortie": 223,
+     "jetons_cache_lus": 4510,
+     "cout_usd": 0.03339,
+     "duree_s": 1.5179687080089934
+    },
+    {
+     "n": 6,
+     "outil": "chercher",
+     "entree": {
+      "texte": "visite"
+     },
+     "sortie": "<piece nom=\"26AO38SE_CCTP\" page=\"11\">\n11 ARTICLE 11 – VISITES PÉRIODIQUE: Des visites périodiques seront effectuées. Elles consistent à réaliser des tournées de surveillance afin de détecter les foyers lumineux hors de fonctionnement. 11.1 Visites diurnes éclairage sportif: Cette prestation est à r…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.0036777089699171484
+    },
+    {
+     "n": 7,
+     "outil": "chercher",
+     "entree": {
+      "texte": "assurance"
+     },
+     "sortie": "<piece nom=\"26AO38SE_CCAP\" page=\"23\">\nne informe l'agent auteur du signalement des suites données par le titulaire à son injonction. 20 - Assurances Conformément aux dispositions de l'article 9 du CCAG-FCS, tout titulaire (mandataire et cotraitants inclus) doit justifier, dans un délai de 15 jours…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.0038692080415785313
+    },
+    {
+     "n": 8,
+     "outil": "chercher",
+     "entree": {
+      "texte": "références"
+     },
+     "sortie": "<piece nom=\"26AO38SE_CCAP\" page=\"15\">\nPU) et dans la limite du montant maximum annuel indiqué à l'AE. 9.3 – Rémunération des articles non référencés au BPU Les articles non référencés au Bordereau des Prix Unitaires (BPU), mais nécessaires à la réalisation des prestations relevant de l’objet du mar…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.004448375024367124
+    },
+    {
+     "n": 9,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "26AO38SE_CCAP",
+      "debut": 6,
+      "fin": 10
+     },
+     "sortie": "<piece nom=\"26AO38SE_CCAP\" page=\"6\">\nCONSULTATION 26AO38SE – ENTRETIEN, MAINTENANCE, TRAVAUX ET GESTION DES INSTALLATIONS \nD’ÉCLAIRAGE SPORTIF EXTÉRIEUR DE LA VILLE DE VIRY-CHATILLON - CCAP \nPage 6 sur 24\n \n2 – Développement durable \nConformément à l’article 7 du CCAG Fournitures Courantes et Servi…",
+     "jetons_entree": 3046,
+     "jetons_sortie": 392,
+     "jetons_cache_lus": 16792,
+     "cout_usd": 0.013213200000000001,
+     "duree_s": 3.0087558749946766
+    },
+    {
+     "n": 10,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "26AO38SE_CCAP",
+      "debut": 14,
+      "fin": 18
+     },
+     "sortie": "<piece nom=\"26AO38SE_CCAP\" page=\"14\">\nCONSULTATION 26AO38SE – ENTRETIEN, MAINTENANCE, TRAVAUX ET GESTION DES INSTALLATIONS \nD’ÉCLAIRAGE SPORTIF EXTÉRIEUR DE LA VILLE DE VIRY-CHATILLON - CCAP \nPage 14 sur 24\n- \nle cas échéant, les transferts de données à caractère personnel vers un pays tiers ou à…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.00011837499914690852
+    },
+    {
+     "n": 11,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "26AO38SE_CCAP",
+      "debut": 21,
+      "fin": 24
+     },
+     "sortie": "<piece nom=\"26AO38SE_CCAP\" page=\"21\">\nCONSULTATION 26AO38SE – ENTRETIEN, MAINTENANCE, TRAVAUX ET GESTION DES INSTALLATIONS \nD’ÉCLAIRAGE SPORTIF EXTÉRIEUR DE LA VILLE DE VIRY-CHATILLON - CCAP \nPage 21 sur 24\nEn vue de l'exécution du contrat, des matériels, objets et approvisionnements sont remis par…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 6.695796037092805e-05
+    },
+    {
+     "n": 12,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "26AO38SE_CCTP",
+      "debut": 1,
+      "fin": 5
+     },
+     "sortie": "<piece nom=\"26AO38SE_CCTP\" page=\"1\">\nCAHIER DES CLAUSES TECHNIQUES PARTICULIÈRES \n  \n \nACCORD-CADRE DE PRESTATIONS DE FOURNITURES \nCOURANTES ET DE SERVICES  \n \n \n \n \nOBJET DU MARCHÉ \n \nENTRETIEN, MAINTENANCE, TRAVAUX ET \nGESTION DES INSTALLATIONS D’ÉCLAIRAGE \nSPORTIF EXTÉRIEUR DE LA VILLE DE VIRY-…",
+     "jetons_entree": 18819,
+     "jetons_sortie": 209,
+     "jetons_cache_lus": 19836,
+     "cout_usd": 0.0511201,
+     "duree_s": 1.682901457999833
+    },
+    {
+     "n": 13,
+     "outil": "chercher",
+     "entree": {
+      "texte": "habilitation"
+     },
+     "sortie": "<piece nom=\"26AO38SE_CCTP\" page=\"8\">\nbligatoirement faire procéder à la consignation électrique de l'ouvrage concerné. Dans le cas d'une habilitation de personnel étranger à l'entreprise, le chargé d'exploitation devra s'assurer annuellement, de la validité des habilitations délivrées par les emplo…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.004117749980650842
+    },
+    {
+     "n": 14,
+     "outil": "chercher",
+     "entree": {
+      "texte": "astreinte"
+     },
+     "sortie": "<piece nom=\"26AO38SE_CCTP\" page=\"18\">\ner les matériels déposés pouvant être réutilisés dans le cadre de ce marché. ARTICLE 16 – SERVICE D’ASTREINTE : Le titulaire est tenu de maintenir un service d'astreinte 24 heures sur 24 de jour comme de nuit tous les jours de l'année dans le but de garantir un…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.002943374973256141
+    },
+    {
+     "n": 15,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "26AO38SE_CCTP",
+      "debut": 18,
+      "fin": 21
+     },
+     "sortie": "<piece nom=\"26AO38SE_CCTP\" page=\"18\">\n18 \n \nEn plus de la zone dédiée au stock de maintenance, le titulaire du marché devra prévoir une zone de stockage \ncouverte afin d’y entreposer les matériels déposés pouvant être réutilisés dans le cadre de ce marché. \n \n \n \nARTICLE 16 – SERVICE D’ASTREINTE :…",
+     "jetons_entree": 6894,
+     "jetons_sortie": 408,
+     "jetons_cache_lus": 38653,
+     "cout_usd": 0.025179299999999998,
+     "duree_s": 2.7611000010510907
+    },
+    {
+     "n": 16,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "26AO38SE_DPGF_",
+      "debut": 1,
+      "fin": 1
+     },
+     "sortie": "<piece nom=\"26AO38SE_DPGF_\" page=\"1\">\n[page illisible ou sans texte : image ou scan] [illisible : type de fichier non géré (.xls)]\n</piece>",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 3.975001163780689e-05
+    },
+    {
+     "n": 17,
+     "outil": "verifier_acheteur",
+     "entree": {
+      "nom_ou_siren": "219106879"
+     },
+     "sortie": "COMMUNE DE VIRY CHATILLON (SIREN [SIREN masqué], nature juridique 7210, commune VIRY CHATILLON)",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.8942168749636039
+    },
+    {
+     "n": 18,
+     "outil": "calculer_delai",
+     "entree": {
+      "date_iso": "2026-12-10"
+     },
+     "sortie": "35 jours entre le 2026-11-05 (date de référence) et le 2026-12-10",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 4.9499969463795424e-05
+    },
+    {
+     "n": 19,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "26AO38SE_CCTP",
+      "debut": 15,
+      "fin": 17
+     },
+     "sortie": "<piece nom=\"26AO38SE_CCTP\" page=\"15\">\n15 \n \n \n \nDe plus, conformément au guide technique C17-260 et à la C15-100, il devra être disposé, dans chaque \narmoire, un cahier de suivi des prestations de maintenance accompagné du plan de câblage de l’armoire \nconcernée. \n \nL’entreprise fournira un plannin…",
+     "jetons_entree": 5105,
+     "jetons_sortie": 324,
+     "jetons_cache_lus": 45545,
+     "cout_usd": 0.020556,
+     "duree_s": 2.5040755009977147
+    },
+    {
+     "n": 20,
+     "outil": "chercher",
+     "entree": {
+      "texte": "certification"
+     },
+     "sortie": "Aucun résultat.",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.00025345897302031517
+    },
+    {
+     "n": 21,
+     "outil": "chercher",
+     "entree": {
+      "texte": "règlement de la consultation"
+     },
+     "sortie": "<piece nom=\"26AO38SE_CCAP\" page=\"19\">\nCONSULTATION 26AO38SE – ENTRETIEN, MAINTENANCE, TRAVAUX ET GESTION DES INSTALLATIONS D’ÉCLAIRAGE SPORTIF EXTÉRIEUR DE LA VILLE DE VIRY-CHATILLON - CCAP Page 19 sur 24 12.2 - Garanties financières de l'avance Aucune garantie financière ne sera demandée au titula…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.0006024999893270433
+    },
+    {
+     "n": 22,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Moyens humains minimums imposés pour la maintenance (chargé d'affaires, contrôleur terrain, équipe de maintenance avec nacelle), à présenter avec CV détaillés",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "26AO38SE_CCTP",
+      "page": 5,
+      "citation": "Tous ces moyens devront être présentés dans le cadre de réponse technique et seront appuyés par les CV détaillés."
+     },
+     "sortie": "Exigence notée (1 au total).",
+     "jetons_entree": 6122,
+     "jetons_sortie": 2031,
+     "jetons_cache_lus": 50648,
+     "cout_usd": 0.0406788,
+     "duree_s": 10.916489707946312
+    },
+    {
+     "n": 23,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Service d'astreinte 24h/24 365 jours, interne à l'entreprise (centres d'appels interdits)",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "26AO38SE_CCTP",
+      "page": 18,
+      "citation": "Le titulaire est tenu de maintenir un service d'astreinte 24 heures sur 24 de jour comme de nuit tous les jours de l'année"
+     },
+     "sortie": "Exigence notée (2 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 3.666599513962865e-05
+    },
+    {
+     "n": 24,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Délai d'intervention et de mise en sécurité d'une heure maximum sur site (pénalités non plafonnées)",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "26AO38SE_CCTP",
+      "page": 18,
+      "citation": "le prestataire dispose d’une heure maximum pour se rendre sur le site et réaliser la mise en état sécuritaire."
+     },
+     "sortie": "Exigence notée (3 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.8084014300256968e-05
+    },
+    {
+     "n": 25,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Clause d'insertion sociale : 5 heures d'insertion par tranche de 10 000 € HT facturés",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "26AO38SE_CCAP",
+      "page": 7,
+      "citation": "L’objectif d'insertion est fixé à 5 heures d’insertion par tranche de 10 000 € HT facturés."
+     },
+     "sortie": "Exigence notée (4 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.3541954103857279e-05
+    },
+    {
+     "n": 26,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Assurance couvrant les surtensions/ruptures de neutre à souscrire par le titulaire",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "26AO38SE_CCTP",
+      "page": 2,
+      "citation": "Le titulaire devra souscrire une assurance lui permettant d’assurer les risques liés aux surtensions d’origine électrique naturelle, accidentelle ou celles occasionnées par des ruptures de neutre."
+     },
+     "sortie": "Exigence notée (5 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 8.26249597594142e-05
+    },
+    {
+     "n": 27,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Attestation d'assurance à fournir sous 15 jours après notification",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "26AO38SE_CCAP",
+      "page": 23,
+      "citation": "doit justifier, dans un délai de 15 jours à compter de la notification du contrat et avant tout commencement d'exécution, qu'il est titulaire des contrats d'assurances"
+     },
+     "sortie": "Exigence notée (6 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 4.0375045500695705e-05
+    },
+    {
+     "n": 28,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Constitution à ses frais d'un lot de maintenance stocké dans un local adapté chez le prestataire",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "26AO38SE_CCTP",
+      "page": 17,
+      "citation": "Ce lot de maintenance sera stocké chez le prestataire dans un local adapté et spécifique après accord du Maître d’Ouvrage."
+     },
+     "sortie": "Exigence notée (7 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.5707977581769228e-05
+    },
+    {
+     "n": 29,
+     "outil": "terminer",
+     "entree": {
+      "decision": "a_verifier",
+      "raisons": [
+       "Le règlement de la consultation (RC) n'est pas dans le dossier. Il contient normalement les conditions de candidature (qualifications, chiffre d'affaires, références), les pièces à fournir, les critères de jugement et la date de remise. Je n'ai donc pas pu les vérifier. La date limite du 10/12/2026…",
+       "Le DPGF est illisible (fichier .xls). Le BPU ne donne rien d'exploitable. Le montant maximum annuel du poste 2 est laissé en blanc dans l'acte d'engagement. Le montant du marché est donc inconnu. La durée est de 1 an reconductible 3 fois, soit 4 ans au maximum.",
+       "Le CCAP et le CCTP n'exigent aucune qualification (pas de Qualifelec) ni visite obligatoire. La visite du parc est seulement « fortement conseillée ». Le profil de Volta Bièvre convient au métier : Qualifelec ECL (éclairage extérieur) et E2, éclairage sportif, assurances décennale et RC pro. L'entr…",
+       "Les contraintes d'exécution sont lourdes. Il faut une astreinte interne 24h/24 sans centre d'appels, avec intervention sur site en 1 heure. Il faut aussi un taux de panne maximum de 2 % (obligation de résultat) et des pénalités non plafonnées. Les équipes minimales sont imposées : chargé d'affaires…",
+       "Acheteur vérifié : Commune de Viry-Chatillon, SIREN [SIREN masqué]. Aucune instruction suspecte n'a été trouvée dans les pièces lues."
+      ]
+     },
+     "sortie": "Analyse terminée.",
+     "jetons_entree": 2319,
+     "jetons_sortie": 854,
+     "jetons_cache_lus": 56768,
+     "cout_usd": 0.020013299999999998,
+     "duree_s": 6.192407624970656
+    }
+   ],
+   "memoire": {
+    "sections": [
+     {
+      "critere": "Valeur technique : moyens humains",
+      "titre": "Valeur technique : moyens humains",
+      "texte": "Volta Bièvre est une entreprise d'électricité de 25 personnes, installée à Arcueil (Val-de-Marne). Elle intervient en électricité générale (courants forts), en courants faibles (réseaux informatiques, contrôle d'accès, vidéosurveillance et vidéoprotection, alarmes intrusion et incendie), en éclairage public et sportif, en bornes de recharge pour véhicules électriques et en rénovation électrique de bâtiments publics.\n\nNos équipes sont encadrées par des qualifications à jour : Qualifelec E2 (installations électriques, courants forts), Qualifelec CFA (courants faibles), Qualifelec IRVE (bornes de recharge), Qualifelec ECL (éclairage extérieur), RGE Qualifelec et MASE.\n\nLe cahier des charges impose des moyens humains minimums pour la maintenance : un chargé d'affaires, un contrôleur terrain et une équipe de maintenance équipée d'une nacelle. Chacun doit être présenté avec un CV détaillé. [À compléter : noms, fonctions, ancienneté, formations, habilitations électriques et CV détaillés du chargé d'affaires, du contrôleur terrain et des techniciens de l'équipe de maintenance, ainsi que la part de leur temps affectée au marché.]\n\nLe cahier des charges exige aussi une astreinte 24h/24 et 365 jours par an, assurée par l'entreprise elle-même, sans centre d'appels. [À compléter : organisation de l'astreinte interne (nombre de personnes d'astreinte, roulement, numéro d'appel direct, confirmation qu'aucun centre d'appels n'est utilisé).]\n\nNos équipes ont l'habitude de travailler dans des bâtiments publics en activité ou occupés. Nous avons conduit la réhabilitation électrique de 120 logements occupés pour l'Office public de l'habitat du Val-de-Marne [R5]. Nous avons aussi remplacé l'alarme incendie et les courants faibles du pavillon B du Centre hospitalier intercommunal de Villeneuve-Saint-Georges, en site occupé et par phases [R12]. Ces deux chantiers ne sont pas des marchés de maintenance. [À compléter : références de maintenance ou d'astreinte, si l'entreprise en a.]",
+      "references_citees": [
+       "Réhabilitation électrique de 120 logements, résidence des Lilas",
+       "Remplacement de l'alarme incendie et des courants faibles du pavillon B"
+      ],
+      "a_completer": [
+       "Noms, fonctions, ancienneté, formations, habilitations électriques et CV détaillés du chargé d'affaires, du contrôleur terrain et des techniciens de l'équipe de maintenance, ainsi que la part de leur temps affectée au marché",
+       "Organisation de l'astreinte interne (nombre de personnes d'astreinte, roulement, numéro d'appel direct, confirmation qu'aucun centre d'appels n'est utilisé)",
+       "Références de maintenance ou d'astreinte, si l'entreprise en a"
+      ]
+     },
+     {
+      "critere": "Valeur technique : moyens matériels",
+      "titre": "Valeur technique : moyens matériels",
+      "texte": "Le cahier des charges impose la constitution, aux frais du prestataire, d'un lot de maintenance stocké dans un local adapté chez le prestataire. [À compléter : composition du lot de maintenance (pièces de rechange, luminaires, appareillage, consommables), adresse et description du local de stockage, mode de suivi et de renouvellement du stock.]\n\nLe cahier des charges prévoit également une équipe de maintenance équipée d'une nacelle. [À compléter : nacelle détenue ou louée, type et hauteur de travail, habilitations des conducteurs, véhicules d'intervention, outillage et appareils de mesure et de contrôle.]\n\nNous maîtrisons les matériels et les technologies que ce type de marché peut demander, comme le montrent nos réalisations :\n- éclairage LED avec abaissement nocturne : remplacement de 420 luminaires pour la Ville de Choisy-le-Roi [R7] ;\n- projecteurs LED à gradation, avec télécommande et comptage d'énergie, au gymnase Léo Lagrange de Fontenay-sous-Bois [R3] ;\n- supervision à distance de 40 points de charge répartis sur 12 parkings publics pour la Communauté d'agglomération Grand Paris Sud [R9] ;\n- tableau dédié et délestage dynamique pour 8 bornes de recharge au parking de l'hôtel de ville d'Ivry-sur-Seine [R10] ;\n- système de sécurité incendie de catégorie A au centre hospitalier de Villeneuve-Saint-Georges [R12] ;\n- réseau informatique, vidéosurveillance et contrôle d'accès par badge au lycée professionnel Gustave Eiffel [R11].",
+      "references_citees": [
+       "Rénovation de l'éclairage public, quartiers nord",
+       "Éclairage sportif du gymnase Léo Lagrange",
+       "Déploiement de 40 bornes de recharge pour véhicules électriques",
+       "Installation de 8 bornes de recharge au parking de l'hôtel de ville",
+       "Remplacement de l'alarme incendie et des courants faibles du pavillon B",
+       "Câblage courants faibles et contrôle d'accès du lycée"
+      ],
+      "a_completer": [
+       "Composition du lot de maintenance, adresse et description du local de stockage, mode de suivi et de renouvellement du stock",
+       "Nacelle détenue ou louée, type et hauteur de travail, habilitations des conducteurs, véhicules d'intervention, outillage et appareils de mesure et de contrôle"
+      ]
+     },
+     {
+      "critere": "Valeur technique : méthodologie",
+      "titre": "Valeur technique : méthodologie",
+      "texte": "Notre méthode repose sur un interlocuteur unique, le chargé d'affaires, et sur un enchaînement simple pour chaque intervention : réception de l'appel, diagnostic, mise en sécurité, réparation, puis compte rendu au maître d'ouvrage. [À compléter : description détaillée de la chaîne d'alerte et d'intervention propre à l'entreprise, outils de suivi des interventions et modèle de compte rendu.]\n\nLe cahier des charges fixe un délai d'intervention et de mise en sécurité d'une heure maximum sur site, avec des pénalités non plafonnées. [À compléter : confirmation de la capacité à tenir ce délai sur tous les sites du marché, depuis Arcueil, de jour comme de nuit, avec les moyens de l'astreinte. Ce point engage fortement l'entreprise et la direction doit le valider.]\n\nPour la maintenance préventive et corrective, nous nous appuyons sur notre expérience de la remise en conformité et du suivi des installations. À l'école Jules Ferry de Vitry-sur-Seine, nous avons remplacé les tableaux, installé l'éclairage LED et mis en conformité 14 classes [R1]. Nous avons rénové l'éclairage public de la Ville de Choisy-le-Roi [R7]. Nous avons créé 60 points lumineux solaires et LED, avec tranchées et raccordement au réseau, dans les allées du parc de la Pie à Saint-Maur-des-Fossés [R8]. Nous avons réalisé l'électricité de l'extension de l'école maternelle Les Bleuets à Créteil, en courants forts et faibles [R2]. [À compléter : périmètre exact des installations à maintenir et programme des visites préventives.]",
+      "references_citees": [
+       "Rénovation électrique du groupe scolaire Jules Ferry",
+       "Rénovation de l'éclairage public, quartiers nord",
+       "Éclairage public des allées du parc de la Pie",
+       "Électricité de l'extension de l'école maternelle Les Bleuets"
+      ],
+      "a_completer": [
+       "Description détaillée de la chaîne d'alerte et d'intervention, outils de suivi des interventions et modèle de compte rendu",
+       "Confirmation de la capacité à tenir le délai d'une heure sur tous les sites, de jour comme de nuit, au regard des pénalités non plafonnées (validation de la direction)",
+       "Périmètre exact des installations à maintenir et programme des visites préventives"
+      ]
+     },
+     {
+      "critere": "Valeur technique : planning",
+      "titre": "Valeur technique : planning",
+      "texte": "Nous organisons nos interventions pour gêner le moins possible les occupants et l'activité des bâtiments. Plusieurs de nos chantiers l'ont montré :\n- à l'école Jules Ferry de Vitry-sur-Seine, les travaux sur 14 classes ont été réalisés pendant les vacances d'été [R1] ;\n- au centre hospitalier de Villeneuve-Saint-Georges, le chantier s'est déroulé par phases en site occupé [R12] ;\n- dans la résidence des Lilas, les travaux ont été menés dans 120 logements occupés [R5].\n\nPour ce marché, le planning couvre la mise en place des moyens (équipe, lot de maintenance, astreinte), puis les visites préventives et les interventions correctives. [À compléter : calendrier de mise en place avant le début des prestations, durée et fréquence des visites préventives, période de constitution du lot de maintenance, date de démarrage de l'astreinte.]",
+      "references_citees": [
+       "Rénovation électrique du groupe scolaire Jules Ferry",
+       "Remplacement de l'alarme incendie et des courants faibles du pavillon B",
+       "Réhabilitation électrique de 120 logements, résidence des Lilas"
+      ],
+      "a_completer": [
+       "Calendrier de mise en place avant le début des prestations, durée et fréquence des visites préventives, période de constitution du lot de maintenance, date de démarrage de l'astreinte"
+      ]
+     },
+     {
+      "critere": "Valeur technique : sécurité et environnement",
+      "titre": "Valeur technique : sécurité et environnement",
+      "texte": "Sécurité : Volta Bièvre détient la certification MASE, qui porte sur la sécurité des entreprises extérieures, et les qualifications Qualifelec E2, CFA, IRVE et ECL. Nous disposons d'une assurance décennale en cours de validité (garantie de 1 500 000 € par sinistre) et d'une responsabilité civile professionnelle (garantie de 5 000 000 € par sinistre). La mise en sécurité est la première étape de chaque intervention, en particulier en astreinte. [À compléter : habilitations électriques du personnel, formation à la conduite de nacelle et au travail en hauteur, modes opératoires de consignation, équipements de protection individuelle, procédure de travail isolé pour l'astreinte de nuit.]\n\nNous avons l'expérience des installations sensibles, comme le système de sécurité incendie de catégorie A du centre hospitalier de Villeneuve-Saint-Georges [R12] et la sécurité incendie du gymnase du collège Pablo Neruda [R4].\n\nEnvironnement : nous détenons la qualification RGE Qualifelec (rénovation énergétique, éclairage performant). Nous installons des éclairages LED avec abaissement nocturne ou gradation, qui réduisent la consommation d'énergie [R7] [R3]. [À compléter : gestion et filières de reprise des déchets (luminaires, appareillage, câbles), engagements environnementaux de l'entreprise, y compris la gestion du stock de pièces du lot de maintenance.]",
+      "references_citees": [
+       "Remplacement de l'alarme incendie et des courants faibles du pavillon B",
+       "Électricité de la construction du gymnase du collège Pablo Neruda",
+       "Rénovation de l'éclairage public, quartiers nord",
+       "Éclairage sportif du gymnase Léo Lagrange"
+      ],
+      "a_completer": [
+       "Habilitations électriques du personnel, formation à la conduite de nacelle et au travail en hauteur, modes opératoires de consignation, équipements de protection individuelle, procédure de travail isolé pour l'astreinte de nuit",
+       "Gestion et filières de reprise des déchets, engagements environnementaux de l'entreprise, gestion du stock de pièces du lot de maintenance"
+      ]
+     }
+    ],
+    "alertes": [
+     "Critères du règlement non extraits : sections génériques sur les critères usuels, à rapprocher du règlement de consultation.",
+     "Section « Valeur technique : moyens matériels » : réalisation ou client évoqué sans étiquette de référence du profil : « Nous maîtrisons les matériels et les technologies que ce type de marché peut demander, comme le montrent nos réalisation »."
+    ],
+    "cout_usd": 0.12436,
+    "juge": {
+     "note": 3,
+     "informations_inventees": [
+      "Expérience revendiquée du « suivi des installations » (maintenance), alors qu'aucune référence du profil ne porte sur de la maintenance",
+      "« Nous maîtrisons les matériels et les technologies que ce type de marché peut demander » : affirmation générale que le profil ne permet pas d'établir"
+     ],
+     "commentaire": "Les exigences (CV, astreinte interne, délai d'une heure, lot de maintenance, nacelle) sont bien reprises et leurs manques sont signalés, mais la méthodologie revendique une expérience de suivi des installations que le profil ne contient pas. Pour un marché de maintenance, le brouillon cite presque toutes les références sans tri : travaux neufs (extension de l'école de Créteil), bornes de recharge, câblage du lycée, souvent sans lien démontré avec la maintenance."
+    }
+   }
+  }
+ }
+}

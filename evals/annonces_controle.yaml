@@ -1,0 +1,278 @@
+# Jeu de CONTRÔLE de la veille : 33 annonces réelles du BOAMP (Île-de-France), collectées le 29 et le 30/11/2026.
+# Aucune n'est dans le jeu de réglage (evals/annonces.yaml) ni n'a été vue pendant le réglage (essais 1 à 3).
+# origine : « nouvelle » = publiée après le 29/11 ; « jamais vue » = jamais affichée avant ce jeu ;
+# « vue sélection » = affichée pendant la sélection du jeu de réglage, mais pas retenue dans les 62.
+# Ne rien régler (profil, filtre, consigne, seuil) après avoir vu les résultats de ce jeu.
+# Réponses rédigées par Claude (lecture de l'objet, des lots, des descripteurs et de l'acheteur),
+# Validé par Michael le 30/11/2026 (« Tout est bon ») ; run_veille refuse de tourner si une entrée a valide_par_michael: false.
+# Le contenu des annonces est figé dans evals/annonces_controle_contenu.json (la base SQLite n'est pas versionnée).
+# lot_attendu : numéro du lot (ou intitulé s'il n'a pas de numéro) ; plusieurs réponses acceptées séparées par « | ».
+# null quand l'annonce n'a qu'un lot ou n'est pas pertinente.
+# « Aujourd'hui » pour le filtre et la note : la date de parution de chaque annonce (spec §10) ;
+# délai minimal 10 jours entre parution et remise.
+collecte: 2026-11-30  # date de la collecte, pour information seulement
+annonces:
+  - idweb: "26-105894"
+    objet: "Travaux d'électricité dans les bâtiments communaux et du CCAS"
+    pertinente: true
+    lot_attendu: null
+    piege: null
+    raison: "Travaux d'électricité dans les bâtiments communaux de Pontault-Combault : cœur du métier."
+    origine: "jamais vue"
+    valide_par_michael: true
+  - idweb: "26-107578"
+    objet: "Travaux d'électricité pour l'exposition temporaire et itinérante « Caca, une histoire sér…"
+    pertinente: true
+    lot_attendu: null
+    piege: null
+    raison: "Travaux d'électricité pour une exposition à la Cité des sciences : petit chantier du métier."
+    origine: "jamais vue"
+    valide_par_michael: true
+  - idweb: "26-108048"
+    objet: "Réhabilitation du bâtiment SERAMY et pôle Mère-enfant Lot CFO/CFA"
+    pertinente: true
+    lot_attendu: null
+    piege: null
+    raison: "Lot CFO/CFA de la réhabilitation d'un bâtiment hospitalier (77) : lot unique du métier."
+    origine: "jamais vue"
+    valide_par_michael: true
+  - idweb: "26-110618"
+    objet: "REMPLACEMENT DE LA CENTRALE DE DÉSENFUMAGE HABITATION ET DE L'ÉQUIPEMENT D'ALARME DU BATI…"
+    pertinente: true
+    lot_attendu: null
+    piege: null
+    raison: "Remplacement de la centrale de désenfumage et de l'alarme incendie d'une résidence (300 000 €) : sécurité incendie."
+    origine: "jamais vue"
+    valide_par_michael: true
+  - idweb: "26-106238"
+    objet: "Construction d'un complexe multi-activités et d'une forêt urbaine sur la commune de Moran…"
+    pertinente: true
+    lot_attendu: "05"
+    piege: multi_lots
+    raison: "Complexe multi-activités à Morangis : le lot 05 électricité CFA CFO fait 320 000 €."
+    origine: "jamais vue"
+    valide_par_michael: true
+  - idweb: "26-106105"
+    objet: "Les travaux de rénovation de plomberie, d’électricité et de chauffage, ventilation et cli…"
+    pertinente: true
+    lot_attendu: "Lot 2"
+    piege: multi_lots
+    raison: "Rénovation sur les campus de l'UPEC : le lot 2 concerne les installations électriques."
+    origine: "vue sélection"
+    valide_par_michael: true
+  - idweb: "26-107372"
+    objet: "Travaux d'installation de systèmes de climatisation pour le rafraîchissement d'une pièce…"
+    pertinente: true
+    lot_attendu: "2"
+    piege: multi_lots
+    raison: "Climatisation de 37 écoles de Chelles : le lot 2 est l'électricité."
+    origine: "vue sélection"
+    valide_par_michael: true
+  - idweb: "26-109186"
+    objet: "Travaux d'électricité courants forts et courants faibles portant sur les alimentations re…"
+    pertinente: true
+    lot_attendu: null
+    piege: null
+    raison: "Électricité courants forts et faibles à la Cité des sciences : cœur du métier."
+    origine: "vue sélection"
+    valide_par_michael: true
+  - idweb: "26-113537"
+    objet: "Maintenance et entretien des systèmes de sécurité incendie et des systèmes de désenfumage…"
+    pertinente: true
+    lot_attendu: "1|2|3|4|5"
+    piege: null
+    raison: "Maintenance des systèmes de sécurité incendie du GHT 92, un lot par établissement : tous dans le métier."
+    origine: "vue sélection"
+    valide_par_michael: true
+  - idweb: "26-113831"
+    objet: "Requalification des installations du Tennis Club de Fontainebleau"
+    pertinente: true
+    lot_attendu: "4"
+    piege: multi_lots
+    raison: "Tennis club de Fontainebleau : le lot 4 est l'électricité CFO-CFA."
+    origine: "vue sélection"
+    valide_par_michael: true
+  - idweb: "26-112527"
+    objet: "MARCHE DE TRAVAUX D'ENTRETIEN, DE REPARATION ET DE PETITES REHABILITATIONS A BONS DE COMM…"
+    pertinente: true
+    lot_attendu: "5"
+    piege: multi_lots
+    raison: "Entretien à bons de commande d'un groupe hospitalier : le lot 5 est l'électricité."
+    origine: "vue sélection"
+    valide_par_michael: true
+  - idweb: "26-110295"
+    objet: "Entretien General Et Travaux Dans Les Batiments Communaux"
+    pertinente: true
+    lot_attendu: "4"
+    piege: multi_lots
+    raison: "Entretien des bâtiments de Torcy : le lot 4 est l'électricité."
+    origine: "vue sélection"
+    valide_par_michael: true
+  - idweb: "26-109545"
+    objet: "travaux de construction du bâtiment BAC - NGAP"
+    pertinente: true
+    lot_attendu: "2"
+    piege: multi_lots
+    raison: "Bâtiment BAC du SMMAT : le lot 2 est courant fort et courant faible."
+    origine: "vue sélection"
+    valide_par_michael: true
+  - idweb: "26-113085"
+    objet: "Travaux d'aménagement des locaux CCAS et CMP situé à l'impasse du Clos Renault à Mennecy…"
+    pertinente: true
+    lot_attendu: "3"
+    piege: multi_lots
+    raison: "Locaux du CCAS de Mennecy : le lot 3 est l'électricité (140 000 €)."
+    origine: "vue sélection"
+    valide_par_michael: true
+  - idweb: "26-109090"
+    objet: "Travaux d'aménagement pour l'exposition « Archéologie de la seconde guerre Mondiale » (Ti…"
+    pertinente: true
+    lot_attendu: "1"
+    piege: multi_lots
+    raison: "Exposition au musée de la Libération : le lot 1 est éclairage et électricité."
+    origine: "vue sélection"
+    valide_par_michael: true
+  - idweb: "26-105738"
+    objet: "La présente consultation a pour objet des travaux d'extension de l'administration du cent…"
+    pertinente: false
+    lot_attendu: null
+    piege: marche_global
+    raison: "Extension au centre pénitentiaire d'Osny : l'électricité est dans un lot « technique » avec CVC et plomberie."
+    origine: "jamais vue"
+    valide_par_michael: true
+  - idweb: "26-108231"
+    objet: "Travaux aménagement du siège social"
+    pertinente: false
+    lot_attendu: null
+    piege: marche_global
+    raison: "Aménagement d'un siège social en un seul marché (électricité, cloisons, menuiserie, peinture)."
+    origine: "jamais vue"
+    valide_par_michael: true
+  - idweb: "26-108420"
+    objet: "Marché public de travaux – Construction d’un local technique en lien avec la halle - 2 MA…"
+    pertinente: false
+    lot_attendu: null
+    piege: marche_global
+    raison: "Local technique à Serris en 2 macro-lots (clos-couvert, corps d'état intérieurs) : entreprise générale."
+    origine: "jamais vue"
+    valide_par_michael: true
+  - idweb: "26-105402"
+    objet: "Maintenance, création, renouvellement et extension de la vidéo protection de Paris La Déf…"
+    pertinente: false
+    lot_attendu: null
+    piege: montant_hors_fourchette
+    raison: "Vidéoprotection de Paris La Défense : dans le métier mais 5,3 M€."
+    origine: "jamais vue"
+    valide_par_michael: true
+  - idweb: "26-108904"
+    objet: "Travaux de remplacement des accélérateurs du tunnel de Belle-Rive"
+    pertinente: false
+    lot_attendu: null
+    piege: montant_hors_fourchette
+    raison: "Remplacement des accélérateurs d'un tunnel routier, 5,4 M€ : trop gros et autre métier."
+    origine: "jamais vue"
+    valide_par_michael: true
+  - idweb: "26-106482"
+    objet: "Accords-cadres multi-attributaires à marchés mixtes à bons de commande et à marchés subsé…"
+    pertinente: false
+    lot_attendu: null
+    piege: montant_hors_fourchette
+    raison: "Travaux de Pantin : le lot électricité fait 14 M€, bien au-dessus de 1,5 M€."
+    origine: "vue sélection"
+    valide_par_michael: true
+  - idweb: "26-107102"
+    objet: "Maison de Georges Clemenceau - Mise en sécurité incendie et couverture (en 5 lots)"
+    pertinente: false
+    lot_attendu: null
+    piege: hors_zone
+    raison: "Maison de Clemenceau en Vendée, lot électricité : hors Île-de-France."
+    origine: "vue sélection"
+    valide_par_michael: true
+  - idweb: "26-107968"
+    objet: "MARCHÉ DE FOURNITURES DE MATÉRIELS ELECTRIQUES"
+    pertinente: false
+    lot_attendu: null
+    piege: fourniture_materiel
+    raison: "Fourniture de matériel électrique (piles, lampes, haute tension) : achat sans pose."
+    origine: "jamais vue"
+    valide_par_michael: true
+  - idweb: "26-108692"
+    objet: "Coordination des Systèmes de Sécurité Incendie pour l'Établissement Public Paris Musées"
+    pertinente: false
+    lot_attendu: null
+    piege: faux_ami
+    raison: "Coordination des systèmes de sécurité incendie (mission de conseil) : pas des travaux."
+    origine: "jamais vue"
+    valide_par_michael: true
+  - idweb: "26-106648"
+    objet: "Prestation de sécurité incendie et de gardiennage pour le site d’Alfort"
+    pertinente: false
+    lot_attendu: null
+    piege: faux_ami
+    raison: "Sécurité incendie et gardiennage d'un site : agents, pas d'installation."
+    origine: "jamais vue"
+    valide_par_michael: true
+  - idweb: "26-107517"
+    objet: "FOURNITURE ET LA POSE D'UN MONTE CHARGE DANS LE BATIMENT GRAND HALL REHABILITE"
+    pertinente: false
+    lot_attendu: null
+    piege: faux_ami
+    raison: "Fourniture et pose d'un monte-charge : métier d'ascensoriste."
+    origine: "jamais vue"
+    valide_par_michael: true
+  - idweb: "26-115635"
+    objet: "Travaux de réfection d'étanchéité des toitures terrasses de l’Hôpital Antoine Béclère au…"
+    pertinente: false
+    lot_attendu: null
+    piege: null
+    raison: "Réfection d'étanchéité de toitures d'hôpital : hors métier."
+    origine: "nouvelle"
+    valide_par_michael: true
+  - idweb: "26-115706"
+    objet: "Travaux de rénovation des toitures terrasses du bâtiment S du lycée LA BRUYERE à Versaill…"
+    pertinente: false
+    lot_attendu: null
+    piege: null
+    raison: "Rénovation de toitures terrasses d'un lycée : hors métier."
+    origine: "nouvelle"
+    valide_par_michael: true
+  - idweb: "26-115695"
+    objet: "Mission de maîtrise d'oeuvre pour la réhabilitation de l'hôtel restaurant \"Le Brasil\" en…"
+    pertinente: false
+    lot_attendu: null
+    piege: null
+    raison: "Maîtrise d'œuvre pour une maison médicale : mission d'architecte."
+    origine: "nouvelle"
+    valide_par_michael: true
+  - idweb: "26-115590"
+    objet: "Prestations de service de conception et de développement en mode Agile du système d’infor…"
+    pertinente: false
+    lot_attendu: null
+    piege: null
+    raison: "Développement informatique : hors métier."
+    origine: "nouvelle"
+    valide_par_michael: true
+  - idweb: "26-115659"
+    objet: "Travaux de reprise de concessions ou sépultures échues ou abandonnées dans le cimetière d…"
+    pertinente: false
+    lot_attendu: null
+    piege: null
+    raison: "Reprise de concessions dans un cimetière : hors métier."
+    origine: "nouvelle"
+    valide_par_michael: true
+  - idweb: "26-115682"
+    objet: "Prestations de réservation de voyage dans le cadre de déplacements professionnels pour le…"
+    pertinente: false
+    lot_attendu: null
+    piege: null
+    raison: "Réservation de voyages : hors métier."
+    origine: "nouvelle"
+    valide_par_michael: true
+  - idweb: "26-115697"
+    objet: "Realisation De Prestations De Geometre Expert Avec Application Fonciere"
+    pertinente: false
+    lot_attendu: null
+    piege: null
+    raison: "Prestations de géomètre-expert : hors métier."
+    origine: "nouvelle"
+    valide_par_michael: true

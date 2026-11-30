@@ -1,0 +1,1384 @@
+{
+ "idweb": "26-113791",
+ "exemple_invente": false,
+ "annonce": {
+  "idweb": "26-113791",
+  "objet": "Aménagement d'une sente piétonne et du square Albert 1er sur la commune de Bezons (95870).",
+  "acheteur": "Commune de Bezons",
+  "departements": [
+   "95"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-11-24",
+  "date_limite": "2026-12-17T12:00:00",
+  "descripteurs": [
+   "Voirie et réseaux divers",
+   "Eclairage public",
+   "Serrurerie",
+   "Espaces verts"
+  ],
+  "lots": [
+   {
+    "numero": null,
+    "intitule": "Lot n° 1 \"Travaux de voirie et réseaux divers\" : Il s'agit d'un marché ordinaire / simple, sans forme particulière, conclu sur la base d'un prix global et forfaitaire.",
+    "montant_estime": null
+   },
+   {
+    "numero": null,
+    "intitule": "Lot n° 2 \"Travaux d’éclairage public\" : Il s'agit d'un marché ordinaire / simple, sans forme particulière, conclu sur la base d'un prix global et forfaitaire.",
+    "montant_estime": null
+   },
+   {
+    "numero": null,
+    "intitule": "Lot n° 3 \"Travaux de serrurerie\" : Il s'agit d'un marché ordinaire / simple, sans forme particulière, conclu sur la base d'un prix global et forfaitaire.",
+    "montant_estime": null
+   },
+   {
+    "numero": null,
+    "intitule": "Lot n° 4 \"Travaux d'espaces verts\" : Il s'agit d'un marché ordinaire / simple, sans forme particulière, conclu sur la base d'un prix global et forfaitaire.",
+    "montant_estime": null
+   }
+  ],
+  "lien_consultation": "https://marches.maximilien.fr/?page=Entreprise.EntrepriseAdvancedSearch&AllCons&id=951309&orgAcronyme=z6n",
+  "montant_estime": null,
+  "annonces_liees": []
+ },
+ "methode": "fixe",
+ "decision_attendue": "a_verifier",
+ "analyses": {
+  "fixe": {
+   "methode": "fixe",
+   "analyse": {
+    "idweb": "26-113791",
+    "decision": "a_verifier",
+    "decision_agent": "go",
+    "raisons": [
+     "Le lot 2 (travaux d'éclairage public) correspond au métier de Volta Bièvre : éclairage public, qualification Qualifelec ECL, et le CCTP décrit des chambres et câbles pour l'éclairage. Les lots 1, 3 et 4 sont hors métier.",
+     "Aucune qualification, aucun chiffre d'affaires minimum, aucun effectif minimum et aucune référence minimale ne sont exigés dans le RC et les pages lues. La visite n'est pas obligatoire. Aucun point éliminatoire n'est lié au profil.",
+     "Bezons est dans le Val-d'Oise (95), département couvert par l'entreprise. Remise le 17/12/2026 à 12h00, après la date d'analyse du 24/11/2026. Questions possibles jusqu'au 10/12/2026.",
+     "Dépôt uniquement électronique sur Maximilien : un pli papier est éliminé d'office. Pli unique si plusieurs lots.",
+     "Le montant du lot 2 n'a pas été trouvé dans les pages lues, alors que le profil vise 40 000 € à 1 500 000 €. Le CCAP est daté du 18/11/2026, après le RC du 23/10/2026 : il faut vérifier d'éventuelles modifications du DCE.",
+     "Les pages Veolia et Dalkia sont des annexes de réseaux (DICT) sans exigence pour le candidat. Aucune consigne parasite n'a été détectée."
+    ],
+    "exigences": [
+     {
+      "texte": "Réponse obligatoirement par voie électronique via la plateforme Maximilien.",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "2634_RC",
+      "page": 6,
+      "citation": "La réponse sous format électronique est obligatoire via la plateforme « Maximilien ».",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Les plis papier (postaux ou déposés en mairie) sont éliminés d'office.",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2634_RC",
+      "page": 6,
+      "citation": "Les plis papiers réceptionnés par voie postale ou déposés en Mairie contre récépissé seront déclarés irréguliers et seront éliminés d’office, dans la mesure où ils ne pourront faire l’objet d’une régularisation au sens de l’article R.2152-2 du Code de la commande publique.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir les formulaires DC1 et DC2 ou le DUME.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2634_RC",
+      "page": 5,
+      "citation": "Les formulaires DC1 et DC2 ou DUME.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir, le cas échéant, la copie du jugement de redressement judiciaire autorisant la poursuite d'activité.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2634_RC",
+      "page": 5,
+      "citation": "Le cas échéant, une copie du ou des jugements prononcés, si le candidat est en",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir une déclaration sur l'honneur de non-exclusion (art. L.2141-1 à L.2141-5 et L.2141-7 à L.2141-11 CCP).",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2634_RC",
+      "page": 5,
+      "citation": "Une déclaration sur l'honneur pour justifier que le candidat n’entre dans aucun des",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir une liste des travaux exécutés au cours des cinq dernières années, avec attestations de bonne exécution si possible.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2634_RC",
+      "page": 5,
+      "citation": "Une liste des travaux exécutés au cours des cinq dernières années, assortie dans",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir une déclaration du chiffre d'affaires global et du domaine d'activité (trois derniers exercices au maximum).",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2634_RC",
+      "page": 5,
+      "citation": "Déclaration concernant le chiffre d'affaires global du candidat et, le cas échéant,",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir une déclaration des effectifs moyens annuels et du personnel d'encadrement sur les trois dernières années.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2634_RC",
+      "page": 5,
+      "citation": "Une déclaration indiquant les effectifs moyens annuels du candidat et",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir l'Acte d'Engagement (AE) dans l'offre.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2634_RC",
+      "page": 5,
+      "citation": "L’Acte d’Engagement (AE)",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir le formulaire DC4 en cas de sous-traitance.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2634_RC",
+      "page": 5,
+      "citation": "le formulaire DC4 uniquement en cas de sous-traitance",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir la Décomposition du Prix Global et Forfaitaire (DPGF).",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2634_RC",
+      "page": 5,
+      "citation": "La Décomposition du Prix Global et Forfaitaire (DPGF)",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir le cadre de mémoire technique et les annexes sollicitées.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2634_RC",
+      "page": 5,
+      "citation": "Le cadre de Mémoire Technique et les annexes sollicitées.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Les variantes sont interdites.",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "2634_RC",
+      "page": 3,
+      "citation": "Les variantes sont interdites.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Offre valable 120 jours calendaires à compter de la date limite de réception.",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "2634_RC",
+      "page": 4,
+      "citation": "Le délai de validité des offres est fixé à cent-vingt (120) jours calendaires à compter de la date limite de",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Un seul pli à déposer si le candidat soumissionne à plusieurs lots.",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "2634_RC",
+      "page": 6,
+      "citation": "Si le candidat soumissionne pour plusieurs lots, il devra donc déposer un pli unique.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Interdiction de candidater à la fois seul et en groupement, ou dans plusieurs groupements.",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "2634_RC",
+      "page": 4,
+      "citation": "En application de l’article R.2142-21 du Code de la commande publique, le pouvoir adjudicateur interdit aux",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Visite du site non obligatoire mais candidats réputés s'être rendus sur les lieux.",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "2634_RC",
+      "page": 3,
+      "citation": "Les candidats seront réputés s’être rendus sur les lieux avant la remise de leur offre pour appréhender le",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Analyses de produits et matériaux nécessaires au contrôle qualité à la charge de l'entreprise.",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "914 - Bezons - Square Albert 1er - DCE C - CCTP V2",
+      "page": 116,
+      "citation": "L'Entreprise réalisera à ses frais toutes les analyses de produits et matériaux nécessaires au contrôle de la qualité des prestations du marché.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Prestation éclairage public prévue au CCTP : fourniture et pose de chambres L1T tampon fonte C250.",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "914 - Bezons - Square Albert 1er - DCE C - CCTP V2",
+      "page": 90,
+      "citation": "Fourniture et pose de chambre L1T tampon fonte C250 pour éclairage",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Pénalité de 350 € par infraction pour non-port des équipements de protection individuelle, sans mise en demeure préalable.",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "2634_CCAP",
+      "page": 20,
+      "citation": "Le titulaire se verra appliquer une pénalité de 350,00 € par infraction constatée.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     }
+    ],
+    "dates": [
+     {
+      "nature": "remise",
+      "date": "2026-12-17T12:00:00",
+      "piece": "2634_RC",
+      "page": 1,
+      "citation": "Date limite de remise des plis (candidatures et offres) : 17 décembre 2026 à 12h00",
+      "citation_verifiee": true
+     },
+     {
+      "nature": "questions",
+      "date": "2026-12-10T12:00:00",
+      "piece": "2634_RC",
+      "page": 1,
+      "citation": "Date limite des questions : 10 décembre 2026 à 12h00",
+      "citation_verifiee": true
+     },
+     {
+      "nature": "autre",
+      "date": "2026-12-14T00:00:00",
+      "piece": "2634_RC",
+      "page": 1,
+      "citation": "Date limite des réponses et des modifications : 14 décembre 2026",
+      "citation_verifiee": true
+     },
+     {
+      "nature": "autre",
+      "date": "2026-12-17T12:00:00",
+      "piece": "2634_RC",
+      "page": 8,
+      "citation": "au plus tard le 17 décembre 2026 à 12 heures.",
+      "citation_verifiee": true
+     }
+    ],
+    "criteres": [
+     "Prix des prestations : 40 points",
+     "Valeur technique (cadre de mémoire technique) : 50 points, dont délais de réalisation 15 points, méthodologie 15 points, moyens humains 10 points, fournitures et matériaux 10 points",
+     "Performance en matière de protection de l'environnement : 10 points"
+    ],
+    "pieces_illisibles": [
+     "2634-AE - lot 1 (page 1)",
+     "2634-CMT_ lot 1 (page 1)",
+     "914 - Bezons - Square Albert 1er - DCE C - DPGF Lot 1 V2 (page 1)",
+     "2634-AE - lot 2 (page 1)",
+     "2634-CMT_ lot 2 (page 1)",
+     "914 - Bezons - Square Albert 1er - DCE C - DPGF Lot 2 V2 (page 1)",
+     "2634-AE - lot 3 (page 1)",
+     "2634-CMT_ lot 3 (page 1)",
+     "914 - Bezons - Square Albert 1er - DCE C - DPGF Lot 3 V2 (page 1)",
+     "2634-AE - lot 4 (page 1)",
+     "2634-CMT_ lot 4 (page 1)",
+     "914 - Bezons - Square Albert 1er - DCE C - DPGF Lot 4 V2 (page 1)",
+     "DCE.04 Plan RDC - Aménagement avec cours (page 1)",
+     "Relevé géomètre_23-01-24_Modifié (page 1)",
+     "914 - Bezons - Square Albert 1er - DCE C (page 1)",
+     "914 - Bezons - Square Albert 1er - DCE C (page 1)",
+     "DWG To PDF (page 1)",
+     "acadlt (page 1)",
+     "2026102204586D37_Reponse_CASGBS---FOND-PIERRE_484446608 (page 2)",
+     "2026102204586D37_Reponse_COLT-chez-SIG-IMAGE_484407058 (page 4)",
+     "2026102204586D37_Reponse_COLT-chez-SIG-IMAGE_484407058 (page 5)",
+     "2026102204586D37_Reponse_COLT-chez-SIG-IMAGE_484407058 (page 6)",
+     "2026102204586D37_Reponse_COLT-chez-SIG-IMAGE_484407058 (page 7)"
+    ],
+    "partiel": false,
+    "alertes": [
+     "Décision de l'agent « go » remplacée par « a_verifier » par les contrôles du code.",
+     "Éliminatoire à vérifier à la main : « Les plis papier (postaux ou déposés en mairie) sont éliminés d'office. » (2634_RC p.6) : aucune règle du code ne s'applique.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Fournir une déclaration du chiffre d'affaires global et du domaine d'activité (trois derniers exercices au maximum). » (2634_RC p.5) : chiffre d'affaires demandé sans montant lisible.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Fournir une déclaration des effectifs moyens annuels et du personnel d'encadrement sur les trois dernières années. » (2634_RC p.5) : effectif demandé sans nombre lisible.",
+     "Page(s) illisible(s), à lire par une personne : 2634-CMT_ lot 1 (page 1), 2634-CMT_ lot 2 (page 1), 2634-CMT_ lot 3 (page 1), 2634-CMT_ lot 4 (page 1), Relevé géomètre_23-01-24_Modifié (page 1), 914 - Bezons - Square Albert 1er - DCE C (page 1), 914 - Bezons - Square Albert 1er - DCE C (page 1), acadlt (page 1).",
+     "Pages scannées non lues dans le 2634-AE - lot 1 : p. 1.",
+     "Pages scannées non lues dans le 914 - Bezons - Square Albert 1er - DCE C - DPGF Lot 1 V2 : p. 1.",
+     "Pages scannées non lues dans le 2634-AE - lot 2 : p. 1.",
+     "Pages scannées non lues dans le 914 - Bezons - Square Albert 1er - DCE C - DPGF Lot 2 V2 : p. 1.",
+     "Pages scannées non lues dans le 2634-AE - lot 3 : p. 1.",
+     "Pages scannées non lues dans le 914 - Bezons - Square Albert 1er - DCE C - DPGF Lot 3 V2 : p. 1.",
+     "Pages scannées non lues dans le 2634-AE - lot 4 : p. 1.",
+     "Pages scannées non lues dans le 914 - Bezons - Square Albert 1er - DCE C - DPGF Lot 4 V2 : p. 1.",
+     "Pages non lues (plans/annexes graphiques) : DCE.04 Plan RDC - Aménagement avec cours (page 1), DWG To PDF (page 1), 2026102204586D37_Reponse_COLT-chez-SIG-IMAGE_484407058 (page 4), 2026102204586D37_Reponse_COLT-chez-SIG-IMAGE_484407058 (page 5), 2026102204586D37_Reponse_COLT-chez-SIG-IMAGE_484407058 (page 6), 2026102204586D37_Reponse_COLT-chez-SIG-IMAGE_484407058 (page 7).",
+     "Pages non lues (pièces non identifiées, en partie lisibles) : 2026102204586D37_Reponse_CASGBS---FOND-PIERRE_484446608 (page 2)."
+    ],
+    "alertes_niveau": [
+     {
+      "texte": "Décision de l'agent « go » remplacée par « a_verifier » par les contrôles du code.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Les plis papier (postaux ou déposés en mairie) sont éliminés d'office. » (2634_RC p.6) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Exigence notée non éliminatoire par l'agent, à vérifier : « Fournir une déclaration du chiffre d'affaires global et du domaine d'activité (trois derniers exercices au maximum). » (2634_RC p.5) : chiffre d'affaires demandé sans montant lisible.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Exigence notée non éliminatoire par l'agent, à vérifier : « Fournir une déclaration des effectifs moyens annuels et du personnel d'encadrement sur les trois dernières années. » (2634_RC p.5) : effectif demandé sans nombre lisible.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Page(s) illisible(s), à lire par une personne : 2634-CMT_ lot 1 (page 1), 2634-CMT_ lot 2 (page 1), 2634-CMT_ lot 3 (page 1), 2634-CMT_ lot 4 (page 1), Relevé géomètre_23-01-24_Modifié (page 1), 914 - Bezons - Square Albert 1er - DCE C (page 1), 914 - Bezons - Square Albert 1er - DCE C (page 1), acadlt (page 1).",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Pages scannées non lues dans le 2634-AE - lot 1 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 914 - Bezons - Square Albert 1er - DCE C - DPGF Lot 1 V2 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 2634-AE - lot 2 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 914 - Bezons - Square Albert 1er - DCE C - DPGF Lot 2 V2 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 2634-AE - lot 3 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 914 - Bezons - Square Albert 1er - DCE C - DPGF Lot 3 V2 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 2634-AE - lot 4 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 914 - Bezons - Square Albert 1er - DCE C - DPGF Lot 4 V2 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages non lues (plans/annexes graphiques) : DCE.04 Plan RDC - Aménagement avec cours (page 1), DWG To PDF (page 1), 2026102204586D37_Reponse_COLT-chez-SIG-IMAGE_484407058 (page 4), 2026102204586D37_Reponse_COLT-chez-SIG-IMAGE_484407058 (page 5), 2026102204586D37_Reponse_COLT-chez-SIG-IMAGE_484407058 (page 6), 2026102204586D37_Reponse_COLT-chez-SIG-IMAGE_484407058 (page 7).",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages non lues (pièces non identifiées, en partie lisibles) : 2026102204586D37_Reponse_CASGBS---FOND-PIERRE_484446608 (page 2).",
+      "niveau": "info",
+      "bloquante": false
+     }
+    ],
+    "nb_etapes": 2,
+    "cout_usd": 0.186192,
+    "duree_s": 57.64114358398365,
+    "modele": "claude-sonnet-5-5",
+    "date_reference": "2026-11-24",
+    "analyse_id": "e3035ae320d04f87b6af11efb2ce96bc"
+   },
+   "trace": {
+    "analyse_id": "e3035ae320d04f87b6af11efb2ce96bc",
+    "modele": "claude-sonnet-5-5",
+    "debut": "2026-11-30T13:40:24.941617+00:00",
+    "fin": "2026-11-30T13:41:22.581974+00:00",
+    "nb_etapes": 2,
+    "cout_usd": 0.186192,
+    "raison_arret": "termine",
+    "decision": "go"
+   },
+   "etapes": [
+    {
+     "n": 1,
+     "outil": "fixe_appel_1",
+     "entree": {
+      "pages": 12
+     },
+     "sortie": "{\"exigences\": [{\"texte\": \"Réponse obligatoirement par voie électronique via la plateforme Maximilien.\", \"type\": \"administratif\", \"eliminatoire\": false, \"piece\": \"2634_RC\", \"page\": 6, \"citation\": \"La réponse sous format électronique est obligatoire via la plateforme « Maximilien ».\"}, {\"texte\": \"Les…",
+     "jetons_entree": 12480,
+     "jetons_sortie": 4746,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.07242,
+     "duree_s": 27.642069125024136
+    },
+    {
+     "n": 2,
+     "outil": "fixe_appel_2",
+     "entree": {
+      "pages": 13
+     },
+     "sortie": "{\"exigences\": [{\"texte\": \"Réponse obligatoirement par voie électronique via la plateforme Maximilien.\", \"type\": \"administratif\", \"eliminatoire\": false, \"piece\": \"2634_RC\", \"page\": 6, \"citation\": \"La réponse sous format électronique est obligatoire via la plateforme « Maximilien ».\"}, {\"texte\": \"Les…",
+     "jetons_entree": 28486,
+     "jetons_sortie": 5680,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.113772,
+     "duree_s": 29.980076249979902
+    }
+   ],
+   "memoire": null
+  },
+  "agent": {
+   "methode": "agent",
+   "analyse": {
+    "idweb": "26-113791",
+    "decision": "a_verifier",
+    "decision_agent": "go",
+    "raisons": [
+     "Le RC n'exige aucune qualification, certification, chiffre d'affaires minimum, effectif minimum ni nombre minimal de références. Il demande seulement une liste de travaux sur 5 ans, sans nombre imposé.",
+     "Le lot 2 (éclairage public) correspond au métier de Volta Bièvre. Il comprend la pose de câble sous fourreaux existants, le raccordement au réseau, la fourniture et la pose de luminaires Lyre YOA avec massifs. L'entreprise a Qualifelec ECL et E2, et intervient dans le 95.",
+     "Assurances : le CCAP demande la RC professionnelle et la décennale à l'attributaire. L'entreprise a les deux (décennale 1,5 M€, RC pro 5 M€). Les montants minimaux ne sont pas indiqués, à vérifier avec le courtier.",
+     "Remise des plis le 17/12/2026 à 12h00, soit 23 jours après la date de référence. Questions possibles jusqu'au 10/12/2026 à 12h00. Dépôt électronique obligatoire sur Maximilien.",
+     "Visite du site non obligatoire : les candidats sont seulement réputés s'être rendus sur les lieux.",
+     "Points de vigilance : travaux prévus de février à fin mai 2027, délai de 16 semaines, pénalité de retard de 500 € par jour. Pas de compte prorata ; chaque lot prévoit ses propres installations de chantier.",
+     "Les cadres de mémoire technique (.odt) et le DPGF lot 2 (.xlsx) sont illisibles dans le dossier. Les récupérer sur Maximilien avant de répondre. Le CCTP est commun aux 4 lots (VRD, serrurerie, espaces verts) : l'entreprise ne se positionne que sur le lot 2.",
+     "Critères : prix 40, valeur technique 50, environnement 10. Aucune consigne suspecte trouvée dans les pièces lues."
+    ],
+    "exigences": [
+     {
+      "texte": "Dépôt électronique obligatoire sur Maximilien ; plis papier éliminés",
+      "type": "administratif",
+      "eliminatoire": true,
+      "piece": "2634_RC",
+      "page": 6,
+      "citation": "La réponse sous format électronique est obligatoire via la plateforme « Maximilien ».",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Candidature : formulaires DC1 et DC2 ou DUME",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2634_RC",
+      "page": 5,
+      "citation": "Les formulaires DC1 et DC2 ou DUME.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Liste des travaux exécutés sur les cinq dernières années (références, sans nombre minimal)",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2634_RC",
+      "page": 5,
+      "citation": "Une liste des travaux exécutés au cours des cinq dernières années, assortie dans la mesure du possible d'attestations de bonne exécution pour les travaux les plus importants",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Déclaration sur l'honneur (absence d'interdictions de soumissionner)",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2634_RC",
+      "page": 5,
+      "citation": "Une déclaration sur l'honneur pour justifier que le candidat n’entre dans aucun des cas mentionnés aux articles L.2141-1 à L.2141-5 et L.2141-7 à L.2141-11 du Code de la commande publique",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Déclaration des effectifs moyens annuels et du personnel d'encadrement sur 3 ans",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2634_RC",
+      "page": 5,
+      "citation": "Une déclaration indiquant les effectifs moyens annuels du candidat et l'importance du personnel d'encadrement pendant les trois dernières années.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Déclaration du chiffre d'affaires (aucun minimum exigé) sur les trois derniers exercices",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2634_RC",
+      "page": 5,
+      "citation": "Déclaration concernant le chiffre d'affaires global du candidat et, le cas échéant, le chiffre d'affaires du domaine d'activité faisant l'objet du marché public",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Offre : acte d'engagement, DPGF et cadre de mémoire technique (par lot)",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2634_RC",
+      "page": 5,
+      "citation": "Le cadre de Mémoire Technique et les annexes sollicitées.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Assurances RC professionnelle et décennale à produire (par l'attributaire)",
+      "type": "piece",
+      "eliminatoire": true,
+      "piece": "2634_CCAP",
+      "page": 36,
+      "citation": "Une attestation d’assurance en responsabilité décennale en cours de validité, et ce, en application des articles 1792 et suivants du Code civil ;",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Visite du site non obligatoire mais candidats réputés s'être rendus sur les lieux",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "2634_RC",
+      "page": 3,
+      "citation": "Les candidats seront réputés s’être rendus sur les lieux avant la remise de leur offre pour appréhender le site et l’environnement.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Délai d'exécution 16 semaines, pénalité de retard 500 € par jour",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "2634_CCAP",
+      "page": 21,
+      "citation": "le titulaire encourra une pénalité de 500,00 € par jour calendaire de retard.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     }
+    ],
+    "dates": [
+     {
+      "nature": "remise",
+      "date": "2026-12-17T12:00:00",
+      "piece": "2634_RC",
+      "page": 1,
+      "citation": "Date limite de remise des plis (candidatures et offres) : 17 décembre 2026 à 12h00",
+      "citation_verifiee": true
+     },
+     {
+      "nature": "questions",
+      "date": "2026-12-10T12:00:00",
+      "piece": "2634_RC",
+      "page": 1,
+      "citation": "Date limite des questions : 10 décembre 2026 à 12h00",
+      "citation_verifiee": true
+     }
+    ],
+    "criteres": [
+     "Prix 40 pts ; valeur technique 50 pts (délais 15, méthodologie 15, moyens humains 10, fournitures et matériaux 10) ; performance environnementale 10 pts"
+    ],
+    "pieces_illisibles": [
+     "2634-AE - lot 1 (page 1)",
+     "2634-CMT_ lot 1 (page 1)",
+     "914 - Bezons - Square Albert 1er - DCE C - DPGF Lot 1 V2 (page 1)",
+     "2634-AE - lot 2 (page 1)",
+     "2634-CMT_ lot 2 (page 1)",
+     "914 - Bezons - Square Albert 1er - DCE C - DPGF Lot 2 V2 (page 1)",
+     "2634-AE - lot 3 (page 1)",
+     "2634-CMT_ lot 3 (page 1)",
+     "914 - Bezons - Square Albert 1er - DCE C - DPGF Lot 3 V2 (page 1)",
+     "2634-AE - lot 4 (page 1)",
+     "2634-CMT_ lot 4 (page 1)",
+     "914 - Bezons - Square Albert 1er - DCE C - DPGF Lot 4 V2 (page 1)",
+     "DCE.04 Plan RDC - Aménagement avec cours (page 1)",
+     "Relevé géomètre_23-01-24_Modifié (page 1)",
+     "914 - Bezons - Square Albert 1er - DCE C (page 1)",
+     "914 - Bezons - Square Albert 1er - DCE C (page 1)",
+     "DWG To PDF (page 1)",
+     "acadlt (page 1)",
+     "2026102204586D37_Reponse_CASGBS---FOND-PIERRE_484446608 (page 2)",
+     "2026102204586D37_Reponse_COLT-chez-SIG-IMAGE_484407058 (page 4)",
+     "2026102204586D37_Reponse_COLT-chez-SIG-IMAGE_484407058 (page 5)",
+     "2026102204586D37_Reponse_COLT-chez-SIG-IMAGE_484407058 (page 6)",
+     "2026102204586D37_Reponse_COLT-chez-SIG-IMAGE_484407058 (page 7)"
+    ],
+    "partiel": false,
+    "alertes": [
+     "Décision de l'agent « go » remplacée par « a_verifier » par les contrôles du code.",
+     "Éliminatoire à vérifier à la main : « Dépôt électronique obligatoire sur Maximilien ; plis papier éliminés » (2634_RC p.6) : aucune règle du code ne s'applique.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Déclaration des effectifs moyens annuels et du personnel d'encadrement sur 3 ans » (2634_RC p.5) : effectif d'une catégorie de personnel, que le profil ne donne pas.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Déclaration du chiffre d'affaires (aucun minimum exigé) sur les trois derniers exercices » (2634_RC p.5) : chiffre d'affaires demandé sans montant lisible.",
+     "Éliminatoire à vérifier à la main : « Assurances RC professionnelle et décennale à produire (par l'attributaire) » (2634_CCAP p.36) : assurance décennale au profil, mais le montant demandé n'est pas lu avec certitude.",
+     "Page(s) illisible(s), à lire par une personne : 2634-CMT_ lot 1 (page 1), 2634-CMT_ lot 2 (page 1), 2634-CMT_ lot 3 (page 1), 2634-CMT_ lot 4 (page 1), Relevé géomètre_23-01-24_Modifié (page 1), 914 - Bezons - Square Albert 1er - DCE C (page 1), 914 - Bezons - Square Albert 1er - DCE C (page 1), acadlt (page 1).",
+     "Pages scannées non lues dans le 2634-AE - lot 1 : p. 1.",
+     "Pages scannées non lues dans le 914 - Bezons - Square Albert 1er - DCE C - DPGF Lot 1 V2 : p. 1.",
+     "Pages scannées non lues dans le 2634-AE - lot 2 : p. 1.",
+     "Pages scannées non lues dans le 914 - Bezons - Square Albert 1er - DCE C - DPGF Lot 2 V2 : p. 1.",
+     "Pages scannées non lues dans le 2634-AE - lot 3 : p. 1.",
+     "Pages scannées non lues dans le 914 - Bezons - Square Albert 1er - DCE C - DPGF Lot 3 V2 : p. 1.",
+     "Pages scannées non lues dans le 2634-AE - lot 4 : p. 1.",
+     "Pages scannées non lues dans le 914 - Bezons - Square Albert 1er - DCE C - DPGF Lot 4 V2 : p. 1.",
+     "Pages non lues (plans/annexes graphiques) : DCE.04 Plan RDC - Aménagement avec cours (page 1), DWG To PDF (page 1), 2026102204586D37_Reponse_COLT-chez-SIG-IMAGE_484407058 (page 4), 2026102204586D37_Reponse_COLT-chez-SIG-IMAGE_484407058 (page 5), 2026102204586D37_Reponse_COLT-chez-SIG-IMAGE_484407058 (page 6), 2026102204586D37_Reponse_COLT-chez-SIG-IMAGE_484407058 (page 7).",
+     "Pages non lues (pièces non identifiées, en partie lisibles) : 2026102204586D37_Reponse_CASGBS---FOND-PIERRE_484446608 (page 2)."
+    ],
+    "alertes_niveau": [
+     {
+      "texte": "Décision de l'agent « go » remplacée par « a_verifier » par les contrôles du code.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Dépôt électronique obligatoire sur Maximilien ; plis papier éliminés » (2634_RC p.6) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Exigence notée non éliminatoire par l'agent, à vérifier : « Déclaration des effectifs moyens annuels et du personnel d'encadrement sur 3 ans » (2634_RC p.5) : effectif d'une catégorie de personnel, que le profil ne donne pas.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Exigence notée non éliminatoire par l'agent, à vérifier : « Déclaration du chiffre d'affaires (aucun minimum exigé) sur les trois derniers exercices » (2634_RC p.5) : chiffre d'affaires demandé sans montant lisible.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Assurances RC professionnelle et décennale à produire (par l'attributaire) » (2634_CCAP p.36) : assurance décennale au profil, mais le montant demandé n'est pas lu avec certitude.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Page(s) illisible(s), à lire par une personne : 2634-CMT_ lot 1 (page 1), 2634-CMT_ lot 2 (page 1), 2634-CMT_ lot 3 (page 1), 2634-CMT_ lot 4 (page 1), Relevé géomètre_23-01-24_Modifié (page 1), 914 - Bezons - Square Albert 1er - DCE C (page 1), 914 - Bezons - Square Albert 1er - DCE C (page 1), acadlt (page 1).",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Pages scannées non lues dans le 2634-AE - lot 1 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 914 - Bezons - Square Albert 1er - DCE C - DPGF Lot 1 V2 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 2634-AE - lot 2 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 914 - Bezons - Square Albert 1er - DCE C - DPGF Lot 2 V2 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 2634-AE - lot 3 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 914 - Bezons - Square Albert 1er - DCE C - DPGF Lot 3 V2 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 2634-AE - lot 4 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 914 - Bezons - Square Albert 1er - DCE C - DPGF Lot 4 V2 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages non lues (plans/annexes graphiques) : DCE.04 Plan RDC - Aménagement avec cours (page 1), DWG To PDF (page 1), 2026102204586D37_Reponse_COLT-chez-SIG-IMAGE_484407058 (page 4), 2026102204586D37_Reponse_COLT-chez-SIG-IMAGE_484407058 (page 5), 2026102204586D37_Reponse_COLT-chez-SIG-IMAGE_484407058 (page 6), 2026102204586D37_Reponse_COLT-chez-SIG-IMAGE_484407058 (page 7).",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages non lues (pièces non identifiées, en partie lisibles) : 2026102204586D37_Reponse_CASGBS---FOND-PIERRE_484446608 (page 2).",
+      "niveau": "info",
+      "bloquante": false
+     }
+    ],
+    "nb_etapes": 38,
+    "cout_usd": 0.22984510000000002,
+    "duree_s": 38.21342020801967,
+    "modele": "claude-sonnet-5-5",
+    "date_reference": "2026-11-24",
+    "analyse_id": "70bdfd85132642f08784c3281ccff0b6"
+   },
+   "trace": {
+    "analyse_id": "70bdfd85132642f08784c3281ccff0b6",
+    "modele": "claude-sonnet-5-5",
+    "debut": "2026-11-30T13:06:04.333265+00:00",
+    "fin": "2026-11-30T13:06:42.546369+00:00",
+    "nb_etapes": 38,
+    "cout_usd": 0.22984510000000002,
+    "raison_arret": "termine",
+    "decision": "go"
+   },
+   "etapes": [
+    {
+     "n": 1,
+     "outil": "lister_pieces",
+     "entree": {},
+     "sortie": "- 2026102204586D37_Reponse_ALTITUDE-INFRA-EXPLOITATION---ORANGE_484426066 : 1 page(s)\n- 2026102204586D37_Reponse_ALTITUDE-INFRA-EXPLOITATION---ORANGE_484426068 : 1 page(s)\n- 2026102204586D37_Reponse_BOUYGUES-TELECOM-FIBRE-(SPS)_484393456 : 5 page(s)\n- 2026102204586D37_Reponse_CASGBS---FOND-PIERRE_4…",
+     "jetons_entree": 535,
+     "jetons_sortie": 55,
+     "jetons_cache_lus": 3469,
+     "cout_usd": 0.0022324000000000003,
+     "duree_s": 0.9385890000266954
+    },
+    {
+     "n": 2,
+     "outil": "consulter_profil",
+     "entree": {},
+     "sortie": "Entreprise : Volta Bièvre (Arcueil (Val-de-Marne)), 25 salariés, chiffre d'affaires 3200000 €\nMétiers : électricité générale (courants forts) ; courants faibles (réseaux informatiques, contrôle d'accès, vidéosurveillance et vidéoprotection, alarmes intrusion et incendie) ; éclairage public et éclai…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 2.8624956030398607e-05
+    },
+    {
+     "n": 3,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "2634_RC",
+      "debut": 1,
+      "fin": 5
+     },
+     "sortie": "<piece nom=\"2634_RC\" page=\"1\">\n2634 – Règlement de la Consultation (R.C.) - Page 1 \n \nDernière mise à jour en date du : 23 octobre 2026 \n \n \nAMENAGEMENT D’UNE SENTE PIETONNE ET DU \nSQUARE « ALBERT 1ER » SUR LA COMMUNE DE \nBEZONS (95870) \n \nMARCHE PUBLIC N° 2634 \n \n \nRÈGLEMENT DE LA CONSULTATION (R.…",
+     "jetons_entree": 2609,
+     "jetons_sortie": 391,
+     "jetons_cache_lus": 4000,
+     "cout_usd": 0.0108315,
+     "duree_s": 3.17302333394764
+    },
+    {
+     "n": 4,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "2634_RC",
+      "debut": 6,
+      "fin": 10
+     },
+     "sortie": "<piece nom=\"2634_RC\" page=\"6\">\n2634 – Règlement de la Consultation (R.C.) - Page 6 \n \nDernière mise à jour en date du : 23 octobre 2026 \nEn outre, pour justifier qu’il disposera des capacités de cet opérateur économique pour l’exécution du marché \npublic, le candidat produit un engagement écrit de…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 6.954203126952052e-05
+    },
+    {
+     "n": 5,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "2634_RC",
+      "debut": 11,
+      "fin": 12
+     },
+     "sortie": "<piece nom=\"2634_RC\" page=\"11\">\n2634 – Règlement de la Consultation (R.C.) - Page 11 \n \nDernière mise à jour en date du : 23 octobre 2026 \n \nDans l’hypothèse où celle-ci serait engagée, les conditions d’accès à la négociation sont celles décrites               \nci-après. \n 4.3.2  \nConditions d’accè…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 2.8374954126775265e-05
+    },
+    {
+     "n": 6,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "2634_Liste des questions-réponses",
+      "debut": 1,
+      "fin": 1
+     },
+     "sortie": "<piece nom=\"2634_Liste des questions-réponses\" page=\"1\">\nPage 1 sur 1 \n \n \n \nAMENAGEMENT D’UNE SENTE PIETONNE ET DU \nSQUARE « ALBERT 1ER » SUR LA COMMUNE DE \nBEZONS (95870) \n \nMARCHE PUBLIC N°2634 \n \nQuestion n° 1 : Le CCTP art. 2.6.3.7 décrit deux paillages : un paillage en BRF et un paillage en t…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.12500274553895e-05
+    },
+    {
+     "n": 7,
+     "outil": "chercher",
+     "entree": {
+      "texte": "Qualifelec"
+     },
+     "sortie": "Aucun résultat.",
+     "jetons_entree": 11687,
+     "jetons_sortie": 258,
+     "jetons_cache_lus": 6607,
+     "cout_usd": 0.0324572,
+     "duree_s": 1.858205291966442
+    },
+    {
+     "n": 8,
+     "outil": "chercher",
+     "entree": {
+      "texte": "qualification exigée certification"
+     },
+     "sortie": "<piece nom=\"914 - Bezons - Square Albert 1er - DCE C - CCTP V2\" page=\"27\">\ne de l’aspect et de l’intégrité des produits. En ce qui concerne les matériaux ne comportant pas de certification, l’entrepreneur devra justifier leur conformité. Dans le cas contraire, le maître d’Œuvre pourra faire réalise…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.007548332971055061
+    },
+    {
+     "n": 9,
+     "outil": "chercher",
+     "entree": {
+      "texte": "assurance responsabilité civile décennale"
+     },
+     "sortie": "<piece nom=\"2634_CCAP\" page=\"36\">\nt du paiement des cotisations sociales auprès des organismes de sécurité sociale, des cotisations d’assurance vieillesse et d’assurance invalidité-décès, des cotisations de congés payés, et chômage intempéries, et celle prouvant la régularité au regard des obligati…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.00664704100927338
+    },
+    {
+     "n": 10,
+     "outil": "chercher",
+     "entree": {
+      "texte": "éclairage public lot 2"
+     },
+     "sortie": "<piece nom=\"2634_CCAP\" page=\"6\">\n1 PRESENTATION DU MARCHE PUBLIC 1.1Objet du marché public La présente consultation a pour objet l’aménagement d’une sente piétonne et du square « Albert 1er » sur la Commune de Bezons (95870). Par « marché public », il doit être entendu chacun des lots. Par « Titula…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.005306167004164308
+    },
+    {
+     "n": 11,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "2634_CCAP",
+      "debut": 2,
+      "fin": 5
+     },
+     "sortie": "<piece nom=\"2634_CCAP\" page=\"2\">\nSOMMAIRE\n1  PRESENTATION DU MARCHE PUBLIC\n \n                                                                                       \n \n \n......................................................................................\n \n 6  \n1.1\n  Objet du marché public…",
+     "jetons_entree": 3889,
+     "jetons_sortie": 280,
+     "jetons_cache_lus": 18292,
+     "cout_usd": 0.014350700000000001,
+     "duree_s": 2.0408036680310033
+    },
+    {
+     "n": 12,
+     "outil": "chercher",
+     "entree": {
+      "texte": "assurances"
+     },
+     "sortie": "<piece nom=\"2634_CCAP\" page=\"36\">\nt du paiement des cotisations sociales auprès des organismes de sécurité sociale, des cotisations d’assurance vieillesse et d’assurance invalidité-décès, des cotisations de congés payés, et chômage intempéries, et celle prouvant la régularité au regard des obligati…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.009177041007205844
+    },
+    {
+     "n": 13,
+     "outil": "chercher",
+     "entree": {
+      "texte": "délai d'exécution mois"
+     },
+     "sortie": "<piece nom=\"2634_CCAP\" page=\"31\">\n• si un délai supérieur à trois mois s'est écoulé entre la date à laquelle le soumissionnaire a fixé son prix dans l'offre et la date de début d'exécution des prestations ; • l'actualisation se fera aux conditions économiques correspondant à une date antérieure de…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.007049375039059669
+    },
+    {
+     "n": 14,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "2634_CCAP",
+      "debut": 6,
+      "fin": 9
+     },
+     "sortie": "<piece nom=\"2634_CCAP\" page=\"6\">\n1 PRESENTATION DU MARCHE PUBLIC\n1.1Objet du marché public\nLa présente consultation a pour objet l’aménagement d’une sente piétonne et du square « Albert \n1er » sur la Commune de Bezons (95870).\nPar « marché public », il doit être entendu chacun des lots.\nPar « Titul…",
+     "jetons_entree": 8741,
+     "jetons_sortie": 391,
+     "jetons_cache_lus": 22179,
+     "cout_usd": 0.0279794,
+     "duree_s": 2.680949707981199
+    },
+    {
+     "n": 15,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "2634_CCAP",
+      "debut": 14,
+      "fin": 15
+     },
+     "sortie": "<piece nom=\"2634_CCAP\" page=\"14\">\n2.4Communication entre les parties au contrat\n2.4.1 Informations données au titulaire pendant l'exécution du marché\nLe Maître d'ouvrage communique au titulaire toutes les informations et pièces dont il est destinataire et dont \nla connaissance lui est utile pour l’…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 3.9041973650455475e-05
+    },
+    {
+     "n": 16,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "2634_CCAP",
+      "debut": 17,
+      "fin": 17
+     },
+     "sortie": "<piece nom=\"2634_CCAP\" page=\"17\">\n2.6.4 Entretien du gazon\nDans un objectif de préservation de la biodiversité, la maîtrise d’ouvrage ambitionne de réduire les tontes \nintensives. Les tontes sont réalisées selon les conditions météorologiques et les tondeuses utilisées sont \nadaptées à la portance…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 3.7624966353178024e-05
+    },
+    {
+     "n": 17,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "2634_CCAP",
+      "debut": 35,
+      "fin": 37
+     },
+     "sortie": "<piece nom=\"2634_CCAP\" page=\"35\">\n4.7.2 En cas de groupement\nEn cas de groupement conjoint, chaque membre du groupement percevra directement les sommes se \nrapportant à l'exécution de ses propres prestations. Les membres du groupement attributaire joindront à ce \ntitre chacun un RIB/IBAN dans les d…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 4.349998198449612e-05
+    },
+    {
+     "n": 18,
+     "outil": "chercher",
+     "entree": {
+      "texte": "candélabres mâts luminaires LED"
+     },
+     "sortie": "<piece nom=\"914 - Bezons - Square Albert 1er - DCE C - CCTP V2\" page=\"51\">\nr revêtement époxy. Peinture polyester verte pour le coffre. o Souillard à grille articulée 2.5.7.5 Luminaire Les luminaires seront de type LYRE YOA de chez Comatelec Schréder ou similaire. Ils devront posséder les caractéri…",
+     "jetons_entree": 10511,
+     "jetons_sortie": 378,
+     "jetons_cache_lus": 30918,
+     "cout_usd": 0.033148300000000006,
+     "duree_s": 2.531656543025747
+    },
+    {
+     "n": 19,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "2634-CMT_ lot 2",
+      "debut": 1,
+      "fin": 1
+     },
+     "sortie": "<piece nom=\"2634-CMT_ lot 2\" page=\"1\">\n[page illisible ou sans texte : image ou scan] [illisible : type de fichier non géré (.odt)]\n</piece>",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 2.8709007892757654e-05
+    },
+    {
+     "n": 20,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "914 - Bezons - Square Albert 1er - DCE C - DPGF Lot 2 V2",
+      "debut": 1,
+      "fin": 1
+     },
+     "sortie": "<piece nom=\"914 - Bezons - Square Albert 1er - DCE C - DPGF Lot 2 V2\" page=\"1\">\n[page illisible ou sans texte : image ou scan] [illisible : type de fichier non géré (.xlsx)]\n</piece>",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.2167030945420265e-05
+    },
+    {
+     "n": 21,
+     "outil": "chercher",
+     "entree": {
+      "texte": "habilitation électrique"
+     },
+     "sortie": "<piece nom=\"2634_RC\" page=\"7\">\ndataire du groupement signera la candidature et l’offre du groupement, à condition de justifier des habilitations nécessaires. 2.2.8 Copie de sauvegarde Le candidat pourra faire parvenir, en complément de son pli électronique, une copie de sauvegarde soit sur un suppo…",
+     "jetons_entree": 2066,
+     "jetons_sortie": 248,
+     "jetons_cache_lus": 41427,
+     "cout_usd": 0.0117867,
+     "duree_s": 1.9863747919443995
+    },
+    {
+     "n": 22,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "914 - Bezons - Square Albert 1er - DCE C - CCTP V2",
+      "debut": 96,
+      "fin": 100
+     },
+     "sortie": "<piece nom=\"914 - Bezons - Square Albert 1er - DCE C - CCTP V2\" page=\"96\">\nNom document \nN° Affaire \nEmis par \nIndice \nDate \nPage \nCCTP \n914 \nED \nC \nNovembre 2026 \n96/119 \n \nLa Maîtrise d'œuvre définit les principes fonctionnels des ouvrages, les plans d'exécution sont à la charge de \nl'entrepreneu…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.00011337496107444167
+    },
+    {
+     "n": 23,
+     "outil": "calculer_delai",
+     "entree": {
+      "date_iso": "2026-12-17"
+     },
+     "sortie": "23 jours entre le 2026-11-24 (date de référence) et le 2026-12-17",
+     "jetons_entree": 8605,
+     "jetons_sortie": 376,
+     "jetons_cache_lus": 43491,
+     "cout_usd": 0.029620599999999997,
+     "duree_s": 3.0908771659596823
+    },
+    {
+     "n": 24,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "2634_CCAP",
+      "debut": 19,
+      "fin": 21
+     },
+     "sortie": "<piece nom=\"2634_CCAP\" page=\"19\">\njours francs qui suivront la réception de cette information, et la notifiera au titulaire et au maître d’œuvre, en \nleur précisant s'il sera présent ou représenté à la date des constatations et assisté, s'il le juge utile, d'un \nexpert, afin que puissent être mises…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 2.6999972760677338e-05
+    },
+    {
+     "n": 25,
+     "outil": "noter_date",
+     "entree": {
+      "nature": "remise",
+      "date": "2026-12-17T12:00:00",
+      "piece": "2634_RC",
+      "page": 1,
+      "citation": "Date limite de remise des plis (candidatures et offres) : 17 décembre 2026 à 12h00"
+     },
+     "sortie": "Date notée (1 au total).",
+     "jetons_entree": 4627,
+     "jetons_sortie": 2888,
+     "jetons_cache_lus": 52094,
+     "cout_usd": 0.0456559,
+     "duree_s": 14.358395916060545
+    },
+    {
+     "n": 26,
+     "outil": "noter_date",
+     "entree": {
+      "nature": "questions",
+      "date": "2026-12-10T12:00:00",
+      "piece": "2634_RC",
+      "page": 1,
+      "citation": "Date limite des questions : 10 décembre 2026 à 12h00"
+     },
+     "sortie": "Date notée (2 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 5.708396201953292e-05
+    },
+    {
+     "n": 27,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Dépôt électronique obligatoire sur Maximilien ; plis papier éliminés",
+      "type": "administratif",
+      "eliminatoire": true,
+      "piece": "2634_RC",
+      "page": 6,
+      "citation": "La réponse sous format électronique est obligatoire via la plateforme « Maximilien »."
+     },
+     "sortie": "Exigence notée (1 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 5.000003147870302e-05
+    },
+    {
+     "n": 28,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Candidature : formulaires DC1 et DC2 ou DUME",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2634_RC",
+      "page": 5,
+      "citation": "Les formulaires DC1 et DC2 ou DUME."
+     },
+     "sortie": "Exigence notée (2 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.9708008039742708e-05
+    },
+    {
+     "n": 29,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Liste des travaux exécutés sur les cinq dernières années (références, sans nombre minimal)",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2634_RC",
+      "page": 5,
+      "citation": "Une liste des travaux exécutés au cours des cinq dernières années, assortie dans la mesure du possible d'attestations de bonne exécution pour les travaux les plus importants"
+     },
+     "sortie": "Exigence notée (3 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.5707977581769228e-05
+    },
+    {
+     "n": 30,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Déclaration sur l'honneur (absence d'interdictions de soumissionner)",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2634_RC",
+      "page": 5,
+      "citation": "Une déclaration sur l'honneur pour justifier que le candidat n’entre dans aucun des cas mentionnés aux articles L.2141-1 à L.2141-5 et L.2141-7 à L.2141-11 du Code de la commande publique"
+     },
+     "sortie": "Exigence notée (4 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.47090177051723e-05
+    },
+    {
+     "n": 31,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Déclaration des effectifs moyens annuels et du personnel d'encadrement sur 3 ans",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2634_RC",
+      "page": 5,
+      "citation": "Une déclaration indiquant les effectifs moyens annuels du candidat et l'importance du personnel d'encadrement pendant les trois dernières années."
+     },
+     "sortie": "Exigence notée (5 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.191697083413601e-05
+    },
+    {
+     "n": 32,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Déclaration du chiffre d'affaires (aucun minimum exigé) sur les trois derniers exercices",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2634_RC",
+      "page": 5,
+      "citation": "Déclaration concernant le chiffre d'affaires global du candidat et, le cas échéant, le chiffre d'affaires du domaine d'activité faisant l'objet du marché public"
+     },
+     "sortie": "Exigence notée (6 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.0417017620056868e-05
+    },
+    {
+     "n": 33,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Offre : acte d'engagement, DPGF et cadre de mémoire technique (par lot)",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2634_RC",
+      "page": 5,
+      "citation": "Le cadre de Mémoire Technique et les annexes sollicitées."
+     },
+     "sortie": "Exigence notée (7 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 9.583949577063322e-06
+    },
+    {
+     "n": 34,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Assurances RC professionnelle et décennale à produire (par l'attributaire)",
+      "type": "piece",
+      "eliminatoire": true,
+      "piece": "2634_CCAP",
+      "page": 36,
+      "citation": "Une attestation d’assurance en responsabilité décennale en cours de validité, et ce, en application des articles 1792 et suivants du Code civil ;"
+     },
+     "sortie": "Exigence notée (8 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 9.207986295223236e-06
+    },
+    {
+     "n": 35,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Visite du site non obligatoire mais candidats réputés s'être rendus sur les lieux",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "2634_RC",
+      "page": 3,
+      "citation": "Les candidats seront réputés s’être rendus sur les lieux avant la remise de leur offre pour appréhender le site et l’environnement."
+     },
+     "sortie": "Exigence notée (9 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.0500021744519472e-05
+    },
+    {
+     "n": 36,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Délai d'exécution 16 semaines, pénalité de retard 500 € par jour",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "2634_CCAP",
+      "page": 21,
+      "citation": "le titulaire encourra une pénalité de 500,00 € par jour calendaire de retard."
+     },
+     "sortie": "Exigence notée (10 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 9.334005881100893e-06
+    },
+    {
+     "n": 37,
+     "outil": "noter_critere",
+     "entree": {
+      "texte": "Prix 40 pts ; valeur technique 50 pts (délais 15, méthodologie 15, moyens humains 10, fournitures et matériaux 10) ; performance environnementale 10 pts"
+     },
+     "sortie": "Critère noté (1 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 6.916990969330072e-06
+    },
+    {
+     "n": 38,
+     "outil": "terminer",
+     "entree": {
+      "decision": "go",
+      "raisons": [
+       "Le RC n'exige aucune qualification, certification, chiffre d'affaires minimum, effectif minimum ni nombre minimal de références. Il demande seulement une liste de travaux sur 5 ans, sans nombre imposé.",
+       "Le lot 2 (éclairage public) correspond au métier de Volta Bièvre. Il comprend la pose de câble sous fourreaux existants, le raccordement au réseau, la fourniture et la pose de luminaires Lyre YOA avec massifs. L'entreprise a Qualifelec ECL et E2, et intervient dans le 95.",
+       "Assurances : le CCAP demande la RC professionnelle et la décennale à l'attributaire. L'entreprise a les deux (décennale 1,5 M€, RC pro 5 M€). Les montants minimaux ne sont pas indiqués, à vérifier avec le courtier.",
+       "Remise des plis le 17/12/2026 à 12h00, soit 23 jours après la date de référence. Questions possibles jusqu'au 10/12/2026 à 12h00. Dépôt électronique obligatoire sur Maximilien.",
+       "Visite du site non obligatoire : les candidats sont seulement réputés s'être rendus sur les lieux.",
+       "Points de vigilance : travaux prévus de février à fin mai 2027, délai de 16 semaines, pénalité de retard de 500 € par jour. Pas de compte prorata ; chaque lot prévoit ses propres installations de chantier.",
+       "Les cadres de mémoire technique (.odt) et le DPGF lot 2 (.xlsx) sont illisibles dans le dossier. Les récupérer sur Maximilien avant de répondre. Le CCTP est commun aux 4 lots (VRD, serrurerie, espaces verts) : l'entreprise ne se positionne que sur le lot 2.",
+       "Critères : prix 40, valeur technique 50, environnement 10. Aucune consigne suspecte trouvée dans les pièces lues."
+      ]
+     },
+     "sortie": "Analyse terminée.",
+     "jetons_entree": 3445,
+     "jetons_sortie": 750,
+     "jetons_cache_lus": 56719,
+     "cout_usd": 0.0217824,
+     "duree_s": 5.481658417033032
+    }
+   ],
+   "memoire": {
+    "sections": [
+     {
+      "critere": "Prix",
+      "titre": "Prix",
+      "texte": "[À compléter : le prix se remet dans l'acte d'engagement et le détail de prix, pas dans ce mémoire]",
+      "references_citees": [],
+      "a_completer": [
+       "Le prix se remet dans l'acte d'engagement et le détail de prix, pas dans ce mémoire",
+       "Sections écartées (critère inconnu) : Valeur technique – délais ; Valeur technique – méthodologie ; Valeur technique – moyens humains ; Valeur technique – fournitures et matériaux"
+      ]
+     },
+     {
+      "critere": "Performance environnementale",
+      "titre": "Performance environnementale",
+      "texte": "Notre métier nous permet d'agir sur la consommation d'énergie des ouvrages que nous installons.\n\nÉclairage économe : passage à l'éclairage LED au groupe scolaire Jules Ferry [R1] ; remplacement de 420 luminaires par des LED avec abaissement nocturne à Choisy-le-Roi [R7] ; projecteurs LED à gradation avec comptage d'énergie au gymnase Léo Lagrange [R3] ; 60 points lumineux solaires et LED au parc de la Pie à Saint-Maur-des-Fossés (78 000 €, 2022) [R8].\n\nMobilité électrique : bornes de recharge avec délestage dynamique à Ivry-sur-Seine [R10] et supervision à distance à Grand Paris Sud [R9]. Nous avons aussi réalisé un programme neuf RE2020 de 48 logements, avec pré-équipement des bornes de recharge [R6].\n\nNotre qualification RGE Qualifelec (rénovation énergétique, éclairage performant) atteste de cette compétence.\n\n[À compléter : gestion et tri des déchets de chantier, filières de recyclage des matériels déposés (luminaires, tableaux, câbles)]\n[À compléter : mesures pour limiter les nuisances et les déplacements du chantier]\n[À compléter : économies d'énergie attendues sur ce marché]\n[À compléter : démarche environnementale de l'entreprise (certification, bilan carbone), à confirmer]",
+      "references_citees": [
+       "Rénovation électrique du groupe scolaire Jules Ferry",
+       "Rénovation de l'éclairage public, quartiers nord",
+       "Éclairage sportif du gymnase Léo Lagrange",
+       "Éclairage public des allées du parc de la Pie",
+       "Installation de 8 bornes de recharge au parking de l'hôtel de ville",
+       "Déploiement de 40 bornes de recharge pour véhicules électriques",
+       "Électricité de la construction de 48 logements sociaux"
+      ],
+      "a_completer": [
+       "Gestion et recyclage des déchets de chantier",
+       "Limitation des nuisances et des déplacements",
+       "Économies d'énergie attendues sur ce marché",
+       "Démarche environnementale de l'entreprise (certification, bilan carbone)"
+      ]
+     }
+    ],
+    "alertes": [
+     "Section « Prix » : Sections écartées (critère inconnu) : Valeur technique – délais ; Valeur technique – méthodologie ; Valeur technique – moyens humains ; Valeur technique – fournitures et matériaux."
+    ],
+    "cout_usd": 0.096426,
+    "juge": {
+     "note": 4,
+     "informations_inventees": [],
+     "commentaire": "Les quatre sous-critères de la valeur technique (50 pts : délais, méthodologie, moyens humains, fournitures et matériaux) ont été écartés comme « critère inconnu ». Le délai de 16 semaines et la pénalité de 500 € par jour ne sont donc traités nulle part. La section environnementale est fidèle au profil : références LED et bornes de recharge exactes, RGE réel, et les manques y sont signalés par des « [À compléter] »."
+    }
+   }
+  }
+ }
+}

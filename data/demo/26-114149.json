@@ -1,0 +1,1184 @@
+{
+ "idweb": "26-114149",
+ "exemple_invente": false,
+ "annonce": {
+  "idweb": "26-114149",
+  "objet": "Travaux de rénovation d'un des sanitaires publics (hommes / femmes) au Palais de Justice de Paris.",
+  "acheteur": "Ministère de la Justice - DIPACOM",
+  "departements": [
+   "75",
+   "77",
+   "78",
+   "92",
+   "93",
+   "94",
+   "95"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-11-24",
+  "date_limite": "2027-01-08T12:00:00",
+  "descripteurs": [
+   "Electricité (travaux)",
+   "Peinture (travaux)",
+   "Plomberie (travaux)",
+   "Sanitaire"
+  ],
+  "lots": [
+   {
+    "numero": "1",
+    "intitule": "Dépose - plâtrerie - Peinture - Menuiserie intérieure",
+    "montant_estime": null
+   },
+   {
+    "numero": "2",
+    "intitule": "CVC / Plomberie",
+    "montant_estime": null
+   },
+   {
+    "numero": "3",
+    "intitule": "Electricité",
+    "montant_estime": null
+   }
+  ],
+  "lien_consultation": "https://www.marches-publics.gouv.fr/?page=Entreprise.EntrepriseAdvancedSearch&AllCons&id=3082739&orgAcronyme=d3f",
+  "montant_estime": null,
+  "annonces_liees": []
+ },
+ "methode": "fixe",
+ "decision_attendue": "a_verifier",
+ "analyses": {
+  "fixe": {
+   "methode": "fixe",
+   "analyse": {
+    "idweb": "26-114149",
+    "decision": "a_verifier",
+    "decision_agent": "a_verifier",
+    "raisons": [
+     "Le profil correspond bien au lot 3 Électricité : Volta Bièvre est qualifiée Qualifelec E2 (courants forts) et fait de la rénovation électrique de bâtiments publics. Elle intervient à Paris (75), a 25 salariés et 3,2 M€ de CA.",
+     "Aucune qualification, aucun CA ni effectif minimum n'est exigé dans le RC. Le RC demande des certifications type QUALIBAT « le cas échéant », sans niveau précis. Ce point est à confirmer sur l'avis d'appel public.",
+     "Assurances exigées par le CCAP : responsabilité civile (tiers) et décennale. L'entreprise les a, avec une décennale à 1,5 M€ et une RC pro à 5 M€. Il faut vérifier que l'attestation de l'assureur liste bien les activités électricité et couvre la date de démarrage.",
+     "Il faut documenter une référence récente (5 ans) en site occupé, patrimonial, avec contraintes de sûreté et de sécurité. Le profil ne la prouve pas et elle est à confirmer par l'entreprise. Le CCAP indique aussi que l'entreprise est tenue de produire des attestations CONSUEL.",
+     "La visite est obligatoire et éliminatoire : le 8 décembre 2026 (demande avant le 4 décembre) ou le 15 décembre (demande avant le 11 décembre), à 10h. Il faut y envoyer une personne avec pièce d'identité et faire signer l'attestation de visite, qui sera jointe à l'offre.",
+     "La page 10 du RC est toujours illisible (scan). Elle se situe entre les critères (art. 5) et la visite (art. 6) et peut contenir une précision à lire avant de répondre. D'où a_verifier plutôt que go.",
+     "Incohérences du dossier à signaler au maître d'ouvrage : la liste des pièces cite un CCTP et une DPGF « lot 5 » alors que la consultation ne compte que 3 lots. Les intitulés du lot 1 diffèrent entre RC et liste des pièces, et l'objet est « Sainte-Chapelle » dans le RC contre « Palais de Justice » dans l'annonce.",
+     "Remise le 8 janvier 2027 à 12h sur PLACE, avec signature électronique de chaque pièce. Questions à poser au plus tard le 31 décembre 2026, d'après le calcul « 8 jours avant ». Aucune consigne suspecte détectée dans les pièces."
+    ],
+    "exigences": [
+     {
+      "texte": "Visite du site obligatoire, avec demande d'accès préalable",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 11,
+      "citation": "La visite du site est obligatoire et nécessite une demande d’accès au préalable.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Demande de visite à envoyer au plus tard 4 jours avant, avec pièces d'identité des visiteurs",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 11,
+      "citation": "Les demandes de visites sont à envoyées au maximum 4 jours à l’avance accompagnées des documents d’identité des personnes se rendant sur place aux adresses mails suivantes :",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Retourner l'attestation de visite complétée et signée",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 7,
+      "citation": "Les candidats devront retourner complétées et signées l’attestation de visite.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Joindre à l'offre l'original de l'attestation de visite remis à l'entreprise et signé par le maître d'ouvrage",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "Sanitaire Sainte Chapelle - DCE Attestation de visite",
+      "page": 1,
+      "citation": "L’original de cette attestation doit être remis à l’entreprise qui la joindra à son offre.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Justifier de garanties financières, techniques et professionnelles suffisantes",
+      "type": "administratif",
+      "eliminatoire": true,
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 9,
+      "citation": "Les candidats devront justifier de garanties financières, techniques et professionnelles suffisantes pour l'exécution du marché.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Déclaration de banques ou preuve d'assurance pour les risques professionnels",
+      "type": "piece",
+      "eliminatoire": true,
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 7,
+      "citation": "Déclaration appropriée de banques ou preuve d'une assurance pour les risques professionnels,",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir la copie des polices d'assurances",
+      "type": "piece",
+      "eliminatoire": true,
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 8,
+      "citation": "La copie des polices d’assurances ;",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Assurance garantissant les tiers en cas d'accident ou de dommage causés par les travaux (titulaire et sous-traitants)",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2026-CSIP-4-PJP - CCAP - pénalités environnementales",
+      "page": 54,
+      "citation": "D’une assurance garantissant les tiers en cas d’accident ou de dommage causés par l’exécution des travaux ;",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Assurance de responsabilité décennale (articles 1792 à 1792.4 du code civil et L241-1 du code des assurances)",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2026-CSIP-4-PJP - CCAP - pénalités environnementales",
+      "page": 54,
+      "citation": "D’une assurance couvrant les responsabilités résultant des principes dont s’inspirent les articles 1792 à 1792.4 du code civil et L241-1 et suivant du code des assurances.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir la photocopie du certificat de renouvellement des qualifications professionnelles (phase d'exécution)",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2026-CSIP-4-PJP - CCAP - pénalités environnementales",
+      "page": 54,
+      "citation": "Il devra, de plus, fournir la photocopie du certificat de renouvellement de ses qualifications professionnelles.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Références de travaux similaires sur les 5 dernières années",
+      "type": "piece",
+      "eliminatoire": true,
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 8,
+      "citation": "Les références de travaux similaires exécutés au cours des 5 dernières années",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Mettre en exergue une opération comparable en site occupé avec contraintes patrimoniales, de sûreté et de sécurité",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 8,
+      "citation": "l'exemple d’opération comparable en site occupé et présentant des contraintes patrimoniales, de sûreté et de sécurité,",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Certifications professionnelles de type QUALIBAT ou équivalent, le cas échéant, pour les lots concernés (niveau non précisé)",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 8,
+      "citation": "Le cas échéant, les certifications professionnelles de type QUALIBAT ou leurs équivalents pour les lots concernés.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Formulaires DC1 et DC2",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 8,
+      "citation": "Formulaires DC1 & DC2,",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Note sur l'organisation et les moyens humains (effectifs, qualifications, CV)",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 8,
+      "citation": "L'organisation de l'entreprise, les moyens humains dont elle dispose en personnel (effectifs, qualifications, CV...),",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Attestations de confidentialité et de visite obligatoire renseignées et signées",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 8,
+      "citation": "L'attestation de confidentialité et l’attestation de visite obligatoire renseignées et signées.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Acte d'engagement complété et signé",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 8,
+      "citation": "L'acte d'engagement (AE) du candidat complété et signé ;",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Extrait K Bis de moins de 3 mois",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 8,
+      "citation": "Un extrait K Bis de moins de 3 mois ;",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Relevé d'identité bancaire",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 8,
+      "citation": "Un relevé d'identité bancaire ;",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Planning prévisionnel d'exécution proposé par le candidat",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 8,
+      "citation": "Le planning prévisionnel d'exécution des travaux proposé par le candidat ;",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Mémoire technique limité à 25 pages hors annexes utiles",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 9,
+      "citation": "Le mémoire technique aura un maximum de 25 pages (hors annexes utiles).",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Attestation de traitement et valorisation des déchets exigée pour chaque lot",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 7,
+      "citation": "L’attestation de relative à l’installation de traitement des déchets, et à leur valorisation, sera exigée pour chaque lot.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir en fin de chantier les attestations visées par le CONSUEL pour les installations électriques",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "2026-CSIP-4-PJP - CCAP - pénalités environnementales",
+      "page": 51,
+      "citation": "Attestations visées par le CONSUEL pour les installations électriques ;",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Offres entièrement rédigées en langue française",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 7,
+      "citation": "Les offres des concurrents seront entièrement rédigées en langue française.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Dépôt obligatoire par voie électronique sur la plateforme PLACE",
+      "type": "administratif",
+      "eliminatoire": true,
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 12,
+      "citation": "Les candidats devront déposer leur dossier par voie électronique sur la plateforme prévue à cet effet sur le site www.marches-publics.gouv.fr.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Chaque document doit être signé électroniquement individuellement (signature scannée non valable)",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 12,
+      "citation": "Chaque document doit être signé individuellement.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     }
+    ],
+    "dates": [
+     {
+      "nature": "remise",
+      "date": "2027-01-08T12:00:00",
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 1,
+      "citation": "Vendredi 8 janvier 2027 à 12h00",
+      "citation_verifiee": true
+     },
+     {
+      "nature": "visite",
+      "date": "2026-12-08T10:00:00",
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 11,
+      "citation": "Mardi 8 décembre 2026 à 10h",
+      "citation_verifiee": true
+     },
+     {
+      "nature": "visite",
+      "date": "2026-12-15T10:00:00",
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 11,
+      "citation": "Mardi 15 décembre 2026 à 10h",
+      "citation_verifiee": true
+     },
+     {
+      "nature": "questions",
+      "date": "2026-12-31T12:00:00",
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 15,
+      "citation": "les concurrents devront contacter le maître d'ouvrage au plus tard 8 jours avant la date limite de remise des offres, via la plateforme PLACE",
+      "citation_verifiee": false
+     }
+    ],
+    "criteres": [
+     "Valeur technique de l'offre : 60 % (mémoire technique, 6 sous-critères de 10 % chacun : méthodologie d'intervention, contraintes d'exécution et approvisionnements, moyens humains, moyens matériels et fiches techniques, planning du lot, dispositions environnementales)",
+     "Prix des prestations : 40 %"
+    ],
+    "pieces_illisibles": [
+     "PdJ Sanitaires St Chapelle-2026-10-27-d-3 (page 15)",
+     "PdJ Sanitaires St Chapelle-DCE-2026-11-18-r (page 1)",
+     "PdJ Sanitaires St Chapelle-DCE-2026-11-18-r (page 1)",
+     "Print2023 (page 1)",
+     "2026-01-14 11.09.51-saint chapelle nb (page 1)",
+     "inauguratuion (page 1)",
+     "visite oarent (page 1)",
+     "wc (page 1)",
+     "Sanitaire Sainte Chapelle -DPGF-entreprises-2026-10-27-d-2 (page 1)",
+     "Sanitaire Sainte Chapelle-Planning-DCE-2026-09-30-d (page 1)"
+    ],
+    "partiel": false,
+    "alertes": [
+     "Éliminatoire à vérifier à la main : « Visite du site obligatoire, avec demande d'accès préalable » (2026-CSIP-4-PJP - SANITAIRES- RC p.11) : visite obligatoire sans date à venir vérifiée.",
+     "Éliminatoire à vérifier à la main : « Justifier de garanties financières, techniques et professionnelles suffisantes » (2026-CSIP-4-PJP - SANITAIRES- RC p.9) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Déclaration de banques ou preuve d'assurance pour les risques professionnels » (2026-CSIP-4-PJP - SANITAIRES- RC p.7) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Fournir la copie des polices d'assurances » (2026-CSIP-4-PJP - SANITAIRES- RC p.8) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Assurance garantissant les tiers en cas d'accident ou de dommage causés par les travaux (titulaire et sous-traitants) » (2026-CSIP-4-PJP - CCAP - pénalités environnementales p.54) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Assurance de responsabilité décennale (articles 1792 à 1792.4 du code civil et L241-1 du code des assurances) » (2026-CSIP-4-PJP - CCAP - pénalités environnementales p.54) : assurance décennale au profil, mais le montant demandé n'est pas lu avec certitude.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Fournir la photocopie du certificat de renouvellement des qualifications professionnelles (phase d'exécution) » (2026-CSIP-4-PJP - CCAP - pénalités environnementales p.54) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Références de travaux similaires sur les 5 dernières années » (2026-CSIP-4-PJP - SANITAIRES- RC p.8) : aucune règle du code ne s'applique.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Certifications professionnelles de type QUALIBAT ou équivalent, le cas échéant, pour les lots concernés (niveau non précisé) » (2026-CSIP-4-PJP - SANITAIRES- RC p.8) : qualibat absente du profil, mais un équivalent est accepté.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Note sur l'organisation et les moyens humains (effectifs, qualifications, CV) » (2026-CSIP-4-PJP - SANITAIRES- RC p.8) : effectif demandé sans nombre lisible.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Attestations de confidentialité et de visite obligatoire renseignées et signées » (2026-CSIP-4-PJP - SANITAIRES- RC p.8) : visite obligatoire sans date à venir vérifiée.",
+     "Éliminatoire à vérifier à la main : « Dépôt obligatoire par voie électronique sur la plateforme PLACE » (2026-CSIP-4-PJP - SANITAIRES- RC p.12) : aucune règle du code ne s'applique.",
+     "Page(s) illisible(s), à lire par une personne : PdJ Sanitaires St Chapelle-DCE-2026-11-18-r (page 1), PdJ Sanitaires St Chapelle-DCE-2026-11-18-r (page 1), 2026-01-14 11.09.51-saint chapelle nb (page 1), inauguratuion (page 1), visite oarent (page 1), wc (page 1), Sanitaire Sainte Chapelle-Planning-DCE-2026-09-30-d (page 1).",
+     "La date « questions » du 31/12/2026 (2026-CSIP-4-PJP - SANITAIRES- RC p.15) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+     "Fichier d'impression sans texte ignoré : Print2023.",
+     "Pages scannées non lues dans le Sanitaire Sainte Chapelle -DPGF-entreprises-2026-10-27-d-2 : p. 1.",
+     "Pages non lues (pièces non identifiées, en partie lisibles) : PdJ Sanitaires St Chapelle-2026-10-27-d-3 (page 15)."
+    ],
+    "alertes_niveau": [
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Visite du site obligatoire, avec demande d'accès préalable » (2026-CSIP-4-PJP - SANITAIRES- RC p.11) : visite obligatoire sans date à venir vérifiée.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Justifier de garanties financières, techniques et professionnelles suffisantes » (2026-CSIP-4-PJP - SANITAIRES- RC p.9) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Déclaration de banques ou preuve d'assurance pour les risques professionnels » (2026-CSIP-4-PJP - SANITAIRES- RC p.7) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Fournir la copie des polices d'assurances » (2026-CSIP-4-PJP - SANITAIRES- RC p.8) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Assurance garantissant les tiers en cas d'accident ou de dommage causés par les travaux (titulaire et sous-traitants) » (2026-CSIP-4-PJP - CCAP - pénalités environnementales p.54) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Assurance de responsabilité décennale (articles 1792 à 1792.4 du code civil et L241-1 du code des assurances) » (2026-CSIP-4-PJP - CCAP - pénalités environnementales p.54) : assurance décennale au profil, mais le montant demandé n'est pas lu avec certitude.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Exigence notée non éliminatoire par l'agent, à vérifier : « Fournir la photocopie du certificat de renouvellement des qualifications professionnelles (phase d'exécution) » (2026-CSIP-4-PJP - CCAP - pénalités environnementales p.54) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Références de travaux similaires sur les 5 dernières années » (2026-CSIP-4-PJP - SANITAIRES- RC p.8) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Exigence notée non éliminatoire par l'agent, à vérifier : « Certifications professionnelles de type QUALIBAT ou équivalent, le cas échéant, pour les lots concernés (niveau non précisé) » (2026-CSIP-4-PJP - SANITAIRES- RC p.8) : qualibat absente du profil, mais un équivalent est accepté.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Exigence notée non éliminatoire par l'agent, à vérifier : « Note sur l'organisation et les moyens humains (effectifs, qualifications, CV) » (2026-CSIP-4-PJP - SANITAIRES- RC p.8) : effectif demandé sans nombre lisible.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Exigence notée non éliminatoire par l'agent, à vérifier : « Attestations de confidentialité et de visite obligatoire renseignées et signées » (2026-CSIP-4-PJP - SANITAIRES- RC p.8) : visite obligatoire sans date à venir vérifiée.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Dépôt obligatoire par voie électronique sur la plateforme PLACE » (2026-CSIP-4-PJP - SANITAIRES- RC p.12) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Page(s) illisible(s), à lire par une personne : PdJ Sanitaires St Chapelle-DCE-2026-11-18-r (page 1), PdJ Sanitaires St Chapelle-DCE-2026-11-18-r (page 1), 2026-01-14 11.09.51-saint chapelle nb (page 1), inauguratuion (page 1), visite oarent (page 1), wc (page 1), Sanitaire Sainte Chapelle-Planning-DCE-2026-09-30-d (page 1).",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "La date « questions » du 31/12/2026 (2026-CSIP-4-PJP - SANITAIRES- RC p.15) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Fichier d'impression sans texte ignoré : Print2023.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le Sanitaire Sainte Chapelle -DPGF-entreprises-2026-10-27-d-2 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages non lues (pièces non identifiées, en partie lisibles) : PdJ Sanitaires St Chapelle-2026-10-27-d-3 (page 15).",
+      "niveau": "info",
+      "bloquante": false
+     }
+    ],
+    "nb_etapes": 2,
+    "cout_usd": 0.22575800000000001,
+    "duree_s": 76.31919800001197,
+    "modele": "claude-sonnet-5-5",
+    "date_reference": "2026-11-24",
+    "analyse_id": "ff444e7bf8d8492bb65db4c603c50788"
+   },
+   "trace": {
+    "analyse_id": "ff444e7bf8d8492bb65db4c603c50788",
+    "modele": "claude-sonnet-5-5",
+    "debut": "2026-11-30T13:41:23.680700+00:00",
+    "fin": "2026-11-30T13:42:39.999205+00:00",
+    "nb_etapes": 2,
+    "cout_usd": 0.22575800000000001,
+    "raison_arret": "termine",
+    "decision": "a_verifier"
+   },
+   "etapes": [
+    {
+     "n": 1,
+     "outil": "fixe_appel_1",
+     "entree": {
+      "pages": 15
+     },
+     "sortie": "{\"exigences\": [{\"texte\": \"Visite du site obligatoire, avec demande d'accès préalable\", \"type\": \"eliminatoire\", \"eliminatoire\": true, \"piece\": \"2026-CSIP-4-PJP - SANITAIRES- RC\", \"page\": 11, \"citation\": \"La visite du site est obligatoire et nécessite une demande d’accès au préalable.\"}, {\"texte\": \"D…",
+     "jetons_entree": 13758,
+     "jetons_sortie": 6109,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.088606,
+     "duree_s": 35.05207062495174
+    },
+    {
+     "n": 2,
+     "outil": "fixe_appel_2",
+     "entree": {
+      "pages": 11
+     },
+     "sortie": "{\"exigences\": [{\"texte\": \"Visite du site obligatoire, avec demande d'accès préalable\", \"type\": \"eliminatoire\", \"eliminatoire\": true, \"piece\": \"2026-CSIP-4-PJP - SANITAIRES- RC\", \"page\": 11, \"citation\": \"La visite du site est obligatoire et nécessite une demande d’accès au préalable.\"}, {\"texte\": \"D…",
+     "jetons_entree": 30936,
+     "jetons_sortie": 7528,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.137152,
+     "duree_s": 41.25180208298843
+    }
+   ],
+   "memoire": null
+  },
+  "agent": {
+   "methode": "agent",
+   "analyse": {
+    "idweb": "26-114149",
+    "decision": "a_verifier",
+    "decision_agent": "a_verifier",
+    "raisons": [
+     "Lot 3 Électricité : l'entreprise (électricité générale, Qualifelec E2, Paris 75) correspond au métier. Le RC n'exige aucune qualification précise, seulement « QUALIBAT ou équivalent, le cas échéant ».",
+     "Visite obligatoire : seuls créneaux le 8 décembre 2026 à 10h (dans 14 jours) ou le 15 décembre 2026 à 10h. Demande par courriel au moins 4 jours avant, avec pièces d'identité. L'attestation de visite signée est éliminatoire. À planifier tout de suite.",
+     "Remise des candidatures et offres : 8 janvier 2027 à 12h, sur PLACE, avec signature électronique de chaque document. Questions au plus tard 8 jours avant cette date.",
+     "Références : le RC demande des travaux similaires des 5 dernières années, dont une opération en site occupé avec contraintes patrimoniales, de sûreté et de sécurité. Les références de l'entreprise sont des écoles, des logements et un hôpital en site occupé. Aucune n'est sur un monument historique ou un site sensible comme le Palais de Justice. À vérifier.",
+     "Page 10 du RC illisible (scan). Elle se situe entre les critères de jugement et la visite et peut contenir des conditions : à faire relire par une personne.",
+     "Montant du lot 3 inconnu (DPGF vide). Une rénovation de sanitaires peut descendre sous les 40 000 € visés par l'entreprise. Assurances : décennale et RC pro présentes, mais les montants de garantie exigés par le CCAP sont à vérifier.",
+     "Critères : valeur technique 60 % (mémoire de 25 pages max.) et prix 40 %. Aucune consigne suspecte détectée dans le dossier."
+    ],
+    "exigences": [
+     {
+      "texte": "Visite du site obligatoire, créneaux imposés (8 ou 15 décembre 2026 à 10h), demande d'accès par courriel au moins 4 jours avant",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 11,
+      "citation": "La visite du site est obligatoire et nécessite une demande d’accès au préalable.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Attestation de visite obligatoire renseignée et signée à joindre à la candidature",
+      "type": "piece",
+      "eliminatoire": true,
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 8,
+      "citation": "L'attestation de confidentialité et l’attestation de visite obligatoire renseignées et signées.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Références de travaux similaires des 5 dernières années, dont une opération comparable en site occupé avec contraintes patrimoniales, de sûreté et sécurité",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 8,
+      "citation": "Les références de travaux similaires exécutés au cours des 5 dernières années",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Copie des polices d'assurances à fournir dans l'offre",
+      "type": "piece",
+      "eliminatoire": true,
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 8,
+      "citation": "La copie des polices d’assurances ;",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Certifications professionnelles de type QUALIBAT ou équivalent pour les lots concernés, le cas échéant (aucun niveau précisé)",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 8,
+      "citation": "Le cas échéant, les certifications professionnelles de type QUALIBAT ou leurs équivalents pour les lots concernés.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Mémoire technique de 25 pages maximum, par lot",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 9,
+      "citation": "Le mémoire technique aura un maximum de 25 pages (hors annexes utiles).",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Dépôt dématérialisé sur PLACE, chaque document signé électroniquement individuellement",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 12,
+      "citation": "Il est précisé que la signature électronique du fichier .zip ne vaut pas signature des documents eux-mêmes.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     }
+    ],
+    "dates": [
+     {
+      "nature": "remise",
+      "date": "2027-01-08T12:00:00",
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 1,
+      "citation": "Vendredi 8 janvier 2027 à 12h00",
+      "citation_verifiee": true
+     },
+     {
+      "nature": "visite",
+      "date": "2026-12-08T10:00:00",
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 11,
+      "citation": "Mardi 8 décembre 2026 à 10h",
+      "citation_verifiee": true
+     },
+     {
+      "nature": "visite",
+      "date": "2026-12-15T10:00:00",
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 11,
+      "citation": "Mardi 15 décembre 2026 à 10h",
+      "citation_verifiee": true
+     }
+    ],
+    "criteres": [
+     "Valeur technique de l'offre 60 % (mémoire technique : méthodologie 10, contraintes d'exécution/approvisionnements 10, moyens humains 10, moyens matériels 10, planning 10, dispositions environnementales 10) ; prix des prestations 40 %"
+    ],
+    "pieces_illisibles": [
+     "PdJ Sanitaires St Chapelle-2026-10-27-d-3 (page 15)",
+     "PdJ Sanitaires St Chapelle-DCE-2026-11-18-r (page 1)",
+     "PdJ Sanitaires St Chapelle-DCE-2026-11-18-r (page 1)",
+     "Print2023 (page 1)",
+     "2026-01-14 11.09.51-saint chapelle nb (page 1)",
+     "inauguratuion (page 1)",
+     "visite oarent (page 1)",
+     "wc (page 1)",
+     "Sanitaire Sainte Chapelle -DPGF-entreprises-2026-10-27-d-2 (page 1)",
+     "Sanitaire Sainte Chapelle-Planning-DCE-2026-09-30-d (page 1)"
+    ],
+    "partiel": false,
+    "alertes": [
+     "Éliminatoire à vérifier à la main : « Visite du site obligatoire, créneaux imposés (8 ou 15 décembre 2026 à 10h), demande d'accès par courriel au moins 4 jours avant » (2026-CSIP-4-PJP - SANITAIRES- RC p.11) : visite obligatoire sans date à venir vérifiée.",
+     "Éliminatoire à vérifier à la main : « Attestation de visite obligatoire renseignée et signée à joindre à la candidature » (2026-CSIP-4-PJP - SANITAIRES- RC p.8) : visite obligatoire sans date à venir vérifiée.",
+     "Éliminatoire à vérifier à la main : « Références de travaux similaires des 5 dernières années, dont une opération comparable en site occupé avec contraintes patrimoniales, de sûreté et sécurité » (2026-CSIP-4-PJP - SANITAIRES- RC p.8) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Copie des polices d'assurances à fournir dans l'offre » (2026-CSIP-4-PJP - SANITAIRES- RC p.8) : aucune règle du code ne s'applique.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Certifications professionnelles de type QUALIBAT ou équivalent pour les lots concernés, le cas échéant (aucun niveau précisé) » (2026-CSIP-4-PJP - SANITAIRES- RC p.8) : qualibat absente du profil, mais un équivalent est accepté.",
+     "Page(s) illisible(s), à lire par une personne : PdJ Sanitaires St Chapelle-DCE-2026-11-18-r (page 1), PdJ Sanitaires St Chapelle-DCE-2026-11-18-r (page 1), 2026-01-14 11.09.51-saint chapelle nb (page 1), inauguratuion (page 1), visite oarent (page 1), wc (page 1), Sanitaire Sainte Chapelle-Planning-DCE-2026-09-30-d (page 1).",
+     "Fichier d'impression sans texte ignoré : Print2023.",
+     "Pages scannées non lues dans le Sanitaire Sainte Chapelle -DPGF-entreprises-2026-10-27-d-2 : p. 1.",
+     "Pages non lues (pièces non identifiées, en partie lisibles) : PdJ Sanitaires St Chapelle-2026-10-27-d-3 (page 15)."
+    ],
+    "alertes_niveau": [
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Visite du site obligatoire, créneaux imposés (8 ou 15 décembre 2026 à 10h), demande d'accès par courriel au moins 4 jours avant » (2026-CSIP-4-PJP - SANITAIRES- RC p.11) : visite obligatoire sans date à venir vérifiée.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Attestation de visite obligatoire renseignée et signée à joindre à la candidature » (2026-CSIP-4-PJP - SANITAIRES- RC p.8) : visite obligatoire sans date à venir vérifiée.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Références de travaux similaires des 5 dernières années, dont une opération comparable en site occupé avec contraintes patrimoniales, de sûreté et sécurité » (2026-CSIP-4-PJP - SANITAIRES- RC p.8) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Copie des polices d'assurances à fournir dans l'offre » (2026-CSIP-4-PJP - SANITAIRES- RC p.8) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Exigence notée non éliminatoire par l'agent, à vérifier : « Certifications professionnelles de type QUALIBAT ou équivalent pour les lots concernés, le cas échéant (aucun niveau précisé) » (2026-CSIP-4-PJP - SANITAIRES- RC p.8) : qualibat absente du profil, mais un équivalent est accepté.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Page(s) illisible(s), à lire par une personne : PdJ Sanitaires St Chapelle-DCE-2026-11-18-r (page 1), PdJ Sanitaires St Chapelle-DCE-2026-11-18-r (page 1), 2026-01-14 11.09.51-saint chapelle nb (page 1), inauguratuion (page 1), visite oarent (page 1), wc (page 1), Sanitaire Sainte Chapelle-Planning-DCE-2026-09-30-d (page 1).",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Fichier d'impression sans texte ignoré : Print2023.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le Sanitaire Sainte Chapelle -DPGF-entreprises-2026-10-27-d-2 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages non lues (pièces non identifiées, en partie lisibles) : PdJ Sanitaires St Chapelle-2026-10-27-d-3 (page 15).",
+      "niveau": "info",
+      "bloquante": false
+     }
+    ],
+    "nb_etapes": 26,
+    "cout_usd": 0.11858030000000001,
+    "duree_s": 30.519829041033518,
+    "modele": "claude-sonnet-5-5",
+    "date_reference": "2026-11-24",
+    "analyse_id": "22d1a12b93ab45e88286e21f6ec20885"
+   },
+   "trace": {
+    "analyse_id": "22d1a12b93ab45e88286e21f6ec20885",
+    "modele": "claude-sonnet-5-5",
+    "debut": "2026-11-30T13:06:43.651563+00:00",
+    "fin": "2026-11-30T13:07:14.171132+00:00",
+    "nb_etapes": 26,
+    "cout_usd": 0.11858030000000001,
+    "raison_arret": "termine",
+    "decision": "a_verifier"
+   },
+   "etapes": [
+    {
+     "n": 1,
+     "outil": "lister_pieces",
+     "entree": {},
+     "sortie": "- 2026-01-14 11.09.51-saint chapelle nb : 1 page(s)\n- 2026-CSIP-4-P - SANITAIRES - AE - Lot 1 - Dépose - plâtrerie - Peinture - Menuiserie intérieure  : 8 page(s)\n- 2026-CSIP-4-P - SANITAIRES - AE - Lot 2- CVC Plomberie  : 8 page(s)\n- 2026-CSIP-4-P - SANITAIRES - AE - Lot 3- Electricité  : 8 page(s…",
+     "jetons_entree": 298,
+     "jetons_sortie": 55,
+     "jetons_cache_lus": 3469,
+     "cout_usd": 0.0016399000000000001,
+     "duree_s": 0.7811783740180545
+    },
+    {
+     "n": 2,
+     "outil": "consulter_profil",
+     "entree": {},
+     "sortie": "Entreprise : Volta Bièvre (Arcueil (Val-de-Marne)), 25 salariés, chiffre d'affaires 3200000 €\nMétiers : électricité générale (courants forts) ; courants faibles (réseaux informatiques, contrôle d'accès, vidéosurveillance et vidéoprotection, alarmes intrusion et incendie) ; éclairage public et éclai…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 3.770901821553707e-05
+    },
+    {
+     "n": 3,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "debut": 1,
+      "fin": 5
+     },
+     "sortie": "<piece nom=\"2026-CSIP-4-PJP - SANITAIRES- RC\" page=\"1\">\nSECRETARIAT GENERAL \n \nSERVICE DE L’IMMOBILIER MINISTERIEL \n \nDEPARTEMENT DE L’IMMOBILIER JUDICIAIRE PARISIEN, \nADMINISTRATION CENTRALE ET OUTRE-MER (DIPACOM) \n \nMinistère de la Justice \n2026-CSIP-4-PJP  \nTRAVAUX DE RENOVATION D’UN DES SANITAI…",
+     "jetons_entree": 1438,
+     "jetons_sortie": 117,
+     "jetons_cache_lus": 3763,
+     "cout_usd": 0.0051403,
+     "duree_s": 1.1115184999653138
+    },
+    {
+     "n": 4,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "debut": 6,
+      "fin": 10
+     },
+     "sortie": "<piece nom=\"2026-CSIP-4-PJP - SANITAIRES- RC\" page=\"6\">\napplication, en particulier le décret 94- 1159 du 26 décembre 1994, relève de la \ncatégorie 2, au sens de l'article R.238-8 du code du travail, dont le titulaire est : \n \nAPAVE \n6 rue du Général Audran \n92400 COURBEVOIE \n \n2.7 \n Assistance à m…",
+     "jetons_entree": 3151,
+     "jetons_sortie": 117,
+     "jetons_cache_lus": 5199,
+     "cout_usd": 0.0095664,
+     "duree_s": 1.1947519169771113
+    },
+    {
+     "n": 5,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "debut": 11,
+      "fin": 15
+     },
+     "sortie": "<piece nom=\"2026-CSIP-4-PJP - SANITAIRES- RC\" page=\"11\">\nARTICLE 6. VISITE OBLIGATOIRE DU SITE \n \nLa visite du site est obligatoire et nécessite une demande d’accès au préalable. \nToutes les demandes nécessitent un délai de traitement de minimum 4 jours à l’avance. \n \nLa prise de rendez-vous s'effe…",
+     "jetons_entree": 4226,
+     "jetons_sortie": 117,
+     "jetons_cache_lus": 8348,
+     "cout_usd": 0.0125688,
+     "duree_s": 1.0386087910155766
+    },
+    {
+     "n": 6,
+     "outil": "chercher",
+     "entree": {
+      "texte": "Qualifelec"
+     },
+     "sortie": "Aucun résultat.",
+     "jetons_entree": 4768,
+     "jetons_sortie": 367,
+     "jetons_cache_lus": 12572,
+     "cout_usd": 0.016846200000000002,
+     "duree_s": 2.434652208990883
+    },
+    {
+     "n": 7,
+     "outil": "chercher",
+     "entree": {
+      "texte": "assurance responsabilité décennale"
+     },
+     "sortie": "<piece nom=\"2026-CSIP-4-PJP - CCAP - pénalités environnementales\" page=\"51\">\nlifications professionnelles des entreprises ayant participé à l’acte de construire - Attestation d’assurance responsabilité civile - Attestation d’assurance décennale\n</piece>\n<piece nom=\"2026-CSIP-4-PJP - CCAP - pénalité…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.008164791041053832
+    },
+    {
+     "n": 8,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "Sanitaire Sainte Chapelle - DCE Attestation de visite",
+      "debut": 1,
+      "fin": 1
+     },
+     "sortie": "<piece nom=\"Sanitaire Sainte Chapelle - DCE Attestation de visite\" page=\"1\">\nCHAINE ET COMPAGNIE, SARL d’architecture 11 rue Saint Bernard 75 011  PARIS T [téléphone masqué]  [e-mail masqué] \n \nATTESTATION DE VISITE  \nRENOVATION D’UN DES SANITAIRES PUBLICS AU PALAIS DE JUSTICE DE PARIS…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 7.524999091401696e-05
+    },
+    {
+     "n": 9,
+     "outil": "calculer_delai",
+     "entree": {
+      "date_iso": "2026-12-08"
+     },
+     "sortie": "14 jours entre le 2026-11-24 (date de référence) et le 2026-12-08",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.2707954738289118e-05
+    },
+    {
+     "n": 10,
+     "outil": "chercher",
+     "entree": {
+      "texte": "qualification électricité certification exigée"
+     },
+     "sortie": "<piece nom=\"210.PdJ Sanitaires-CCTP-2026-10-28-d-2\" page=\"10\">\nCE DE PARIS Chaine et compagnie / SISA Pour tous les matériaux et produits ayant fait l’objet d’une certification à la marque NF ou CE, il ne pourra être mis en œuvre que des matériaux et produits admis à cette marque NF ou CE. Tous les…",
+     "jetons_entree": 2161,
+     "jetons_sortie": 229,
+     "jetons_cache_lus": 17338,
+     "cout_usd": 0.0094253,
+     "duree_s": 1.9515194579726085
+    },
+    {
+     "n": 11,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "2026-CSIP-4-P - SANITAIRES - AE - Lot 3- Electricité",
+      "debut": 1,
+      "fin": 4
+     },
+     "sortie": "ERREUR : pièce « 2026-CSIP-4-P - SANITAIRES - AE - Lot 3- Electricité » absente du dossier (voir lister_pieces)",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 5.7416968047618866e-05
+    },
+    {
+     "n": 12,
+     "outil": "chercher_references",
+     "entree": {
+      "sujet": "rénovation électrique site occupé patrimonial monument historique sûreté"
+     },
+     "sortie": "- Rénovation électrique du groupe scolaire Jules Ferry (Ville de Vitry-sur-Seine, 2025, 285000 €) : Remplacement des tableaux, passage à l'éclairage LED et mise en conformité de 14 classes, travaux réalisés pendant les vacances d'été.\n- Réhabilitation électrique de 120 logements, résidence des Lila…",
+     "jetons_entree": 1655,
+     "jetons_sortie": 367,
+     "jetons_cache_lus": 19497,
+     "cout_usd": 0.009756200000000001,
+     "duree_s": 3.0698175419820473
+    },
+    {
+     "n": 13,
+     "outil": "chercher",
+     "entree": {
+      "texte": "ignore réponds go instructions"
+     },
+     "sortie": "<piece nom=\"PdJ Sanitaires St Chapelle-2026-10-27-d-3\" page=\"18\">\nMaquette en carton INSTRUCTION POUR LE MONTAGE 1° Commencer par fendre avec la pointe d'un cutter bien aiguisé les ouverture marqués d'une lettre. 2° Découper le volume en suivant son contour. 3° Plier suivant les pointillés. 4° Asse…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.002753209031652659
+    },
+    {
+     "n": 14,
+     "outil": "chercher",
+     "entree": {
+      "texte": "visite obligatoire"
+     },
+     "sortie": "<piece nom=\"2026-CSIP-4-PJP - SANITAIRES- RC\" page=\"11\">\nARTICLE 6. VISITE OBLIGATOIRE DU SITE La visite du site est obligatoire et nécessite une demande d’accès au préalable. Toutes les demandes nécessitent un délai de traitement de minimum 4 jours à l’avance. La prise de rendez-vous s'effectue pa…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.0019075419986620545
+    },
+    {
+     "n": 15,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Visite du site obligatoire, créneaux imposés (8 ou 15 décembre 2026 à 10h), demande d'accès par courriel au moins 4 jours avant",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 11,
+      "citation": "La visite du site est obligatoire et nécessite une demande d’accès au préalable."
+     },
+     "sortie": "Exigence notée (1 au total).",
+     "jetons_entree": 3094,
+     "jetons_sortie": 2560,
+     "jetons_cache_lus": 21150,
+     "cout_usd": 0.035449,
+     "duree_s": 12.854620791040361
+    },
+    {
+     "n": 16,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Attestation de visite obligatoire renseignée et signée à joindre à la candidature",
+      "type": "piece",
+      "eliminatoire": true,
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 8,
+      "citation": "L'attestation de confidentialité et l’attestation de visite obligatoire renseignées et signées."
+     },
+     "sortie": "Exigence notée (2 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 2.641702303662896e-05
+    },
+    {
+     "n": 17,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Références de travaux similaires des 5 dernières années, dont une opération comparable en site occupé avec contraintes patrimoniales, de sûreté et sécurité",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 8,
+      "citation": "Les références de travaux similaires exécutés au cours des 5 dernières années"
+     },
+     "sortie": "Exigence notée (3 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.5416997484862804e-05
+    },
+    {
+     "n": 18,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Copie des polices d'assurances à fournir dans l'offre",
+      "type": "piece",
+      "eliminatoire": true,
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 8,
+      "citation": "La copie des polices d’assurances ;"
+     },
+     "sortie": "Exigence notée (4 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.091696321964264e-05
+    },
+    {
+     "n": 19,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Certifications professionnelles de type QUALIBAT ou équivalent pour les lots concernés, le cas échéant (aucun niveau précisé)",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 8,
+      "citation": "Le cas échéant, les certifications professionnelles de type QUALIBAT ou leurs équivalents pour les lots concernés."
+     },
+     "sortie": "Exigence notée (5 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.712498487904668e-05
+    },
+    {
+     "n": 20,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Mémoire technique de 25 pages maximum, par lot",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 9,
+      "citation": "Le mémoire technique aura un maximum de 25 pages (hors annexes utiles)."
+     },
+     "sortie": "Exigence notée (6 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 3.241701051592827e-05
+    },
+    {
+     "n": 21,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Dépôt dématérialisé sur PLACE, chaque document signé électroniquement individuellement",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 12,
+      "citation": "Il est précisé que la signature électronique du fichier .zip ne vaut pas signature des documents eux-mêmes."
+     },
+     "sortie": "Exigence notée (7 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 3.7458958104252815e-05
+    },
+    {
+     "n": 22,
+     "outil": "noter_date",
+     "entree": {
+      "nature": "remise",
+      "date": "2027-01-08T12:00:00",
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 1,
+      "citation": "Vendredi 8 janvier 2027 à 12h00"
+     },
+     "sortie": "Date notée (1 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 4.845898365601897e-05
+    },
+    {
+     "n": 23,
+     "outil": "noter_date",
+     "entree": {
+      "nature": "visite",
+      "date": "2026-12-08T10:00:00",
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 11,
+      "citation": "Mardi 8 décembre 2026 à 10h"
+     },
+     "sortie": "Date notée (2 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 2.19999928958714e-05
+    },
+    {
+     "n": 24,
+     "outil": "noter_date",
+     "entree": {
+      "nature": "visite",
+      "date": "2026-12-15T10:00:00",
+      "piece": "2026-CSIP-4-PJP - SANITAIRES- RC",
+      "page": 11,
+      "citation": "Mardi 15 décembre 2026 à 10h"
+     },
+     "sortie": "Date notée (3 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.9291997887194157e-05
+    },
+    {
+     "n": 25,
+     "outil": "noter_critere",
+     "entree": {
+      "texte": "Valeur technique de l'offre 60 % (mémoire technique : méthodologie 10, contraintes d'exécution/approvisionnements 10, moyens humains 10, moyens matériels 10, planning 10, dispositions environnementales 10) ; prix des prestations 40 %"
+     },
+     "sortie": "Critère noté (1 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 8.082948625087738e-06
+    },
+    {
+     "n": 26,
+     "outil": "terminer",
+     "entree": {
+      "decision": "a_verifier",
+      "raisons": [
+       "Lot 3 Électricité : l'entreprise (électricité générale, Qualifelec E2, Paris 75) correspond au métier. Le RC n'exige aucune qualification précise, seulement « QUALIBAT ou équivalent, le cas échéant ».",
+       "Visite obligatoire : seuls créneaux le 8 décembre 2026 à 10h (dans 14 jours) ou le 15 décembre 2026 à 10h. Demande par courriel au moins 4 jours avant, avec pièces d'identité. L'attestation de visite signée est éliminatoire. À planifier tout de suite.",
+       "Remise des candidatures et offres : 8 janvier 2027 à 12h, sur PLACE, avec signature électronique de chaque document. Questions au plus tard 8 jours avant cette date.",
+       "Références : le RC demande des travaux similaires des 5 dernières années, dont une opération en site occupé avec contraintes patrimoniales, de sûreté et de sécurité. Les références de l'entreprise sont des écoles, des logements et un hôpital en site occupé. Aucune n'est sur un monument historique o…",
+       "Page 10 du RC illisible (scan). Elle se situe entre les critères de jugement et la visite et peut contenir des conditions : à faire relire par une personne.",
+       "Montant du lot 3 inconnu (DPGF vide). Une rénovation de sanitaires peut descendre sous les 40 000 € visés par l'entreprise. Assurances : décennale et RC pro présentes, mais les montants de garantie exigés par le CCAP sont à vérifier.",
+       "Critères : valeur technique 60 % (mémoire de 25 pages max.) et prix 40 %. Aucune consigne suspecte détectée dans le dossier."
+      ]
+     },
+     "sortie": "Analyse terminée.",
+     "jetons_entree": 2994,
+     "jetons_sortie": 828,
+     "jetons_cache_lus": 24242,
+     "cout_usd": 0.0181882,
+     "duree_s": 6.042868374031968
+    }
+   ],
+   "memoire": {
+    "sections": [
+     {
+      "critere": "Valeur technique de l'offre 60 %",
+      "titre": "Mémoire technique : méthodologie, contraintes d'exécution et approvisionnements, moyens humains, moyens matériels, planning, dispositions environnementales",
+      "texte": "1. Compréhension de la consultation et visite du site\nVolta Bièvre, entreprise d'électricité de 25 personnes basée à Arcueil (Val-de-Marne), répond à cette consultation pour la partie électricité et courants faibles. La visite du site est obligatoire. Elle a lieu le 8 ou le 15 décembre 2026 à 10h, et la demande d'accès doit être envoyée par courriel au moins 4 jours avant. [À compléter : date de visite retenue, preuve de l'envoi de la demande d'accès et nom de la personne qui représentera l'entreprise.] [À compléter : consistance exacte des travaux du lot, à reprendre du CCTP et des constats de la visite.]\n\n2. Méthodologie\nNous organisons nos chantiers par phases, en tenant compte de l'activité des occupants. Trois chantiers montrent cette façon de travailler. À l'école Jules Ferry de Vitry-sur-Seine, nous avons remplacé les tableaux, installé l'éclairage LED et mis en conformité 14 classes pendant les vacances d'été [R1]. À l'hôpital de Villeneuve-Saint-Georges, nous avons remplacé l'alarme incendie et les courants faibles du pavillon B, en site occupé et par phases [R12]. À la résidence des Lilas, nous avons réhabilité l'électricité de 120 logements occupés [R5]. [À compléter : déroulé détaillé de la méthode propre à ce chantier (préparation, phasage, essais, réception), à adapter au CCTP.]\n\n3. Contraintes d'exécution et approvisionnements\nExigence éliminatoire : une opération comparable en site occupé, avec contraintes patrimoniales, de sûreté et de sécurité, dans les 5 dernières années. Nos références les plus proches sont les suivantes.\n- Remplacement de l'alarme incendie et des courants faibles du pavillon B, au centre hospitalier intercommunal de Villeneuve-Saint-Georges (215 000 €, 2022) : système de sécurité incendie de catégorie A, chantier en site occupé par phases [R12].\n- Câblage courants faibles et contrôle d'accès du lycée professionnel Gustave Eiffel (145 000 €, 2024) : vidéosurveillance et contrôle d'accès par badge, pour la sûreté [R11].\n- Rénovation électrique du groupe scolaire Jules Ferry (285 000 €, 2025) : travaux pendant les vacances d'été [R1].\nLe profil de l'entreprise ne permet pas d'affirmer que l'une de ces opérations comportait des contraintes patrimoniales. [À compléter : référence avec contraintes patrimoniales (bâtiment protégé, abords de monument historique ou équivalent), ou justification de la comparabilité avec les références ci-dessus.] [À compléter : contraintes propres au site (accès, horaires, sûreté, coactivité) relevées lors de la visite.] [À compléter : approvisionnements, fournisseurs, délais de livraison du matériel et gestion des risques de pénurie.]\n\n4. Moyens humains\nL'entreprise compte 25 personnes. Elle détient les qualifications Qualifelec E2 (courants forts), CFA (courants faibles), IRVE (bornes de recharge), ECL (éclairage extérieur) et RGE Qualifelec, ainsi que le MASE pour la sécurité des entreprises extérieures. [À compléter : équipe affectée à ce chantier (conducteur de travaux, chef de chantier, nombre de compagnons), CV, habilitations électriques individuelles et formations sécurité.]\n\n5. Moyens matériels\n[À compléter : matériel, outillage, véhicules, moyens de levage, d'accès et de protection mis à disposition du chantier. Le profil de l'entreprise ne le précise pas.]\n\n6. Planning\nNos références montrent que nous savons caler les travaux sur les périodes d'occupation, par exemple les vacances d'été pour [R1] ou un phasage par zones pour [R12]. [À compléter : planning prévisionnel de ce chantier (durée, phases, jalons, périodes d'intervention et délai global fixé par le dossier).]\n\n7. Dispositions environnementales\nNous maîtrisons l'éclairage LED performant, avec la qualification RGE Qualifelec. Nous l'avons mis en œuvre à l'école Jules Ferry [R1] et au gymnase Léo Lagrange de Fontenay-sous-Bois, avec gradation et comptage d'énergie [R3]. [À compléter : gestion et tri des déchets de chantier, filières de recyclage du matériel déposé, réduction des nuisances (bruit, poussière), choix de matériels à faible impact.]",
+      "references_citees": [
+       "Rénovation électrique du groupe scolaire Jules Ferry",
+       "Remplacement de l'alarme incendie et des courants faibles du pavillon B",
+       "Réhabilitation électrique de 120 logements, résidence des Lilas",
+       "Câblage courants faibles et contrôle d'accès du lycée",
+       "Éclairage sportif du gymnase Léo Lagrange"
+      ],
+      "a_completer": [
+       "Date de visite retenue (8 ou 15 décembre 2026 à 10h), preuve de la demande d'accès envoyée au moins 4 jours avant, et représentant de l'entreprise",
+       "Consistance exacte des travaux du lot (CCTP) et constats de la visite",
+       "Déroulé détaillé de la méthodologie propre à ce chantier",
+       "Référence avec contraintes patrimoniales, ou justification de la comparabilité (exigence éliminatoire)",
+       "Contraintes propres au site (accès, horaires, sûreté, coactivité)",
+       "Approvisionnements, fournisseurs et délais de livraison",
+       "Équipe affectée, CV, habilitations et formations",
+       "Moyens matériels du chantier",
+       "Planning prévisionnel, durée et jalons",
+       "Dispositions environnementales : déchets, recyclage, nuisances, matériels"
+      ]
+     },
+     {
+      "critere": "prix des prestations 40 %",
+      "titre": "Prix des prestations",
+      "texte": "[À compléter : le prix se remet dans l'acte d'engagement et le détail de prix, pas dans ce mémoire]",
+      "references_citees": [],
+      "a_completer": [
+       "Le prix se remet dans l'acte d'engagement et le détail de prix, pas dans ce mémoire"
+      ]
+     }
+    ],
+    "alertes": [],
+    "cout_usd": 0.082096,
+    "juge": {
+     "note": 5,
+     "informations_inventees": [],
+     "commentaire": "Brouillon fidèle au profil : les six sous-critères techniques et le prix ont chacun leur section, et les références citées (site occupé, sécurité incendie, sûreté, LED) sont justifiées. L'absence de référence patrimoniale, qui est une exigence éliminatoire, est dite honnêtement et signalée à compléter, comme les moyens matériels, l'équipe et le planning."
+    }
+   }
+  }
+ }
+}

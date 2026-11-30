@@ -1,0 +1,65 @@
+{
+ "idweb": "26-102885",
+ "id": "26_102885",
+ "contractfolderid": null,
+ "objet": "Maintenance et accord de service annuel (ASA) des progiciels ENFOCUS et EX-TENSIS de la Direction de l’information légale et administrative (DILA)",
+ "filename": "26-102885",
+ "famille": "MAPA",
+ "code_departement": [
+  "75",
+  "92",
+  "91",
+  "93",
+  "94",
+  "77",
+  "78",
+  "95"
+ ],
+ "code_departement_prestation": null,
+ "famille_libelle": "Marchés <90 k€ (MAPA)",
+ "dateparution": "2026-10-22",
+ "datefindiffusion": "2026-11-13",
+ "datelimitereponse": null,
+ "nomacheteur": "DSAF.",
+ "titulaire": null,
+ "perimetre": "MAPA",
+ "type_procedure": "PROCEDURE_ADAPTE",
+ "soustype_procedure": null,
+ "procedure_libelle": "Procédure Adaptée",
+ "procedure_categorise": "PROCEDURE_ADAPTE/",
+ "nature": "RECTIFICATIF",
+ "sousnature": null,
+ "nature_libelle": "Rectificatif",
+ "sousnature_libelle": "Rectificatif",
+ "nature_categorise": "rectificatif/standard",
+ "nature_categorise_libelle": "Rectificatif/",
+ "criteres": null,
+ "marche_public_simplifie": null,
+ "marche_public_simplifie_label": null,
+ "etat": "RECTIFICATIF",
+ "descripteur_code": [
+  "454",
+  "196",
+  "283"
+ ],
+ "dc": [
+  "454",
+  "196",
+  "283"
+ ],
+ "descripteur_libelle": [
+  "Informatique (maintenance serveurs et réseaux)",
+  "Maintenance",
+  "Progiciel"
+ ],
+ "type_marche": null,
+ "type_marche_facette": null,
+ "type_avis": null,
+ "annonce_lie": [
+  "26-94420"
+ ],
+ "annonces_anterieures": null,
+ "source_schema": "3.2.5",
+ "donnees": "{\"MAPA\": {\"organisme\": {\"correspondantPRM\": {\"civilite\": \"M\", \"nom\": \"BLASCO\", \"pren\": \"Timothée\", \"fonc\": \"Juriste-acheteur\"}, \"acheteurPublic\": \"DSAF.\", \"adr\": {\"voie\": {\"num\": \"20\", \"typevoie\": \"Avenue\", \"nomvoie\": \"Avenue de Ségur\"}, \"cp\": \"75007\", \"ville\": \"PARIS\"}, \"coord\": {\"mel\": \"[e-mail masqué]\"}, \"urlProfilAcheteur\": \"https://www.marches-publics.gouv.fr/entreprise\", \"classificationOrganisme\": \"1\"}, \"rectificatif\": {\"avisInitial\": {\"idWeb\": \"26-94420\", \"datePublication\": \"2026-09-30\"}, \"description\": {\"objet\": \"Maintenance et accord de service annuel (ASA) des progiciels ENFOCUS et EXTENSIS de la Direction de l’information légale et administrative (DILA)\", \"marcheFournitures\": \"\", \"CPV\": {\"objetPrincipal\": {\"classPrincipale\": \"72267100\"}}, \"lieuExecution\": {\"voie\": {\"num\": \"26\", \"typevoie\": \"Rue\", \"nomvoie\": \"Rue Desaix\"}, \"cp\": \"75015\", \"ville\": \"FRANCE\"}, \"lieuLivraison\": {\"voie\": {\"num\": \"26\", \"typevoie\": \"Rue\", \"nomvoie\": \"Rue Desaix\"}, \"cp\": \"75015\", \"ville\": \"PARIS\"}}, \"procedure\": {\"procedureAdaptee\": \"\"}, \"infosRectif\": {\"rubDelais\": \"ReceptionOffres\", \"auLieuDeDate\": \"2026-10-30T12:00:00\", \"lireDate\": \"2026-11-13T12:00:00\"}}}}",
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-102885"
+}

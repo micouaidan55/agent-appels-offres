@@ -1,0 +1,34 @@
+{
+ "config": "agent_haiku",
+ "agrege": {
+  "nb": 10,
+  "faux_go": 0,
+  "faux_go_agent": 0,
+  "decision_correcte": [
+   3,
+   10
+  ],
+  "decision_agent_correcte": [
+   5,
+   10
+  ],
+  "eliminatoires_trouvees": [
+   19,
+   31
+  ],
+  "dates_exactes": [
+   19,
+   36
+  ],
+  "pieces_trouvees": [
+   17,
+   114
+  ],
+  "citations_verifiees": [
+   86,
+   94
+  ],
+  "cout_moyen": 0.015,
+  "duree_moyenne": 57
+ }
+}

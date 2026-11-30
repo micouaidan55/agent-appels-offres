@@ -1,0 +1,444 @@
+# Jeu d'évaluation de la veille : 62 annonces réelles du BOAMP (Île-de-France), collectées le 29/11/2026.
+# Réponses rédigées par Claude (lecture de l'objet, des lots, des descripteurs et de l'acheteur),
+# Validé par Michael le 30/11/2026 (« Tout est bon ») ; run_veille refuse de tourner si une entrée a valide_par_michael: false.
+# Le contenu des annonces est figé dans evals/annonces_contenu.json (la base SQLite n'est pas versionnée).
+# lot_attendu : numéro du lot (ou intitulé s'il n'a pas de numéro) ; plusieurs réponses acceptées séparées par « | ».
+# null quand l'annonce n'a qu'un lot ou n'est pas pertinente.
+# Date de référence (« aujourd'hui » pour le filtre et la note) = la date de parution de chaque annonce (spec §10) ;
+# délai minimal 10 jours entre parution et remise.
+collecte: 2026-11-29  # date de la collecte, pour information seulement
+annonces:
+  - idweb: "26-105969"
+    objet: "2026.06 Réhabilitation de la piscine Ariel Mignard à Bellot (77510)"
+    pertinente: true
+    lot_attendu: "3"
+    piege: multi_lots
+    raison: "Piscine en 4 lots : le lot 3 est l'électricité et les courants faibles."
+    valide_par_michael: true
+  - idweb: "26-105602"
+    objet: "Projet de Rénovation et de sécurisation électrique du poste 1 de l’hôpital Saint-Antoine…"
+    pertinente: true
+    lot_attendu: "Lot n°1 - Electricité"
+    piege: multi_lots
+    raison: "Rénovation électrique d'un poste de l'hôpital Saint-Antoine : le lot 1 est l'électricité."
+    valide_par_michael: true
+  - idweb: "26-106572"
+    objet: "Travaux neufs et d'entretien de l'éclairage public, de l'éclairage sportif, de la signali…"
+    pertinente: true
+    lot_attendu: null
+    piege: eclairage_public
+    raison: "Travaux neufs et entretien de l'éclairage public et sportif (780 000 €), dans le métier."
+    valide_par_michael: true
+  - idweb: "26-106948"
+    objet: "FOURNITURE, INSTALLATION, MAINTENANCE ET SUPERVISION DE BORNES DE RECHARGE POUR VEHICULES…"
+    pertinente: true
+    lot_attendu: "Lot 1"
+    piege: multi_lots
+    raison: "Bornes de recharge du Val-de-Marne : le lot 1 est la pose (120 000 €), le lot 2 la supervision."
+    valide_par_michael: true
+  - idweb: "26-107259"
+    objet: "ENTRETIEN, MAINTENANCE, TRAVAUX ET GESTION DES INSTALLATIONS D’ÉCLAIRAGE SPORTIF EXTÉRIEU…"
+    pertinente: true
+    lot_attendu: null
+    piege: eclairage_public
+    raison: "Entretien et travaux de l'éclairage sportif extérieur : métier de l'entreprise."
+    valide_par_michael: true
+  - idweb: "26-107614"
+    objet: "Réfection hospitalisation R+4 bâtiment 489 Lasalle"
+    pertinente: true
+    lot_attendu: "03"
+    piege: multi_lots
+    raison: "Réfection d'un service d'hôpital en 5 lots : le lot 03 est l'électricité CFO/CFA."
+    valide_par_michael: true
+  - idweb: "26-108542"
+    objet: "ACCORD CADRE - Consultation lots techniques"
+    pertinente: true
+    lot_attendu: "3"
+    piege: multi_lots
+    raison: "Lots techniques d'hôpital : le lot 3 couvre courants forts, faibles et sécurité incendie."
+    valide_par_michael: true
+  - idweb: "26-109635"
+    objet: "Travaux d'aménagement d'un café et d'un comptoir SHS sur le site d'Aubervilliers – Campus…"
+    pertinente: true
+    lot_attendu: "5|Électricité CFO - CFA"
+    piege: multi_lots
+    raison: "Café du Campus Condorcet : lot électricité CFO-CFA de 130 000 € (5e lot, sans numéro)."
+    valide_par_michael: true
+  - idweb: "26-109750"
+    objet: "Réhabilitation des locaux communs de l'atelier de mécanique de l'hôpital Paul Guiraud"
+    pertinente: true
+    lot_attendu: "5|Electricité CFA-CFO"
+    piege: multi_lots
+    raison: "Réhabilitation à l'hôpital Paul Guiraud : un lot électricité CFA-CFO (5e lot, sans numéro)."
+    valide_par_michael: true
+  - idweb: "26-110500"
+    objet: "Rénovation du bâtiment Chabrol - Manufacture des Gobelins"
+    pertinente: true
+    lot_attendu: "5|Electricité courant fort et courants faibles"
+    piege: multi_lots
+    raison: "Rénovation aux Gobelins : un lot électricité courants forts et faibles (5e lot)."
+    valide_par_michael: true
+  - idweb: "26-110699"
+    objet: "MARCHE PUBLIC DE TRAVAUX - TRAVAUX D'AMÉNAGEMENT DU CENTRE TECHNIQUE MUNICIPAL DE LA FERT…"
+    pertinente: true
+    lot_attendu: "5|Électricité CFO / CFA / SSI"
+    piege: multi_lots
+    raison: "Centre technique de La Ferté-Gaucher : un lot électricité CFO/CFA/SSI (5e lot)."
+    valide_par_michael: true
+  - idweb: "26-111571"
+    objet: "BAIL BAT"
+    pertinente: true
+    lot_attendu: "2026-36-05"
+    piege: multi_lots
+    raison: "Bâtiment d'Aulnay en 14 lots : le lot 5 (n° 2026-36-05) est courant fort et faible."
+    valide_par_michael: true
+  - idweb: "26-112240"
+    objet: "Travaux d'amélioration de l'éclairage de la Grand Chambre de la Cour de Cassation"
+    pertinente: true
+    lot_attendu: "2"
+    piege: multi_lots
+    raison: "Éclairage de la Grand Chambre de la Cour de cassation : le lot 2 est électricité et éclairage."
+    valide_par_michael: true
+  - idweb: "26-112362"
+    objet: "Mise aux normes et extension de la médecine nucléaire - Hôpital Pitié Salpêtrière du grou…"
+    pertinente: true
+    lot_attendu: "APHPSU26-037 Lot 8|APHPSU26-037 Lot 9"
+    piege: multi_lots
+    raison: "Médecine nucléaire de la Pitié : deux lots électricité CFO/CFA/SSI (lots 8 et 9)."
+    valide_par_michael: true
+  - idweb: "26-112464"
+    objet: "TRAVAUX TOUS CORPS D’ETAT AU SEIN DES ENSEMBLES IMMOBILIERS PUBLICS ET PRIVES DE LA VILLE…"
+    pertinente: true
+    lot_attendu: "4"
+    piege: multi_lots
+    raison: "Travaux tous corps d'état de Montreuil en lots séparés : le lot 4 est électricité et alarmes incendie."
+    valide_par_michael: true
+  - idweb: "26-112765"
+    objet: "TRAVAUX DE MODERNISATION DE L'ECLAIRAGE PUBLIC RESIDENTIEL"
+    pertinente: true
+    lot_attendu: null
+    piege: eclairage_public
+    raison: "Modernisation de l'éclairage public de Saint-Gratien : métier de l'entreprise."
+    valide_par_michael: true
+  - idweb: "26-113791"
+    objet: "Aménagement d'une sente piétonne et du square Albert 1er sur la commune de Bezons (95870)."
+    pertinente: true
+    lot_attendu: "2"
+    piege: eclairage_public
+    raison: "Sente piétonne à Bezons : le lot 2 est l'éclairage public."
+    valide_par_michael: true
+  - idweb: "26-114149"
+    objet: "Travaux de rénovation d'un des sanitaires publics (hommes / femmes) au Palais de Justice…"
+    pertinente: true
+    lot_attendu: "3"
+    piege: multi_lots
+    raison: "Sanitaires du Palais de justice de Paris : le lot 3 est l'électricité (petit chantier)."
+    valide_par_michael: true
+  - idweb: "26-114175"
+    objet: "Installation de bornes de recharge pour véhicules électriques et d'un espace de recharge…"
+    pertinente: true
+    lot_attendu: null
+    piege: null
+    raison: "Bornes de recharge au siège de Plaine Vallée : métier IRVE de l'entreprise."
+    valide_par_michael: true
+  - idweb: "26-111618"
+    objet: "Réhabilitation du bâtiment de l’Institut de Formation en Soins Infirmiers (IFSI) du Centr…"
+    pertinente: true
+    lot_attendu: "8|Travaux d'Electricité Courants Forts Courants Faibles"
+    piege: multi_lots
+    raison: "IFSI de Gonesse en 16 lots : un lot électricité courants forts et faibles (8e lot)."
+    valide_par_michael: true
+  - idweb: "26-111694"
+    objet: "Maintenance des systèmes de sécurité incendie et systèmes de désenfumage mécanique des bâ…"
+    pertinente: true
+    lot_attendu: null
+    piege: null
+    raison: "Maintenance des systèmes de sécurité incendie de l'Essonne : courants faibles, comme la référence du pavillon B."
+    valide_par_michael: true
+  - idweb: "26-111809"
+    objet: "2619 - MAINTENANCE, EXTENSION ET MODERNISATION DU SYSTÈME DE VIDÉOPROTECTION DE LA COMMUN…"
+    pertinente: true
+    lot_attendu: null
+    piege: null
+    raison: "Vidéoprotection de Bezons (maintenance, extension) : courants faibles. Le filtre l'écarte (pas de mot-clé)."
+    valide_par_michael: true
+  - idweb: "26-113885"
+    objet: "Marché de fournitures, installation, mise en service et maintenance d'équipements de vidé…"
+    pertinente: true
+    lot_attendu: "1|2"
+    piege: null
+    raison: "Vidéoprotection d'Épône, deux lots de 500 000 € tous deux dans le métier. Le filtre l'écarte."
+    valide_par_michael: true
+  - idweb: "26-114239"
+    objet: "Marché public de déploiement et de maintenance d'un système de vidéoprotection, pour la c…"
+    pertinente: true
+    lot_attendu: null
+    piege: null
+    raison: "Vidéoprotection de Garancières : courants faibles. Le filtre l'écarte (pas de mot-clé)."
+    valide_par_michael: true
+  - idweb: "26-109604"
+    objet: "Travaux de corps central nord phase 2 - lot lustrerie"
+    pertinente: true
+    lot_attendu: null
+    piege: null
+    raison: "Lot lustrerie (luminaires) d'un chantier OPPIC : éclairage. Le filtre l'écarte (pas de mot-clé)."
+    valide_par_michael: true
+  - idweb: "26-106626"
+    objet: "MAINTENANCE PREVENTIVE ET CORRECTIVE DES ALARMES ANTI INTRUSION DES BATIMENTS COMMUNAUX D…"
+    pertinente: true
+    lot_attendu: null
+    piege: null
+    raison: "Maintenance des alarmes anti-intrusion de Soisy : courants faibles. Le filtre l'écarte."
+    valide_par_michael: true
+  - idweb: "26-106023"
+    objet: "2026-31 ACCORD-CADRE DE TRAVAUX D’INSTALLATIONS ÉLECTRIQUES ET D’ANTENNES TV SUR L’ENSEMB…"
+    pertinente: true
+    lot_attendu: "1|2"
+    piege: multi_lots
+    raison: "Installations électriques de Plaine Commune Habitat : lot 1 petit entretien, lot 2 travaux, les deux dans le métier."
+    valide_par_michael: true
+  - idweb: "26-106712"
+    objet: "Entretien, maintenance, et astreinte d’éclairage public"
+    pertinente: true
+    lot_attendu: null
+    piege: eclairage_public
+    raison: "Entretien et astreinte de l'éclairage public de Gretz-Armainvilliers : métier (31 jours pour répondre)."
+    valide_par_michael: true
+  - idweb: "26-108329"
+    objet: "Réhabilitation du bureau des Douanes de Rungis"
+    pertinente: true
+    lot_attendu: "2"
+    piege: multi_lots
+    raison: "Douanes de Rungis en 3 lots : le lot 2 est l'électricité (100 000 €)."
+    valide_par_michael: true
+  - idweb: "26-109528"
+    objet: "Travaux de mise en sécurité du site du rectorat de l'académie de Versailles"
+    pertinente: true
+    lot_attendu: "2|Electricité CFO-cfa courants forts et faibles / équipements de sûreté / métallerie"
+    piege: multi_lots
+    raison: "Mise en sécurité du rectorat de Versailles : le 2e lot (sans numéro) est électricité CFO-CFA et sûreté."
+    valide_par_michael: true
+  - idweb: "26-110449"
+    objet: "Restructuration de l'école élémentaire 8 rue des vertus (Paris 3ème)"
+    pertinente: true
+    lot_attendu: "5"
+    piege: multi_lots
+    raison: "Restructuration de l'école rue des Vertus en 7 lots : le lot 5 est l'électricité CFO CFA."
+    valide_par_michael: true
+  - idweb: "26-107870"
+    objet: "TRAVAUX DE REALISATION DE VOIRIES ET RESEAUX DIVERS, D'ECLAIRAGE PUBLIC ET D'ESPACE PAYSA…"
+    pertinente: true
+    lot_attendu: "2"
+    piege: eclairage_public
+    raison: "Abords de ZAC (EPAMARNE) : le lot 2 est éclairage public et feux ; remise 10 jours pile après parution, limite acceptée."
+    valide_par_michael: true
+  - idweb: "26-107211"
+    objet: "Entretien et maintenance du système de sécurité incendie et désenfumage de marque SIEMENS…"
+    pertinente: false
+    lot_attendu: null
+    piege: delai_trop_court
+    raison: "Maintenance de la sécurité incendie du CNC (métier), mais 7 jours seulement entre parution et remise."
+    valide_par_michael: true
+  - idweb: "26-110939"
+    objet: "Fourniture, installation, mise en service et maintenance de l’éclairage de sécurité des i…"
+    pertinente: false
+    lot_attendu: null
+    piege: delai_trop_court
+    raison: "Éclairage de sécurité de Seine Ouest Habitat (métier), mais la remise est même la veille de la parution."
+    valide_par_michael: true
+  - idweb: "26-115156"
+    objet: "Entretien et garantie totale des chauffe-eaux électriques et de la robinetterie."
+    pertinente: false
+    lot_attendu: null
+    piege: delai_trop_court
+    raison: "Entretien de chauffe-eau électriques (plutôt plomberie), et 5 jours seulement pour répondre."
+    valide_par_michael: true
+  - idweb: "26-113586"
+    objet: "Autoroute A115 – Travaux de modernisation du tunnel de Taverny"
+    pertinente: false
+    lot_attendu: null
+    piege: delai_trop_court
+    raison: "Modernisation du tunnel de Taverny (A115) : ouvrage autoroutier, et remise avant la parution."
+    valide_par_michael: true
+  - idweb: "26-112045"
+    objet: "ACQUISITION ET ENTRETIEN D'OUTILLAGES THERMIQUES, ÉLECTROPORTATIFS ET DIVERS OUTILLAGES E…"
+    pertinente: false
+    lot_attendu: null
+    piege: delai_trop_court
+    raison: "Achat d'outillage, dont du matériel électrique, et 6 jours seulement pour répondre."
+    valide_par_michael: true
+  - idweb: "26-106040"
+    objet: "REUNION (974) – Secteur Nord de La Réunion - Accord-cadre à bons de commande pour des dép…"
+    pertinente: false
+    lot_attendu: null
+    piege: hors_zone
+    raison: "Dépannages multi-corps d'état à La Réunion : hors Île-de-France."
+    valide_par_michael: true
+  - idweb: "26-108597"
+    objet: "RESTAURATION GÉNÉRALE DE LA MAISON DU RECEVEUR DES DOUANES A SAINT-LAURENT-DU-MARONI - GU…"
+    pertinente: false
+    lot_attendu: null
+    piege: hors_zone
+    raison: "Restauration d'une maison en Guyane : hors Île-de-France."
+    valide_par_michael: true
+  - idweb: "26-113926"
+    objet: "Internalisation du Centre de Services Bancaires (CSB) à Mâcon"
+    pertinente: false
+    lot_attendu: null
+    piege: hors_zone
+    raison: "Lot CFO/CFA à Mâcon (Saône-et-Loire) : hors Île-de-France."
+    valide_par_michael: true
+  - idweb: "26-113959"
+    objet: "Accord-cadre à bons de commande pour l'exécution de travaux d'entretien et de grosses rép…"
+    pertinente: false
+    lot_attendu: null
+    piege: hors_zone
+    raison: "Adoma, 78 lots dont des lots électricité, tous en région (Est, Sud, Ouest) : aucun en Île-de-France."
+    valide_par_michael: true
+  - idweb: "26-106477"
+    objet: "Réhabilitation du Groupe Scolaire Renan-Michelet, Gymnase et Maternelle Michelet dans le…"
+    pertinente: false
+    lot_attendu: null
+    piege: hors_zone
+    raison: "Groupe scolaire à Sotteville-lès-Rouen (Seine-Maritime) : hors Île-de-France."
+    valide_par_michael: true
+  - idweb: "26-114381"
+    objet: "26NOVO25 CONSTRUCTION D’UNE CENTRALE DE GROUPES ELECTROGENES ET SECURISATION ELECTRIQUE D…"
+    pertinente: false
+    lot_attendu: null
+    piege: montant_hors_fourchette
+    raison: "Lot électricité de l'hôpital de Pontoise à 5,9 M€ : bien au-dessus de 1,5 M€."
+    valide_par_michael: true
+  - idweb: "26-111190"
+    objet: "MAINTENANCE DES INFRASTRUCTURES ELECTRIQUES"
+    pertinente: false
+    lot_attendu: null
+    piege: montant_hors_fourchette
+    raison: "Maintenance électrique pour le RESAH, 20 M€ : bien trop gros."
+    valide_par_michael: true
+  - idweb: "26-113298"
+    objet: "Exploitation, maintenance et rénovation des installations d'éclairage public et de la sig…"
+    pertinente: false
+    lot_attendu: null
+    piege: montant_hors_fourchette
+    raison: "Éclairage public de Puteaux, mais 2 M€ par lot : au-dessus de 1,5 M€."
+    valide_par_michael: true
+  - idweb: "26-113902"
+    objet: "Travaux de construction dans le cadre de la restructuration du Lycée Jeanne d'Albert à Sa…"
+    pertinente: false
+    lot_attendu: null
+    piege: marche_global
+    raison: "Restructuration d'un lycée en un seul marché tous corps d'état : réservé à une entreprise générale."
+    valide_par_michael: true
+  - idweb: "26-115444"
+    objet: "Travaux d'aménagement et de requalification partielle du rez-de-chaussée du bâtiment 18 d…"
+    pertinente: false
+    lot_attendu: null
+    piege: marche_global
+    raison: "Aménagement au Mesnil-Amelot en un seul marché (372 000 €), électricité incluse : entreprise générale."
+    valide_par_michael: true
+  - idweb: "26-114357"
+    objet: "Travaux de réhabilitation d'une partie du bâtiment communal Maryse Bastié pour la police…"
+    pertinente: false
+    lot_attendu: null
+    piege: marche_global
+    raison: "Réhabilitation pour la police municipale d'Évry en lot unique tous corps d'état."
+    valide_par_michael: true
+  - idweb: "26-109698"
+    objet: "Travaux de rénovation cuisines et brasserie pédagogiques du lycée SANTOS DUMONT à Saint-C…"
+    pertinente: false
+    lot_attendu: null
+    piege: marche_global
+    raison: "Cuisines du lycée Santos-Dumont : lot 1 tous corps d'état, lot 2 équipements de cuisine."
+    valide_par_michael: true
+  - idweb: "26-113066"
+    objet: "Marché à bons de commande - Travaux de réfection Tous Corps d'Etat des logements sur l'en…"
+    pertinente: false
+    lot_attendu: null
+    piege: marche_global
+    raison: "Réfection tous corps d'état des logements de la SEMMY : marché global, sans lot électricité."
+    valide_par_michael: true
+  - idweb: "26-108895"
+    objet: "Marché public de fournitures de matériaux du bâtiment pour les services techniques de la…"
+    pertinente: false
+    lot_attendu: null
+    piege: fourniture_materiel
+    raison: "Fourniture de matériaux à Domont, dont un lot de matériel électrique : achat de matériel, pas de travaux."
+    valide_par_michael: true
+  - idweb: "26-109534"
+    objet: "Fourniture, livraison, installation et mise en service bancs de travaux pratiques d’élect…"
+    pertinente: false
+    lot_attendu: null
+    piege: fourniture_materiel
+    raison: "Fourniture de bancs de travaux pratiques d'électrotechnique : équipement pédagogique."
+    valide_par_michael: true
+  - idweb: "26-109213"
+    objet: "Acquisition de batteries stationnaires de moins de 20Ah"
+    pertinente: false
+    lot_attendu: null
+    piege: fourniture_materiel
+    raison: "Achat de batteries stationnaires : fourniture de matériel électrique."
+    valide_par_michael: true
+  - idweb: "26-114963"
+    objet: "FOURNITURE DE FIBRES OPTIQUES POUR L’ASSEMBLEE NATIONALE"
+    pertinente: false
+    lot_attendu: null
+    piege: fourniture_materiel
+    raison: "Fourniture de fibres optiques à l'Assemblée nationale : achat de matériel, sans pose."
+    valide_par_michael: true
+  - idweb: "26-112012"
+    objet: "FOURNITURE ET LIVRAISON DE PIECES ELECTRIQUES ET MECANIQUES, MOTEURS, ACCESSOIRES, CARROS…"
+    pertinente: false
+    lot_attendu: null
+    piege: fourniture_materiel
+    raison: "Pièces électriques et mécaniques pour le garage municipal : pièces auto."
+    valide_par_michael: true
+  - idweb: "26-107955"
+    objet: "Marché de travaux de remplacement de l’ascenseur hydraulique par un ascenseur électrique…"
+    pertinente: false
+    lot_attendu: null
+    piege: faux_ami
+    raison: "Remplacement d'un ascenseur hydraulique par un ascenseur électrique : métier d'ascensoriste."
+    valide_par_michael: true
+  - idweb: "26-113209"
+    objet: "MARCHE DE FOURNITURE ET ACHEMINEMENT D’ELECTRICITE ET DE GAZ NATUREL ET SERVICES ASSOCIES"
+    pertinente: false
+    lot_attendu: null
+    piege: faux_ami
+    raison: "Fourniture d'électricité et de gaz (contrat d'énergie) : pas des travaux."
+    valide_par_michael: true
+  - idweb: "26-113652"
+    objet: "Services de sécurité incendie pour l'université Paris 1 Panthéon-Sorbonne"
+    pertinente: false
+    lot_attendu: null
+    piege: faux_ami
+    raison: "« Sécurité incendie » de Paris 1 : agents SSIAP (gardiennage), pas d'installation."
+    valide_par_michael: true
+  - idweb: "26-111387"
+    objet: "FOURNITURE DE CARBURANTS, DE RECHARGE SUR BORNE ELECTRIQUE ET SERVICES ASSOCIES, PAR CART…"
+    pertinente: false
+    lot_attendu: null
+    piege: faux_ami
+    raison: "Cartes carburant et recharge sur borne : achat d'énergie pour les véhicules."
+    valide_par_michael: true
+  - idweb: "26-105448"
+    objet: "MISSION DE MAÎTRISE D'OEUVRE POUR LA REHABILITATION DE LA PENICHE \"TOUTA\""
+    pertinente: false
+    lot_attendu: null
+    piege: faux_ami
+    raison: "Maîtrise d'œuvre pour réhabiliter une péniche : mission d'architecte."
+    valide_par_michael: true
+  - idweb: "26-110525"
+    objet: "Relance Marché de prestations de propreté urbaine des espaces extérieurs et de nettoyage…"
+    pertinente: false
+    lot_attendu: null
+    piege: null
+    raison: "Propreté urbaine et nettoyage à Choisy-le-Roi : hors métier."
+    valide_par_michael: true
+  - idweb: "26-105271"
+    objet: "TMA (hors HR Access) des applications du CISIRH et prestations associées"
+    pertinente: false
+    lot_attendu: null
+    piege: null
+    raison: "Maintenance d'applications informatiques : hors métier."
+    valide_par_michael: true

@@ -1,0 +1,70 @@
+{
+ "idweb": "26-94420",
+ "id": "26_94420",
+ "contractfolderid": null,
+ "objet": "Maintenance et accord de service annuel (ASA) des progiciels ENFOCUS et EX-TENSIS de la Direction de l’information légale et administrative (DILA)",
+ "filename": "26-94420",
+ "famille": "MAPA",
+ "code_departement": [
+  "75",
+  "92",
+  "91",
+  "93",
+  "94",
+  "77",
+  "78",
+  "95"
+ ],
+ "code_departement_prestation": null,
+ "famille_libelle": "Marchés <90 k€ (MAPA)",
+ "dateparution": "2026-09-30",
+ "datefindiffusion": "2026-10-19",
+ "datelimitereponse": "2026-10-30T12:00:00+00:00",
+ "nomacheteur": "DSAF.",
+ "titulaire": null,
+ "perimetre": "MAPA",
+ "type_procedure": "PROCEDURE_ADAPTE",
+ "soustype_procedure": null,
+ "procedure_libelle": "Procédure Adaptée",
+ "procedure_categorise": "PROCEDURE_ADAPTE/",
+ "nature": "APPEL_OFFRE",
+ "sousnature": null,
+ "nature_libelle": "Avis de marché",
+ "sousnature_libelle": null,
+ "nature_categorise": "appeloffre/standard",
+ "nature_categorise_libelle": "Avis de marché/",
+ "criteres": null,
+ "marche_public_simplifie": null,
+ "marche_public_simplifie_label": null,
+ "etat": "INITIAL",
+ "descripteur_code": [
+  "454",
+  "196",
+  "283"
+ ],
+ "dc": [
+  "454",
+  "196",
+  "283"
+ ],
+ "descripteur_libelle": [
+  "Informatique (maintenance serveurs et réseaux)",
+  "Maintenance",
+  "Progiciel"
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "type_marche_facette": [
+  "Services"
+ ],
+ "type_avis": [
+  "5",
+  "1"
+ ],
+ "annonce_lie": null,
+ "annonces_anterieures": null,
+ "source_schema": "3.2.5",
+ "donnees": "{\"MAPA\": {\"organisme\": {\"correspondantPRM\": {\"civilite\": \"M\", \"nom\": \"BLASCO\", \"pren\": \"Timothée\", \"fonc\": \"Juriste-acheteur\"}, \"acheteurPublic\": \"DSAF.\", \"adr\": {\"voie\": {\"num\": \"20\", \"typevoie\": \"Avenue\", \"nomvoie\": \"Avenue de Ségur\"}, \"cp\": \"75007\", \"ville\": \"PARIS\"}, \"coord\": {\"mel\": \"[e-mail masqué]\"}, \"urlProfilAcheteur\": \"https://www.marches-publics.gouv.fr/entreprise\", \"classificationOrganisme\": \"1\"}, \"initial\": {\"natureMarche\": {\"services\": \"\"}, \"description\": {\"objet\": \"Maintenance et accord de service annuel (ASA) des progiciels ENFOCUS et EXTENSIS de la Direction de l’information légale et administrative (DILA)\", \"lieuExecution\": {\"voie\": {\"num\": \"26\", \"typevoie\": \"Rue\", \"nomvoie\": \"Rue Desaix\"}, \"cp\": \"75015\", \"ville\": \"FRANCE\"}}, \"caracteristiques\": {\"variantes\": {\"non\": {\"@ns2:type\": \"ns4:boolean\", \"#text\": \"true\"}}}, \"duree\": {\"nbMois\": \"12\", \"dateDebutPrestation\": \"2026-11-27\", \"txtLibre\": \"Conformément à l’article R. 2112-4 du code de la commande publique, l’accord-cadre prend effet pour une durée initiale d’un (1) an à compter de sa date de notification. Il peut être reconduit tacitement trois (3) fois, par période d’un (1) an. Sa durée ne peut excéder quatre (4) ans.\"}, \"conditions\": {\"euro\": \"\", \"langueFR\": \"\"}, \"justifications\": {\"redressementJudiciaire\": \"\", \"articlesL5212\": \"\", \"articlesL1221-L3243\": \"\", \"articleL3243\": \"\", \"chiffresAffaires\": \"\", \"risquesProfessionels\": \"\", \"bilans\": \"\", \"effectifs\": \"\", \"listeFournituresServices\": \"\", \"listeTravaux\": \"\", \"indicationTitresOperateur\": \"\", \"indicationTitresCadres\": \"\", \"equipementTechnique\": \"\", \"equipementFournituresServices\": \"\", \"detailFournitures\": \"\", \"defenseNationaliteCandidat\": \"\", \"defenseHabilitationSecret\": \"\", \"DC1\": \"\", \"DC2\": \"\", \"DC3\": \"\", \"DC4\": \"\", \"documentsAutreOperateur\": \"\", \"traductionFrancaiseCandidat\": \"\", \"articlesD8222\": \"\", \"attestationObligationsFiscales\": \"\", \"certificatPaysOrigine\": \"\", \"traductionFrancaiseAttributaire\": \"\"}, \"criteres\": {\"criterePondere\": [{\"criterePCT\": \"50\", \"critere\": \"CRITERE TECHNIQUE\"}, {\"criterePCT\": \"40\", \"critere\": \"CRITERE PRIX\"}, {\"criterePCT\": \"10\", \"critere\": \"PERFORMANCE ENVIRONNEMENTALE\"}]}, \"procedure\": {\"procedureAdaptee\": \"\"}, \"delais\": {\"receptionOffres\": \"2026-10-30T12:00:00\", \"validite\": {\"nbJours\": \"180\"}}, \"renseignements\": {\"idMarche\": \"25_BAM_065\"}, \"adressesComplt\": \"\", \"infosSup\": \"\"}}}",
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-94420"
+}

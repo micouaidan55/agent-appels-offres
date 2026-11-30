@@ -1,0 +1,60 @@
+{
+ "idweb": "26-115165",
+ "id": "26_115165",
+ "contractfolderid": null,
+ "objet": "Installation et exploitation de batteries de stockage d'électricité sur le domaine public communal",
+ "filename": "26-115165",
+ "famille": "MAPA",
+ "code_departement": [
+  "78",
+  "95"
+ ],
+ "code_departement_prestation": null,
+ "famille_libelle": "Marchés <90 k€ (MAPA)",
+ "dateparution": "2026-11-27",
+ "datefindiffusion": "2027-01-13",
+ "datelimitereponse": "2027-01-20T12:00:00+00:00",
+ "nomacheteur": "Commune de Meulan-en-Yvelines",
+ "titulaire": null,
+ "perimetre": "MAPA",
+ "type_procedure": "PROCEDURE_ADAPTE",
+ "soustype_procedure": null,
+ "procedure_libelle": "Procédure Adaptée",
+ "procedure_categorise": "PROCEDURE_ADAPTE/",
+ "nature": "APPEL_OFFRE",
+ "sousnature": null,
+ "nature_libelle": "Avis de marché",
+ "sousnature_libelle": null,
+ "nature_categorise": "appeloffre/standard",
+ "nature_categorise_libelle": "Avis de marché/",
+ "criteres": [
+  "environnementaux"
+ ],
+ "marche_public_simplifie": null,
+ "marche_public_simplifie_label": null,
+ "etat": "INITIAL",
+ "descripteur_code": [
+  "105"
+ ],
+ "dc": [
+  "105"
+ ],
+ "descripteur_libelle": [
+  "Electricité (travaux)"
+ ],
+ "type_marche": [
+  "SERVICES"
+ ],
+ "type_marche_facette": [
+  "Services"
+ ],
+ "type_avis": [
+  "5",
+  "1"
+ ],
+ "annonce_lie": null,
+ "annonces_anterieures": null,
+ "source_schema": "3.2.5",
+ "donnees": null,
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-115165"
+}

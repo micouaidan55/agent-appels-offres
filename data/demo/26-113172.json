@@ -1,0 +1,1499 @@
+{
+ "idweb": "26-113172",
+ "exemple_invente": false,
+ "annonce": {
+  "idweb": "26-113172",
+  "objet": "Marché de travaux : Rénovation du gymnase existant",
+  "acheteur": "REGION ILE DE FRANCE",
+  "departements": [
+   "94",
+   "93"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-11-22",
+  "date_limite": "2026-12-21T15:00:00",
+  "descripteurs": [
+   "Tous corps d'état"
+  ],
+  "lots": [
+   {
+    "numero": "2601110-1",
+    "intitule": "Macro-lot 1 : Travaux de gros œuvre, de couverture et d’étanchéité, comprenant les installations de chantier et le désamiantage\nMarché de travaux : Rénovation du gymnase existant",
+    "montant_estime": null
+   },
+   {
+    "numero": "2601110-2",
+    "intitule": "Macro-lot 2 : Macro-lot 2 : Travaux de menuiseries extérieures et intérieures, de métallerie et de serrurerie. \nMarché de travaux : Rénovation du gymnase existant",
+    "montant_estime": null
+   },
+   {
+    "numero": "2601110-3",
+    "intitule": "Macro-lot 3 : Macro-lot 3 : Travaux de revêtements de sols sportifs et de fourniture et installation des équipements sportifs.\nMarché de travaux : Rénovation du gymnase existant",
+    "montant_estime": null
+   },
+   {
+    "numero": "2601110-4",
+    "intitule": "Macro-lot 4 : Travaux d'électricité courants forts et faibles, de chauffage et de ventilation\nMarché de travaux : Rénovation du gymnase existant",
+    "montant_estime": null
+   }
+  ],
+  "lien_consultation": "https://marches.maximilien.fr/?page=Entreprise.EntrepriseAdvancedSearch&AllCons&id=950836&orgAcronyme=t5y",
+  "montant_estime": null,
+  "annonces_liees": []
+ },
+ "methode": "fixe",
+ "decision_attendue": "no-go",
+ "analyses": {
+  "fixe": {
+   "methode": "fixe",
+   "analyse": {
+    "idweb": "26-113172",
+    "decision": "no-go",
+    "decision_agent": "no-go",
+    "raisons": [
+     "Le macro-lot 4 couvre l'électricité courants forts et faibles, le chauffage et la ventilation. Volta Bièvre fait de l'électricité et des courants faibles, mais n'a aucun métier chauffage ni ventilation. Il lui faudrait un cotraitant ou un sous-traitant CVC, et aucun n'est identifié dans le profil.",
+     "Qualifications éliminatoires non démontrées : l'entreprise détient Qualifelec E2 (conforme), mais seulement Qualifelec CFA, alors que le RC exige QUALIFELEC CFMGTI3 (RC, AV, GT, mention FO). Elle n'a pas QUALIBAT 8721 pour la perméabilité à l'air des réseaux aérauliques. L'équivalence n'est pas établie.",
+     "Contradictions du RC sur le chiffre d'affaires minimal du lot 4 (150 000 € HT page 9, 200 000 € HT page 12) et sur l'heure limite (annonce : 21/12/2026 15:00, RC : 17h00). Le chiffre d'affaires global de 3,2 M€ rend le seuil probablement atteignable en électricité, mais le chiffre d'affaires du domaine n'est pas détaillé.",
+     "Visite obligatoire du 30/11 au 4/12/2026 avec attestation à joindre à l'offre. Elle reste possible à la date de référence (22/11/2026), mais elle n'a d'intérêt que si un groupement couvre le chauffage et la ventilation.",
+     "Le désamiantage (Qualibat 1552 ou équivalent AFNOR/Global, sans équivalence possible) concerne le lot 1 selon le RC et le CCTP lot 1 ; il ne devrait pas toucher le lot 4. Il faut tout de même le confirmer avec l'acheteur, car le RC le présente comme condition générale du marché.",
+     "Piste de réexamen : un groupement avec un partenaire CVC ayant QUALIBAT 8721 et un titulaire CFMGTI3 en cotraitance ou en sous-traitance pourrait lever les blocages. Il faudrait alors confirmer la possibilité de répondre au seul lot 4 (case « ensemble des lots » seule cochée).",
+     "Les pages complémentaires lues (CCAP, CCTP lots 1 et 4, rapports et photos) ne contiennent aucune consigne adressée à l'analyse."
+    ],
+    "exigences": [
+     {
+      "texte": "Réponse électronique obligatoire via Maximilien (plis papier, fax ou e-mail refusés ; seule copie de sauvegarde admise).",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 14,
+      "citation": "Les documents relatifs à la candidature et les documents relatifs à l’offre doivent être transmis obligatoirement par voie électronique.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Visite sur site obligatoire, du 30 novembre au 4 décembre 2026.",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 8,
+      "citation": "Réalisation d’une visite sur site :    ☒ oui (obligatoire)",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Joindre à l'offre l'attestation de visite délivrée à l'issue de la visite.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 8,
+      "citation": "La réalisation de la visite sur site donne lieu à la délivrance d’une attestation que le candidat insère dans son offre.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Macro-lot 4 : qualification QUALIFELEC E2 pour les courants forts.",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 10,
+      "citation": "QUALIFELEC E2 pour les courants forts ;",
+      "citation_verifiee": true,
+      "couverte_par_profil": true
+     },
+     {
+      "texte": "Macro-lot 4 : qualification QUALIFELEC CFMGTI3 (domaines RC, AV et GT, mention FO) pour les courants faibles. L'entreprise détient Qualifelec CFA, qui n'est pas la qualification demandée.",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 10,
+      "citation": "QUALIFELEC CFMGTI3, domaines RC, AV et GT, mention FO, pour les courants faibles ;",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Macro-lot 4 : QUALIBAT 8721 (perméabilité à l'air des réseaux aérauliques) ou qualification équivalente. L'entreprise ne la détient pas.",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 10,
+      "citation": "QUALIBAT 8721 pour les mesures de perméabilité à l’air des réseaux aérauliques, ou qualifications équivalentes.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Chiffre d'affaires annuel moyen dans le domaine, sur 3 exercices, d'au moins 150 000 € HT pour le macro-lot 4 (article X, page 9).",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 9,
+      "citation": "Macro Lot 4 : 150 000 € HT",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Chiffre d'affaires annuel moyen dans le domaine supérieur à 200 000 € HT pour le macro-lot 4 (article XI, page 12) : contradiction avec les 150 000 € de la page 9.",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 12,
+      "citation": "Macro Lot 4 : 200 000 € HT",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir les AIPR (Encadrant et Opérateur) en cours de validité du personnel.",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 10,
+      "citation": "le candidat doit fournir les AIPR, en cours de validité, de son personnel, pour :",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Qualification désamiantage (Qualibat 1552, AFAQ AFNOR ou Global Certification) exigée, sans équivalence. Le tableau des lots et le CCTP lot 1 la rattachent au lot 1 ; le lot 4 ne semble pas concerné.",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 10,
+      "citation": "En conséquence le candidat doit obligatoirement disposer d’une des trois qualifications",
+      "citation_verifiee": true,
+      "couverte_par_profil": false
+     },
+     {
+      "texte": "Liste des travaux exécutés sur les cinq dernières années avec attestations de bonne exécution pour les plus importants.",
+      "type": "piece",
+      "eliminatoire": true,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 9,
+      "citation": "Une liste des travaux exécutés au cours des cinq dernières années, assortie d'attestations de bonne exécution pour les travaux les plus importants.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Déclaration des effectifs moyens annuels et du personnel d'encadrement sur trois ans.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 9,
+      "citation": "Une déclaration indiquant les effectifs moyens annuels du candidat et l'importance du personnel d'encadrement pendant les trois dernières années",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Description de l'outillage, du matériel et de l'équipement technique.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 9,
+      "citation": "Une description de l'outillage, du matériel et de l'équipement technique dont le candidat disposera pour la réalisation du marché public",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Déclarations de banques ou preuve d'assurance des risques professionnels.",
+      "type": "piece",
+      "eliminatoire": true,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 9,
+      "citation": "Déclarations appropriées de banques ou, le cas échéant, preuve d'une assurance des risques professionnels pertinents",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Lettre de candidature (DC1) avec déclaration sur l'honneur, ou DUME.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 9,
+      "citation": "la lettre de candidature dûment remplie (sur le modèle figurant dans le formulaire DC 1)",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Acte d'engagement et DPGF complétés pour chaque macro-lot.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 11,
+      "citation": "Pour chaque macro-lot auquel il répond, le candidat remet l’acte d’engagement et la DPGF correspondants, intégralement complétés.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "DPGF remise en Excel (.xlsx) et PDF, sinon l'offre peut être déclarée irrégulière.",
+      "type": "piece",
+      "eliminatoire": true,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 11,
+      "citation": "La DPGF devra obligatoirement être remise simultanément aux formats Excel (.xlsx) et PDF, dûment complétés.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Mémoire technique et environnemental répondant aux critères et sous-critères de l'article XII.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 11,
+      "citation": "Le mémoire technique et environnemental répondent à chacun des critères et sous-critères définis à l’article XII.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Remise d'un planning avec l'offre.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 11,
+      "citation": "5) Planning",
+      "citation_verifiee": false,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Offre valable 8 mois à compter de la date limite de réception.",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 11,
+      "citation": "Délai minimum de validité des offres : 8 mois* à compter de la date limite de réception des offres.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Ne pas joindre le CCAP, le CCTP, le CCP ni le règlement de consultation à l'offre.",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 11,
+      "citation": "Le candidat ne doit pas remettre en accompagnement de son offre le CCAP, le CCTP, le CCP ou le règlement de la consultation",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Candidatures et offres entièrement rédigées en français.",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 8,
+      "citation": "Les candidatures et les offres des candidats seront entièrement rédigées en langue française.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Possibilité d'être attributaire cochée pour « l'ensemble des lots » seulement : ambiguïté sur la possibilité de répondre au seul lot 4, à clarifier.",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 7,
+      "citation": "Possibilité d’être attributaire : ☐ d’un lot ; ☐ de plusieurs lots ; ☒ de l'ensemble des lots.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Note technique brute inférieure à 20 points sur 40 : offre éliminée.",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 14,
+      "citation": "Toute offre obtenant une note technique brute strictement inférieure à 20 points sur 40, avant application de la formule de recalcul des notes techniques, sera éliminée.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Attributaire : attestation d'assurance de responsabilité décennale et toute assurance mentionnée dans le cahier des charges (l'entreprise a une décennale à 1,5 M€ par sinistre et une RC pro à 5 M€).",
+      "type": "piece",
+      "eliminatoire": true,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 16,
+      "citation": "l’attestation d’assurance de responsabilité obligatoire prévue à l’article L. 243-2 du Code des assurances ainsi que toute assurance mentionnée dans le cahier des charges",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Attributaire : attestation de vigilance URSSAF de moins de 6 mois, à renouveler tous les 6 mois.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 16,
+      "citation": "Attestation de vigilance qui doit dater de moins de 6 mois et doit être fournie tous les 6 mois au cours de l’exécution du marché",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Attributaire : RIB pour la gestion financière et comptable.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 16,
+      "citation": "Pour la gestion financière et comptable du marché : un RIB",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Titulaire : fournir tous les 6 mois les attestations du Code du travail, déposées sur la plateforme e-attestations.",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "2601110_ CCAP_MACRO LOT",
+      "page": 10,
+      "citation": "Le titulaire s’engage à fournir tous les 6 mois, à compter de la notification du marché et jusqu’à la fin de l’exécution de celui-ci",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     }
+    ],
+    "dates": [
+     {
+      "nature": "remise",
+      "date": "2026-12-21T17:00:00",
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 1,
+      "citation": "REPONSE ELECTRONIQUE OBLIGATOIRE lundi 21 décembre 2026 à 17h00",
+      "citation_verifiee": true
+     },
+     {
+      "nature": "visite",
+      "date": "2026-11-30T00:00:00",
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 8,
+      "citation": "Du 30 novembre jusqu’à 4 décembre 2026",
+      "citation_verifiee": false
+     },
+     {
+      "nature": "questions",
+      "date": "2026-12-11T17:00:00",
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 8,
+      "citation": "la faculté pour les candidats de poser des questions sur la présente consultation leur est ouverte jusqu’à 10 jours calendaires avant la date limite de remise des offres",
+      "citation_verifiee": false
+     }
+    ],
+    "criteres": [
+     "Prix : 50 % (formule : prix de l'offre la moins disante / prix de l'offre à noter × note maximale)",
+     "Valeur technique : 40 % (I Description des travaux, matériaux et équipements : 40 points ; II Organisation des travaux, site occupé, sécurité, nuisances, plan de chantier : 40 points ; III Qualité du planning et maîtrise des délais : 20 points) ; note technique brute inférieure à 20/40 éliminatoire",
+     "Valeur environnementale de l'offre : 10 % (note descriptive : tri et traçabilité des déchets, réemploi, réduction des consommations, maîtrise des émissions)"
+    ],
+    "pieces_illisibles": [
+     "D1_VBS_DCE_DPGF_Macro-lot1.Vu CE (page 1)",
+     "D2_VBS_DCE_DPGF_Macro-lot2.Vu CE (page 1)",
+     "D3_VBS_DCE_DPGF_Macro-lot 3.Vu CE (page 1)",
+     "D4_VBS_DCE_DPGF_Macro-lot 4.Vu CE (page 1)",
+     "2601110_AE TRAVAUX_Macro-lot1 (page 1)",
+     "2601110_AE TRAVAUX_Macro-lot2 (page 1)",
+     "2601110_AE TRAVAUX_Macro-lot3 (page 1)",
+     "2601110_AE TRAVAUX_Macro-lot4 (page 1)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-01 - Repérages - v2 (page 1)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-02 - Élévation SW (page 1)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-03 - Élévation NE (page 1)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-04 - Élévation NW (page 1)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-05 - Coupe Couloir - Élévation SE (page 1)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-06 - Plan 00 - v2 (page 1)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-07 - Plan 01 (page 1)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-08 - Plan TT (page 1)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-09 - Coupes transversales 1 & 2 (page 1)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-10 - Coupes longitudinales 3 & 4 (page 1)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-16 - Plan des terrains - v2 (page 1)",
+     "F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 2)",
+     "F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 3)",
+     "F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 4)",
+     "F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 5)",
+     "F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 6)",
+     "F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 7)",
+     "F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 8)",
+     "E52_EVP_VBS (OS5)_DCE_PIC (page 1)",
+     "Annexe 1 CCAP Site occupé guide des bonnes pratiques_light (page 1)",
+     "Annexe 1 CCAP Site occupé guide des bonnes pratiques_light (page 2)",
+     "Annexe 1 CCAP Site occupé guide des bonnes pratiques_light (page 3)",
+     "F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 2)",
+     "F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 3)",
+     "F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 4)",
+     "F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 5)",
+     "F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 6)",
+     "F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 7)",
+     "F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 8)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-01 - Repérages - v2 (page 1)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-02 - Élévation SW (page 1)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-03 - Élévation NE (page 1)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-04 - Élévation NW (page 1)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-05 - Coupe Couloir - Élévation SE (page 1)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-06 - Plan 00 - v2 (page 1)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-07 - Plan 01 (page 1)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-08 - Plan TT (page 1)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-09 - Coupes transversales 1 & 2 (page 1)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-10 - Coupes longitudinales 3 & 4 (page 1)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-16 - Plan des terrains - v2 (page 1)"
+    ],
+    "partiel": false,
+    "alertes": [
+     "Éliminatoire non couverte par le profil : « Qualification désamiantage (Qualibat 1552, AFAQ AFNOR ou Global Certification) exigée, sans équivalence. Le tableau des lots et le CCTP lot 1 la rattachent au lot 1 ; le lot 4 ne semble pas concerné. » (2601110_RC_Règlement de consultation p.10) : qualification qualibat absente du profil.",
+     "Éliminatoire à vérifier à la main : « Visite sur site obligatoire, du 30 novembre au 4 décembre 2026. » (2601110_RC_Règlement de consultation p.8) : visite obligatoire sans date à venir vérifiée.",
+     "Éliminatoire à vérifier à la main : « Macro-lot 4 : qualification QUALIFELEC CFMGTI3 (domaines RC, AV et GT, mention FO) pour les courants faibles. L'entreprise détient Qualifelec CFA, qui n'est pas la qualification demandée. » (2601110_RC_Règlement de consultation p.10) : qualifelec au profil, mais la citation contient plusieurs demandes ou un choix.",
+     "Éliminatoire à vérifier à la main : « Macro-lot 4 : QUALIBAT 8721 (perméabilité à l'air des réseaux aérauliques) ou qualification équivalente. L'entreprise ne la détient pas. » (2601110_RC_Règlement de consultation p.10) : qualibat absente du profil, mais un équivalent est accepté.",
+     "Éliminatoire à vérifier à la main : « Chiffre d'affaires annuel moyen dans le domaine, sur 3 exercices, d'au moins 150 000 € HT pour le macro-lot 4 (article X, page 9). » (2601110_RC_Règlement de consultation p.9) : chiffre d'affaires minimum 150 000 €  profil 3 200 000 €, mais seul le texte de l'agent le dit, pas la citation.",
+     "Éliminatoire à vérifier à la main : « Chiffre d'affaires annuel moyen dans le domaine supérieur à 200 000 € HT pour le macro-lot 4 (article XI, page 12) : contradiction avec les 150 000 € de la page 9. » (2601110_RC_Règlement de consultation p.12) : chiffre d'affaires minimum 200 000 €  profil 3 200 000 €, mais seul le texte de l'agent le dit, pas la citation.",
+     "Éliminatoire à vérifier à la main : « Fournir les AIPR (Encadrant et Opérateur) en cours de validité du personnel. » (2601110_RC_Règlement de consultation p.10) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Liste des travaux exécutés sur les cinq dernières années avec attestations de bonne exécution pour les plus importants. » (2601110_RC_Règlement de consultation p.9) : aucune règle du code ne s'applique.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Déclaration des effectifs moyens annuels et du personnel d'encadrement sur trois ans. » (2601110_RC_Règlement de consultation p.9) : effectif d'une catégorie de personnel, que le profil ne donne pas.",
+     "Éliminatoire à vérifier à la main : « Déclarations de banques ou preuve d'assurance des risques professionnels. » (2601110_RC_Règlement de consultation p.9) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « DPGF remise en Excel (.xlsx) et PDF, sinon l'offre peut être déclarée irrégulière. » (2601110_RC_Règlement de consultation p.11) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Note technique brute inférieure à 20 points sur 40 : offre éliminée. » (2601110_RC_Règlement de consultation p.14) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Attributaire : attestation d'assurance de responsabilité décennale et toute assurance mentionnée dans le cahier des charges (l'entreprise a une décennale à 1,5 M€ par sinistre et une RC pro à 5 M€). » (2601110_RC_Règlement de consultation p.16) : assurance décennale au profil, mais le montant demandé n'est pas lu avec certitude ; responsabilité civile professionnelle au profil, mais le montant demandé n'est pas lu avec certitude.",
+     "1 exigence(s) non éliminatoire(s) dont la citation n'a pas été retrouvée.",
+     "La date « visite » du 30/11/2026 (2601110_RC_Règlement de consultation p.8) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+     "La date « questions » du 11/12/2026 (2601110_RC_Règlement de consultation p.8) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+     "Pages scannées non lues dans le D1_VBS_DCE_DPGF_Macro-lot1.Vu CE : p. 1.",
+     "Pages scannées non lues dans le D2_VBS_DCE_DPGF_Macro-lot2.Vu CE : p. 1.",
+     "Pages scannées non lues dans le D3_VBS_DCE_DPGF_Macro-lot 3.Vu CE : p. 1.",
+     "Pages scannées non lues dans le D4_VBS_DCE_DPGF_Macro-lot 4.Vu CE : p. 1.",
+     "Pages scannées non lues dans le 2601110_AE TRAVAUX_Macro-lot1 : p. 1.",
+     "Pages scannées non lues dans le 2601110_AE TRAVAUX_Macro-lot2 : p. 1.",
+     "Pages scannées non lues dans le 2601110_AE TRAVAUX_Macro-lot3 : p. 1.",
+     "Pages scannées non lues dans le 2601110_AE TRAVAUX_Macro-lot4 : p. 1.",
+     "Pages scannées non lues dans le Annexe 1 CCAP Site occupé guide des bonnes pratiques_light : p. 1, 2, 3.",
+     "Pages non lues (plans/annexes graphiques) : TOA_VBS (OS5)_DCE_-Feuille - DCE-01 - Repérages - v2 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-01 - Repérages - v2 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-02 - Élévation SW (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-02 - Élévation SW (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-03 - Élévation NE (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-03 - Élévation NE (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-04 - Élévation NW (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-04 - Élévation NW (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-05 - Coupe Couloir - Élévation SE (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-05 - Coupe Couloir - Élévation SE (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-06 - Plan 00 - v2 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-06 - Plan 00 - v2 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-07 - Plan 01 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-07 - Plan 01 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-08 - Plan TT (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-08 - Plan TT (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-09 - Coupes transversales 1 & 2 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-09 - Coupes transversales 1 & 2 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-10 - Coupes longitudinales 3 & 4 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-10 - Coupes longitudinales 3 & 4 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-16 - Plan des terrains - v2 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-16 - Plan des terrains - v2 (page 1), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 2), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 3), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 4), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 5), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 6), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 7), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 8), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 2), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 3), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 4), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 5), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 6), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 7), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 8), E52_EVP_VBS (OS5)_DCE_PIC (page 1)."
+    ],
+    "alertes_niveau": [
+     {
+      "texte": "Éliminatoire non couverte par le profil : « Qualification désamiantage (Qualibat 1552, AFAQ AFNOR ou Global Certification) exigée, sans équivalence. Le tableau des lots et le CCTP lot 1 la rattachent au lot 1 ; le lot 4 ne semble pas concerné. » (2601110_RC_Règlement de consultation p.10) : qualification qualibat absente du profil.",
+      "niveau": "no-go",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Visite sur site obligatoire, du 30 novembre au 4 décembre 2026. » (2601110_RC_Règlement de consultation p.8) : visite obligatoire sans date à venir vérifiée.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Macro-lot 4 : qualification QUALIFELEC CFMGTI3 (domaines RC, AV et GT, mention FO) pour les courants faibles. L'entreprise détient Qualifelec CFA, qui n'est pas la qualification demandée. » (2601110_RC_Règlement de consultation p.10) : qualifelec au profil, mais la citation contient plusieurs demandes ou un choix.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Macro-lot 4 : QUALIBAT 8721 (perméabilité à l'air des réseaux aérauliques) ou qualification équivalente. L'entreprise ne la détient pas. » (2601110_RC_Règlement de consultation p.10) : qualibat absente du profil, mais un équivalent est accepté.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Chiffre d'affaires annuel moyen dans le domaine, sur 3 exercices, d'au moins 150 000 € HT pour le macro-lot 4 (article X, page 9). » (2601110_RC_Règlement de consultation p.9) : chiffre d'affaires minimum 150 000 €  profil 3 200 000 €, mais seul le texte de l'agent le dit, pas la citation.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Chiffre d'affaires annuel moyen dans le domaine supérieur à 200 000 € HT pour le macro-lot 4 (article XI, page 12) : contradiction avec les 150 000 € de la page 9. » (2601110_RC_Règlement de consultation p.12) : chiffre d'affaires minimum 200 000 €  profil 3 200 000 €, mais seul le texte de l'agent le dit, pas la citation.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Fournir les AIPR (Encadrant et Opérateur) en cours de validité du personnel. » (2601110_RC_Règlement de consultation p.10) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Liste des travaux exécutés sur les cinq dernières années avec attestations de bonne exécution pour les plus importants. » (2601110_RC_Règlement de consultation p.9) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Exigence notée non éliminatoire par l'agent, à vérifier : « Déclaration des effectifs moyens annuels et du personnel d'encadrement sur trois ans. » (2601110_RC_Règlement de consultation p.9) : effectif d'une catégorie de personnel, que le profil ne donne pas.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Déclarations de banques ou preuve d'assurance des risques professionnels. » (2601110_RC_Règlement de consultation p.9) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « DPGF remise en Excel (.xlsx) et PDF, sinon l'offre peut être déclarée irrégulière. » (2601110_RC_Règlement de consultation p.11) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Note technique brute inférieure à 20 points sur 40 : offre éliminée. » (2601110_RC_Règlement de consultation p.14) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Attributaire : attestation d'assurance de responsabilité décennale et toute assurance mentionnée dans le cahier des charges (l'entreprise a une décennale à 1,5 M€ par sinistre et une RC pro à 5 M€). » (2601110_RC_Règlement de consultation p.16) : assurance décennale au profil, mais le montant demandé n'est pas lu avec certitude ; responsabilité civile professionnelle au profil, mais le montant demandé n'est pas lu avec certitude.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "1 exigence(s) non éliminatoire(s) dont la citation n'a pas été retrouvée.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "La date « visite » du 30/11/2026 (2601110_RC_Règlement de consultation p.8) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "La date « questions » du 11/12/2026 (2601110_RC_Règlement de consultation p.8) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le D1_VBS_DCE_DPGF_Macro-lot1.Vu CE : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le D2_VBS_DCE_DPGF_Macro-lot2.Vu CE : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le D3_VBS_DCE_DPGF_Macro-lot 3.Vu CE : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le D4_VBS_DCE_DPGF_Macro-lot 4.Vu CE : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 2601110_AE TRAVAUX_Macro-lot1 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 2601110_AE TRAVAUX_Macro-lot2 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 2601110_AE TRAVAUX_Macro-lot3 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 2601110_AE TRAVAUX_Macro-lot4 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le Annexe 1 CCAP Site occupé guide des bonnes pratiques_light : p. 1, 2, 3.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages non lues (plans/annexes graphiques) : TOA_VBS (OS5)_DCE_-Feuille - DCE-01 - Repérages - v2 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-01 - Repérages - v2 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-02 - Élévation SW (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-02 - Élévation SW (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-03 - Élévation NE (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-03 - Élévation NE (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-04 - Élévation NW (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-04 - Élévation NW (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-05 - Coupe Couloir - Élévation SE (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-05 - Coupe Couloir - Élévation SE (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-06 - Plan 00 - v2 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-06 - Plan 00 - v2 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-07 - Plan 01 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-07 - Plan 01 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-08 - Plan TT (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-08 - Plan TT (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-09 - Coupes transversales 1 & 2 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-09 - Coupes transversales 1 & 2 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-10 - Coupes longitudinales 3 & 4 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-10 - Coupes longitudinales 3 & 4 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-16 - Plan des terrains - v2 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-16 - Plan des terrains - v2 (page 1), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 2), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 3), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 4), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 5), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 6), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 7), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 8), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 2), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 3), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 4), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 5), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 6), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 7), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 8), E52_EVP_VBS (OS5)_DCE_PIC (page 1).",
+      "niveau": "info",
+      "bloquante": false
+     }
+    ],
+    "nb_etapes": 2,
+    "cout_usd": 0.2863,
+    "duree_s": 86.7230959580047,
+    "modele": "claude-sonnet-5-5",
+    "date_reference": "2026-11-22",
+    "analyse_id": "65a56bd0e39142f5bcbe12a020fa2d18"
+   },
+   "trace": {
+    "analyse_id": "65a56bd0e39142f5bcbe12a020fa2d18",
+    "modele": "claude-sonnet-5-5",
+    "debut": "2026-11-30T13:36:55.096439+00:00",
+    "fin": "2026-11-30T13:38:21.818523+00:00",
+    "nb_etapes": 2,
+    "cout_usd": 0.2863,
+    "raison_arret": "termine",
+    "decision": "no-go"
+   },
+   "etapes": [
+    {
+     "n": 1,
+     "outil": "fixe_appel_1",
+     "entree": {
+      "pages": 20
+     },
+     "sortie": "{\"exigences\": [{\"texte\": \"Réponse électronique obligatoire via Maximilien (plis papier, fax ou e-mail refusés ; seule copie de sauvegarde admise).\", \"type\": \"administratif\", \"eliminatoire\": false, \"piece\": \"2601110_RC_Règlement de consultation\", \"page\": 14, \"citation\": \"Les documents relatifs à la…",
+     "jetons_entree": 22381,
+     "jetons_sortie": 8566,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.130422,
+     "duree_s": 48.25277500000084
+    },
+    {
+     "n": 2,
+     "outil": "fixe_appel_2",
+     "entree": {
+      "pages": 9
+     },
+     "sortie": "{\"exigences\": [{\"texte\": \"Réponse électronique obligatoire via Maximilien (plis papier, fax ou e-mail refusés ; seule copie de sauvegarde admise).\", \"type\": \"administratif\", \"eliminatoire\": false, \"piece\": \"2601110_RC_Règlement de consultation\", \"page\": 14, \"citation\": \"Les documents relatifs à la…",
+     "jetons_entree": 42449,
+     "jetons_sortie": 7098,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.155878,
+     "duree_s": 38.44915391597897
+    }
+   ],
+   "memoire": null
+  },
+  "agent": {
+   "methode": "agent",
+   "analyse": {
+    "idweb": "26-113172",
+    "decision": "a_verifier",
+    "decision_agent": "a_verifier",
+    "raisons": [
+     "Seul le macro-lot 4 concerne l'entreprise : il couvre l'électricité (lot 7) ET le chauffage-ventilation (lot 8). L'offre doit couvrir les deux lots (réponse n°3 et n°5 aux questions). L'entreprise ne fait pas de CVC : il lui faut un cotraitant ou un sous-traitant CVC.",
+     "Qualifelec E2 exigée pour les courants forts : l'entreprise l'a.",
+     "Qualifelec CFMGTI3 (RC, AV, GT, mention FO) exigée pour les courants faibles : l'entreprise a Qualifelec CFA, qui n'est pas clairement équivalent. À vérifier, ainsi que la mention FO et l'attestation SSI I7.F7 demandée au CCTP.",
+     "QUALIBAT 8721 (perméabilité à l'air des réseaux aérauliques) : l'entreprise ne l'a pas. À couvrir par un partenaire CVC ou par une qualification équivalente.",
+     "Chiffre d'affaires : 3,2 M€ contre un minimum de 150 000 € (RC p.9) ou 200 000 € (RC p.12, incohérence entre les deux pages). Le critère est respecté dans les deux cas.",
+     "Assurances : RC pro 5 M€ (minimum CCAP 4,5 M€ par sinistre en cours de travaux) et décennale 1,5 M€ en cours de validité. À confirmer : l'attestation doit montrer l'étendue des garanties, dont 0,5 M€ de dommages immatériels purs et 3 M€ de RC après travaux.",
+     "Visite sur site obligatoire entre le 30/11 et le 4/12/2026 (créneaux de 10h à 11h30 les 30/11, 3/12 et 4/12), à réserver via la messagerie Maximilien. L'attestation de visite est à joindre à l'offre : sans elle, l'offre est éliminée.",
+     "Remise des offres le 21/12/2026 à 17h00 selon le RC (29 jours après la date de référence). L'annonce indique 15h00 : retenir 15h00 par prudence. Les questions sont possibles jusqu'au 11/12/2026.",
+     "Références : le gymnase du collège Pablo Neruda (410 k€, 2023) et le lycée Gustave Eiffel (Région IDF, 145 k€) sont proches. L'acte d'engagement du macro-lot 4 est illisible (.doc).",
+     "Critères : prix 50 %, valeur technique 40 % (éliminatoire sous 20/40), valeur environnementale 10 %. Chantier en site occupé, délai de 8 mois, début des travaux prévu le 01/03/2027."
+    ],
+    "exigences": [
+     {
+      "texte": "Visite sur site obligatoire (30 nov. au 4 déc. 2026), attestation à insérer dans l'offre",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 8,
+      "citation": "5) Réalisation d’une visite sur site :    ☒ oui (obligatoire)",
+      "citation_verifiee": true,
+      "couverte_par_profil": true
+     },
+     {
+      "texte": "Macro-lot 4 : Qualifelec E2 exigée pour les courants forts",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 10,
+      "citation": "QUALIFELEC E2 pour les courants forts",
+      "citation_verifiee": true,
+      "couverte_par_profil": true
+     },
+     {
+      "texte": "Macro-lot 4 : Qualifelec CFMGTI3 (RC, AV, GT, mention FO) exigée pour les courants faibles",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 10,
+      "citation": "QUALIFELEC CFMGTI3, domaines RC, AV et GT, mention FO, pour les courants faibles",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Macro-lot 4 : QUALIBAT 8721 (perméabilité à l'air des réseaux aérauliques) ou équivalent",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 10,
+      "citation": "QUALIBAT 8721 pour les mesures de perméabilité à l’air des réseaux aérauliques, ou qualifications équivalentes.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Chiffre d'affaires annuel moyen dans le domaine, macro-lot 4 : ≥ 150 000 € HT (RC p.9) mais 200 000 € HT à l'article XI (incohérence)",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 12,
+      "citation": "Macro Lot 4 : 200 000 € HT",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "L'offre sur un macro-lot doit couvrir les deux lots (macro-lot 4 = électricité + chauffage/ventilation)",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "2601110_QR_SERIE 2_v.25 11 2026 ",
+      "page": 2,
+      "citation": "Pour chaque macro-lot auquel vous soumissionnez, votre offre doit couvrir les deux lots qui le composent.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Assurance RC en cours de travaux : second-œuvre et lots techniques ≥ 4,5 M€ par sinistre (corporels, matériels, immatériels consécutifs)",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601110_ CCAP_MACRO LOT",
+      "page": 45,
+      "citation": "dommages corporels, matériels et immatériels consécutifs : 4,5 millions €",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Attestation d'assurance décennale à fournir par l'attributaire",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 16,
+      "citation": "l’attestation d’assurance de responsabilité obligatoire prévue à l’article L. 243-2 du Code des assurances",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "DPGF à remettre en Excel et PDF, complétée de façon exhaustive",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 11,
+      "citation": "La DPGF devra obligatoirement être remise simultanément aux formats Excel (.xlsx) et PDF, dûment complétés.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Mémoire technique et environnemental, planning, attestation de visite à joindre à l'offre",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 11,
+      "citation": "Le mémoire technique et environnemental répondent à chacun des critères et sous-critères définis à l’article XII.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Note technique brute < 20/40 : offre éliminée",
+      "type": "critere",
+      "eliminatoire": true,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 14,
+      "citation": "Toute offre obtenant une note technique brute strictement inférieure à 20 points sur 40, avant application de la formule de recalcul des notes techniques, sera éliminée.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Courants faibles du CCTP lot 7 : mêmes qualifications Qualifelec (E2, CFMGTI 3 RC/AV/GT/FO) et attestation SSI I7.F7",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "C7_ALT_VBS (OS5)_DCE_CCTP_LOT 07_CFO CFA Macro lot 4",
+      "page": 6,
+      "citation": "SSI : Attestation I7.F7.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     }
+    ],
+    "dates": [
+     {
+      "nature": "remise",
+      "date": "2026-12-21T17:00:00",
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 1,
+      "citation": "lundi 21 décembre 2026 à 17h00",
+      "citation_verifiee": true
+     },
+     {
+      "nature": "visite",
+      "date": "2026-12-04T00:00:00",
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 8,
+      "citation": "Du 30 novembre jusqu’à 4 décembre 2026",
+      "citation_verifiee": true
+     },
+     {
+      "nature": "questions",
+      "date": "2026-12-11T17:00:00",
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 8,
+      "citation": "jusqu’à 10 jours calendaires avant la date limite de remise des offres",
+      "citation_verifiee": false
+     }
+    ],
+    "criteres": [
+     "Prix 50 % ; Valeur technique 40 % (description des travaux 40, organisation 40, planning 20 sur 100 ; note éliminatoire < 20/40) ; Valeur environnementale 10 %"
+    ],
+    "pieces_illisibles": [
+     "D1_VBS_DCE_DPGF_Macro-lot1.Vu CE (page 1)",
+     "D2_VBS_DCE_DPGF_Macro-lot2.Vu CE (page 1)",
+     "D3_VBS_DCE_DPGF_Macro-lot 3.Vu CE (page 1)",
+     "D4_VBS_DCE_DPGF_Macro-lot 4.Vu CE (page 1)",
+     "2601110_AE TRAVAUX_Macro-lot1 (page 1)",
+     "2601110_AE TRAVAUX_Macro-lot2 (page 1)",
+     "2601110_AE TRAVAUX_Macro-lot3 (page 1)",
+     "2601110_AE TRAVAUX_Macro-lot4 (page 1)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-01 - Repérages - v2 (page 1)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-02 - Élévation SW (page 1)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-03 - Élévation NE (page 1)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-04 - Élévation NW (page 1)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-05 - Coupe Couloir - Élévation SE (page 1)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-06 - Plan 00 - v2 (page 1)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-07 - Plan 01 (page 1)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-08 - Plan TT (page 1)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-09 - Coupes transversales 1 & 2 (page 1)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-10 - Coupes longitudinales 3 & 4 (page 1)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-16 - Plan des terrains - v2 (page 1)",
+     "F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 2)",
+     "F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 3)",
+     "F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 4)",
+     "F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 5)",
+     "F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 6)",
+     "F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 7)",
+     "F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 8)",
+     "E52_EVP_VBS (OS5)_DCE_PIC (page 1)",
+     "Annexe 1 CCAP Site occupé guide des bonnes pratiques_light (page 1)",
+     "Annexe 1 CCAP Site occupé guide des bonnes pratiques_light (page 2)",
+     "Annexe 1 CCAP Site occupé guide des bonnes pratiques_light (page 3)",
+     "F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 2)",
+     "F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 3)",
+     "F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 4)",
+     "F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 5)",
+     "F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 6)",
+     "F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 7)",
+     "F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 8)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-01 - Repérages - v2 (page 1)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-02 - Élévation SW (page 1)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-03 - Élévation NE (page 1)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-04 - Élévation NW (page 1)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-05 - Coupe Couloir - Élévation SE (page 1)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-06 - Plan 00 - v2 (page 1)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-07 - Plan 01 (page 1)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-08 - Plan TT (page 1)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-09 - Coupes transversales 1 & 2 (page 1)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-10 - Coupes longitudinales 3 & 4 (page 1)",
+     "TOA_VBS (OS5)_DCE_-Feuille - DCE-16 - Plan des terrains - v2 (page 1)"
+    ],
+    "partiel": false,
+    "alertes": [
+     "Éliminatoire à vérifier à la main : « Macro-lot 4 : Qualifelec CFMGTI3 (RC, AV, GT, mention FO) exigée pour les courants faibles » (2601110_RC_Règlement de consultation p.10) : qualifelec au profil, mais la citation contient plusieurs demandes ou un choix.",
+     "Éliminatoire à vérifier à la main : « Macro-lot 4 : QUALIBAT 8721 (perméabilité à l'air des réseaux aérauliques) ou équivalent » (2601110_RC_Règlement de consultation p.10) : qualibat absente du profil, mais un équivalent est accepté.",
+     "Éliminatoire à vérifier à la main : « Chiffre d'affaires annuel moyen dans le domaine, macro-lot 4 : ≥ 150 000 € HT (RC p.9) mais 200 000 € HT à l'article XI (incohérence) » (2601110_RC_Règlement de consultation p.12) : chiffre d'affaires minimum 150 000 €  profil 3 200 000 €, mais seul le texte de l'agent le dit, pas la citation.",
+     "Éliminatoire à vérifier à la main : « Assurance RC en cours de travaux : second-œuvre et lots techniques ≥ 4,5 M€ par sinistre (corporels, matériels, immatériels consécutifs) » (2601110_ CCAP_MACRO LOT p.45) : responsabilité civile professionnelle au profil, mais la police demandée n'est pas la même.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Attestation d'assurance décennale à fournir par l'attributaire » (2601110_RC_Règlement de consultation p.16) : assurance décennale au profil, mais seul le texte de l'agent le dit, pas la citation.",
+     "Éliminatoire à vérifier à la main : « Note technique brute < 20/40 : offre éliminée » (2601110_RC_Règlement de consultation p.14) : aucune règle du code ne s'applique.",
+     "La date « questions » du 11/12/2026 (2601110_RC_Règlement de consultation p.8) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+     "Visite obligatoire à faire le 04/12/2026 (2601110_RC_Règlement de consultation p.8).",
+     "Pages scannées non lues dans le D1_VBS_DCE_DPGF_Macro-lot1.Vu CE : p. 1.",
+     "Pages scannées non lues dans le D2_VBS_DCE_DPGF_Macro-lot2.Vu CE : p. 1.",
+     "Pages scannées non lues dans le D3_VBS_DCE_DPGF_Macro-lot 3.Vu CE : p. 1.",
+     "Pages scannées non lues dans le D4_VBS_DCE_DPGF_Macro-lot 4.Vu CE : p. 1.",
+     "Pages scannées non lues dans le 2601110_AE TRAVAUX_Macro-lot1 : p. 1.",
+     "Pages scannées non lues dans le 2601110_AE TRAVAUX_Macro-lot2 : p. 1.",
+     "Pages scannées non lues dans le 2601110_AE TRAVAUX_Macro-lot3 : p. 1.",
+     "Pages scannées non lues dans le 2601110_AE TRAVAUX_Macro-lot4 : p. 1.",
+     "Pages scannées non lues dans le Annexe 1 CCAP Site occupé guide des bonnes pratiques_light : p. 1, 2, 3.",
+     "Pages non lues (plans/annexes graphiques) : TOA_VBS (OS5)_DCE_-Feuille - DCE-01 - Repérages - v2 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-01 - Repérages - v2 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-02 - Élévation SW (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-02 - Élévation SW (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-03 - Élévation NE (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-03 - Élévation NE (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-04 - Élévation NW (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-04 - Élévation NW (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-05 - Coupe Couloir - Élévation SE (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-05 - Coupe Couloir - Élévation SE (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-06 - Plan 00 - v2 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-06 - Plan 00 - v2 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-07 - Plan 01 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-07 - Plan 01 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-08 - Plan TT (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-08 - Plan TT (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-09 - Coupes transversales 1 & 2 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-09 - Coupes transversales 1 & 2 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-10 - Coupes longitudinales 3 & 4 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-10 - Coupes longitudinales 3 & 4 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-16 - Plan des terrains - v2 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-16 - Plan des terrains - v2 (page 1), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 2), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 3), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 4), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 5), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 6), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 7), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 8), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 2), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 3), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 4), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 5), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 6), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 7), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 8), E52_EVP_VBS (OS5)_DCE_PIC (page 1)."
+    ],
+    "alertes_niveau": [
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Macro-lot 4 : Qualifelec CFMGTI3 (RC, AV, GT, mention FO) exigée pour les courants faibles » (2601110_RC_Règlement de consultation p.10) : qualifelec au profil, mais la citation contient plusieurs demandes ou un choix.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Macro-lot 4 : QUALIBAT 8721 (perméabilité à l'air des réseaux aérauliques) ou équivalent » (2601110_RC_Règlement de consultation p.10) : qualibat absente du profil, mais un équivalent est accepté.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Chiffre d'affaires annuel moyen dans le domaine, macro-lot 4 : ≥ 150 000 € HT (RC p.9) mais 200 000 € HT à l'article XI (incohérence) » (2601110_RC_Règlement de consultation p.12) : chiffre d'affaires minimum 150 000 €  profil 3 200 000 €, mais seul le texte de l'agent le dit, pas la citation.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Assurance RC en cours de travaux : second-œuvre et lots techniques ≥ 4,5 M€ par sinistre (corporels, matériels, immatériels consécutifs) » (2601110_ CCAP_MACRO LOT p.45) : responsabilité civile professionnelle au profil, mais la police demandée n'est pas la même.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Exigence notée non éliminatoire par l'agent, à vérifier : « Attestation d'assurance décennale à fournir par l'attributaire » (2601110_RC_Règlement de consultation p.16) : assurance décennale au profil, mais seul le texte de l'agent le dit, pas la citation.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Note technique brute < 20/40 : offre éliminée » (2601110_RC_Règlement de consultation p.14) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "La date « questions » du 11/12/2026 (2601110_RC_Règlement de consultation p.8) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Visite obligatoire à faire le 04/12/2026 (2601110_RC_Règlement de consultation p.8).",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le D1_VBS_DCE_DPGF_Macro-lot1.Vu CE : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le D2_VBS_DCE_DPGF_Macro-lot2.Vu CE : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le D3_VBS_DCE_DPGF_Macro-lot 3.Vu CE : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le D4_VBS_DCE_DPGF_Macro-lot 4.Vu CE : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 2601110_AE TRAVAUX_Macro-lot1 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 2601110_AE TRAVAUX_Macro-lot2 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 2601110_AE TRAVAUX_Macro-lot3 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 2601110_AE TRAVAUX_Macro-lot4 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le Annexe 1 CCAP Site occupé guide des bonnes pratiques_light : p. 1, 2, 3.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages non lues (plans/annexes graphiques) : TOA_VBS (OS5)_DCE_-Feuille - DCE-01 - Repérages - v2 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-01 - Repérages - v2 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-02 - Élévation SW (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-02 - Élévation SW (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-03 - Élévation NE (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-03 - Élévation NE (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-04 - Élévation NW (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-04 - Élévation NW (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-05 - Coupe Couloir - Élévation SE (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-05 - Coupe Couloir - Élévation SE (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-06 - Plan 00 - v2 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-06 - Plan 00 - v2 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-07 - Plan 01 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-07 - Plan 01 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-08 - Plan TT (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-08 - Plan TT (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-09 - Coupes transversales 1 & 2 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-09 - Coupes transversales 1 & 2 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-10 - Coupes longitudinales 3 & 4 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-10 - Coupes longitudinales 3 & 4 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-16 - Plan des terrains - v2 (page 1), TOA_VBS (OS5)_DCE_-Feuille - DCE-16 - Plan des terrains - v2 (page 1), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 2), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 3), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 4), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 5), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 6), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 7), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 8), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 2), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 3), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 4), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 5), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 6), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 7), F7_Annexe_TOA_VBS_V-DIA (OS-5)-8_Etat des lieux photo (page 8), E52_EVP_VBS (OS5)_DCE_PIC (page 1).",
+      "niveau": "info",
+      "bloquante": false
+     }
+    ],
+    "nb_etapes": 32,
+    "cout_usd": 0.19585019999999997,
+    "duree_s": 46.07509795803344,
+    "modele": "claude-sonnet-5-5",
+    "date_reference": "2026-11-22",
+    "analyse_id": "504f1d31d5a340eab45e1d17d7a031f8"
+   },
+   "trace": {
+    "analyse_id": "504f1d31d5a340eab45e1d17d7a031f8",
+    "modele": "claude-sonnet-5-5",
+    "debut": "2026-11-30T13:03:56.225979+00:00",
+    "fin": "2026-11-30T13:04:42.300786+00:00",
+    "nb_etapes": 32,
+    "cout_usd": 0.19585019999999997,
+    "raison_arret": "termine",
+    "decision": "a_verifier"
+   },
+   "etapes": [
+    {
+     "n": 1,
+     "outil": "lister_pieces",
+     "entree": {},
+     "sortie": "- 2601110_ CCAP_MACRO LOT : 49 page(s)\n- 2601110_AE TRAVAUX_Macro-lot1 : 1 page(s)\n- 2601110_AE TRAVAUX_Macro-lot2 : 1 page(s)\n- 2601110_AE TRAVAUX_Macro-lot3 : 1 page(s)\n- 2601110_AE TRAVAUX_Macro-lot4 : 1 page(s)\n- 2601110_QR_SERIE 2_v.25 11 2026  : 4 page(s)\n- 2601110_RC_Règlement de consultatio…",
+     "jetons_entree": 540,
+     "jetons_sortie": 55,
+     "jetons_cache_lus": 3469,
+     "cout_usd": 0.0022449,
+     "duree_s": 0.7531090410193428
+    },
+    {
+     "n": 2,
+     "outil": "consulter_profil",
+     "entree": {},
+     "sortie": "Entreprise : Volta Bièvre (Arcueil (Val-de-Marne)), 25 salariés, chiffre d'affaires 3200000 €\nMétiers : électricité générale (courants forts) ; courants faibles (réseaux informatiques, contrôle d'accès, vidéosurveillance et vidéoprotection, alarmes intrusion et incendie) ; éclairage public et éclai…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 2.2499996703118086e-05
+    },
+    {
+     "n": 3,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "2601110_RC_Règlement de consultation",
+      "debut": 1,
+      "fin": 5
+     },
+     "sortie": "<piece nom=\"2601110_RC_Règlement de consultation\" page=\"1\">\nConsultation n°2601110 \nRèglement de la consultation  \nPage 1 sur 20 \n \n \nMaître \nde l’ouvrage \n \n \nPôle Lycées – Direction des opérations \n \n2, rue Simone Veil 93400 Saint-Ouen-sur-Seine \n \n \n \nMandataire \n \nAgissant au nom \net pour le co…",
+     "jetons_entree": 3014,
+     "jetons_sortie": 108,
+     "jetons_cache_lus": 4005,
+     "cout_usd": 0.0090145,
+     "duree_s": 1.011809833929874
+    },
+    {
+     "n": 4,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "2601110_RC_Règlement de consultation",
+      "debut": 6,
+      "fin": 10
+     },
+     "sortie": "<piece nom=\"2601110_RC_Règlement de consultation\" page=\"6\">\nConsultation n°2601110 \nRèglement de la consultation  \nPage 6 sur 20 \n \nGymnase existant \n112 avenue Le Foll  \n94290 Villeneuve-le-Roi.   \n \nArticle V – Caractéristiques principales  \n1) Nature et étendue (travaux)  \n \nLes travaux comprenn…",
+     "jetons_entree": 2724,
+     "jetons_sortie": 144,
+     "jetons_cache_lus": 7017,
+     "cout_usd": 0.0089507,
+     "duree_s": 1.1936075420235284
+    },
+    {
+     "n": 5,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "2601110_RC_Règlement de consultation",
+      "debut": 11,
+      "fin": 15
+     },
+     "sortie": "<piece nom=\"2601110_RC_Règlement de consultation\" page=\"11\">\nConsultation n°2601110 \nRèglement de la consultation  \nPage 11 sur 20 \n \nCes qualifications ne peuvent pas faire l’objet d’équivalence. \n \n \n \n•  Pour justifier de ses capacités professionnelles, techniques ou financières, une entreprise…",
+     "jetons_entree": 6194,
+     "jetons_sortie": 193,
+     "jetons_cache_lus": 9739,
+     "cout_usd": 0.018387900000000002,
+     "duree_s": 1.6339742499403656
+    },
+    {
+     "n": 6,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "2601110_RC_Règlement de consultation",
+      "debut": 16,
+      "fin": 18
+     },
+     "sortie": "<piece nom=\"2601110_RC_Règlement de consultation\" page=\"16\">\nConsultation n°2601110 \nRèglement de la consultation  \nPage 16 sur 20 \n \na)  Pour les personnes soumises à l’obligation d’assurance de responsabilité décennale prévue à l’article L. \n241-1 du Code des assurances, l’attestation d’assurance…",
+     "jetons_entree": 6968,
+     "jetons_sortie": 277,
+     "jetons_cache_lus": 15931,
+     "cout_usd": 0.0217821,
+     "duree_s": 2.0276936250156723
+    },
+    {
+     "n": 7,
+     "outil": "chercher",
+     "entree": {
+      "texte": "assurance responsabilité civile décennale montant garantie"
+     },
+     "sortie": "<piece nom=\"2601110_ CCAP_MACRO LOT\" page=\"46\">\ncée Marianne (94) B - RC après travaux Le titulaire doit justifier, en outre, de la souscription de garanties couvrant les conséquences pécuniaires de la responsabilité civile qu’il est susceptible d’encourir vis-à-vis des tiers et du maître d’ouvrage…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.002959958976134658
+    },
+    {
+     "n": 8,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "2601110_ CCAP_MACRO LOT",
+      "debut": 45,
+      "fin": 46
+     },
+     "sortie": "<piece nom=\"2601110_ CCAP_MACRO LOT\" page=\"45\">\nCahier des clauses administratives particulières \nMarché de travaux \nGymnase Lycée Marianne (94) \n \n8.6.2 Garantie particulière de fonctionnement des installations de haute technicité \n \nSans objet. \n \n8.6.3 Garantie particulière des espaces verts…",
+     "jetons_entree": 4198,
+     "jetons_sortie": 334,
+     "jetons_cache_lus": 22897,
+     "cout_usd": 0.0161237,
+     "duree_s": 2.1026997920125723
+    },
+    {
+     "n": 9,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "2601110_AE TRAVAUX_Macro-lot4",
+      "debut": 1,
+      "fin": 1
+     },
+     "sortie": "<piece nom=\"2601110_AE TRAVAUX_Macro-lot4\" page=\"1\">\n[page illisible ou sans texte : image ou scan] [illisible : type de fichier non géré (.doc)]\n</piece>",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.1582975275814533e-05
+    },
+    {
+     "n": 10,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "2601110_QR_SERIE 2_v.25 11 2026 ",
+      "debut": 1,
+      "fin": 4
+     },
+     "sortie": "<piece nom=\"2601110_QR_SERIE 2_v.25 11 2026 \" page=\"1\">\nREPONSES AUX QUESTIONS DES \nCANDIDATS \n \n \nOpération suivie par : Youssef SAADI  \n \n \nEtablissement \nLycée Marianne \n  94 – Villeneuve-le-Roi  \nOpération  \nRénovation thermique \n \nObjet \nTravaux de rénovation du gymnase existant \nau lycée Mari…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 2.1874962840229273e-05
+    },
+    {
+     "n": 11,
+     "outil": "chercher",
+     "entree": {
+      "texte": "Qualifelec"
+     },
+     "sortie": "<piece nom=\"C7_ALT_VBS (OS5)_DCE_CCTP_LOT 07_CFO CFA Macro lot 4\" page=\"6\">\nénérale, toutes sujétions liées aux travaux que l'entreprise réalisera. 1.3 Qualifications requises QUALIFELEC (exécutant) : Classe 3 : 11 ≤ effectif ≤ 49 (par défaut) - Electricité courants forts : QUALIFELEC E2 ; - Electr…",
+     "jetons_entree": 6552,
+     "jetons_sortie": 392,
+     "jetons_cache_lus": 27093,
+     "cout_usd": 0.0230083,
+     "duree_s": 2.6215804589446634
+    },
+    {
+     "n": 12,
+     "outil": "chercher",
+     "entree": {
+      "texte": "visite obligatoire attestation"
+     },
+     "sortie": "<piece nom=\"2601110_RC_Règlement de consultation\" page=\"8\">\nConsultation n°2601110 Règlement de la consultation Page 8 sur 20 5) Réalisation d’une visite sur site : ☒ oui (obligatoire) Du 30 novembre jusqu’à 4 décembre 2026 La réalisation de la visite sur site donne lieu à la délivrance d’une attes…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.0033767910208553076
+    },
+    {
+     "n": 13,
+     "outil": "calculer_delai",
+     "entree": {
+      "date_iso": "2026-12-21"
+     },
+     "sortie": "29 jours entre le 2026-11-22 (date de référence) et le 2026-12-21",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 9.541981853544712e-06
+    },
+    {
+     "n": 14,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "C7_ALT_VBS (OS5)_DCE_CCTP_LOT 07_CFO CFA Macro lot 4",
+      "debut": 6,
+      "fin": 6
+     },
+     "sortie": "<piece nom=\"C7_ALT_VBS (OS5)_DCE_CCTP_LOT 07_CFO CFA Macro lot 4\" page=\"6\">\nRénovation du gymnase existant - Lycée Marianne – Villeneuve-le-Roi \nPHASE DCE \nDescriptif des travaux - CFO - CFA - 0 \n \nALTO Ingénierie  CHCO - XACA   \n09/06/2026 \n   \n \n \n6 \n1.2.3 Prestations diverses \nL’ensemble des pre…",
+     "jetons_entree": 2115,
+     "jetons_sortie": 215,
+     "jetons_cache_lus": 33643,
+     "cout_usd": 0.0108008,
+     "duree_s": 1.5436656259698793
+    },
+    {
+     "n": 15,
+     "outil": "chercher_references",
+     "entree": {
+      "sujet": "rénovation électrique gymnase lycée courants forts courants faibles chauffage ventilation"
+     },
+     "sortie": "- Électricité de l'extension de l'école maternelle Les Bleuets (Ville de Créteil, 2024, 168000 €) : Électricité courants forts et faibles d'une extension de 4 classes, réseau informatique et interphonie.\n- Électricité de la construction du gymnase du collège Pablo Neruda (Département du Val-de-Marn…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.0005624159821309149
+    },
+    {
+     "n": 16,
+     "outil": "noter_date",
+     "entree": {
+      "nature": "remise",
+      "date": "2026-12-21T17:00:00",
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 1,
+      "citation": "lundi 21 décembre 2026 à 17h00"
+     },
+     "sortie": "Date notée (1 au total).",
+     "jetons_entree": 1748,
+     "jetons_sortie": 2989,
+     "jetons_cache_lus": 35756,
+     "cout_usd": 0.037834599999999996,
+     "duree_s": 17.034259541076608
+    },
+    {
+     "n": 17,
+     "outil": "noter_date",
+     "entree": {
+      "nature": "visite",
+      "date": "2026-12-04T00:00:00",
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 8,
+      "citation": "Du 30 novembre jusqu’à 4 décembre 2026"
+     },
+     "sortie": "Date notée (2 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 5.77080063521862e-05
+    },
+    {
+     "n": 18,
+     "outil": "noter_date",
+     "entree": {
+      "nature": "questions",
+      "date": "2026-12-11T17:00:00",
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 8,
+      "citation": "jusqu’à 10 jours calendaires avant la date limite de remise des offres"
+     },
+     "sortie": "Date notée (3 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 2.8834037948399782e-05
+    },
+    {
+     "n": 19,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Visite sur site obligatoire (30 nov. au 4 déc. 2026), attestation à insérer dans l'offre",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 8,
+      "citation": "5) Réalisation d’une visite sur site :    ☒ oui (obligatoire)"
+     },
+     "sortie": "Exigence notée (1 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 3.429199568927288e-05
+    },
+    {
+     "n": 20,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Macro-lot 4 : Qualifelec E2 exigée pour les courants forts",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 10,
+      "citation": "QUALIFELEC E2 pour les courants forts"
+     },
+     "sortie": "Exigence notée (2 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.733400858938694e-05
+    },
+    {
+     "n": 21,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Macro-lot 4 : Qualifelec CFMGTI3 (RC, AV, GT, mention FO) exigée pour les courants faibles",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 10,
+      "citation": "QUALIFELEC CFMGTI3, domaines RC, AV et GT, mention FO, pour les courants faibles"
+     },
+     "sortie": "Exigence notée (3 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 3.9041973650455475e-05
+    },
+    {
+     "n": 22,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Macro-lot 4 : QUALIBAT 8721 (perméabilité à l'air des réseaux aérauliques) ou équivalent",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 10,
+      "citation": "QUALIBAT 8721 pour les mesures de perméabilité à l’air des réseaux aérauliques, ou qualifications équivalentes."
+     },
+     "sortie": "Exigence notée (4 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.9082974176853895e-05
+    },
+    {
+     "n": 23,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Chiffre d'affaires annuel moyen dans le domaine, macro-lot 4 : ≥ 150 000 € HT (RC p.9) mais 200 000 € HT à l'article XI (incohérence)",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 12,
+      "citation": "Macro Lot 4 : 200 000 € HT"
+     },
+     "sortie": "Exigence notée (5 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.2749980669468641e-05
+    },
+    {
+     "n": 24,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "L'offre sur un macro-lot doit couvrir les deux lots (macro-lot 4 = électricité + chauffage/ventilation)",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "2601110_QR_SERIE 2_v.25 11 2026 ",
+      "page": 2,
+      "citation": "Pour chaque macro-lot auquel vous soumissionnez, votre offre doit couvrir les deux lots qui le composent."
+     },
+     "sortie": "Exigence notée (6 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.12500274553895e-05
+    },
+    {
+     "n": 25,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Assurance RC en cours de travaux : second-œuvre et lots techniques ≥ 4,5 M€ par sinistre (corporels, matériels, immatériels consécutifs)",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601110_ CCAP_MACRO LOT",
+      "page": 45,
+      "citation": "dommages corporels, matériels et immatériels consécutifs : 4,5 millions €"
+     },
+     "sortie": "Exigence notée (7 au total).",
+     "jetons_entree": 3345,
+     "jetons_sortie": 1653,
+     "jetons_cache_lus": 37502,
+     "cout_usd": 0.0286417,
+     "duree_s": 8.629235707980115
+    },
+    {
+     "n": 26,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Attestation d'assurance décennale à fournir par l'attributaire",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 16,
+      "citation": "l’attestation d’assurance de responsabilité obligatoire prévue à l’article L. 243-2 du Code des assurances"
+     },
+     "sortie": "Exigence notée (8 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 3.812497016042471e-05
+    },
+    {
+     "n": 27,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "DPGF à remettre en Excel et PDF, complétée de façon exhaustive",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 11,
+      "citation": "La DPGF devra obligatoirement être remise simultanément aux formats Excel (.xlsx) et PDF, dûment complétés."
+     },
+     "sortie": "Exigence notée (9 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.999997766688466e-05
+    },
+    {
+     "n": 28,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Mémoire technique et environnemental, planning, attestation de visite à joindre à l'offre",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 11,
+      "citation": "Le mémoire technique et environnemental répondent à chacun des critères et sous-critères définis à l’article XII."
+     },
+     "sortie": "Exigence notée (10 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 2.212502295151353e-05
+    },
+    {
+     "n": 29,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Note technique brute < 20/40 : offre éliminée",
+      "type": "critere",
+      "eliminatoire": true,
+      "piece": "2601110_RC_Règlement de consultation",
+      "page": 14,
+      "citation": "Toute offre obtenant une note technique brute strictement inférieure à 20 points sur 40, avant application de la formule de recalcul des notes techniques, sera éliminée."
+     },
+     "sortie": "Exigence notée (11 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.2749980669468641e-05
+    },
+    {
+     "n": 30,
+     "outil": "noter_critere",
+     "entree": {
+      "texte": "Prix 50 % ; Valeur technique 40 % (description des travaux 40, organisation 40, planning 20 sur 100 ; note éliminatoire < 20/40) ; Valeur environnementale 10 %"
+     },
+     "sortie": "Critère noté (1 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.550000160932541e-05
+    },
+    {
+     "n": 31,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Courants faibles du CCTP lot 7 : mêmes qualifications Qualifelec (E2, CFMGTI 3 RC/AV/GT/FO) et attestation SSI I7.F7",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "C7_ALT_VBS (OS5)_DCE_CCTP_LOT 07_CFO CFA Macro lot 4",
+      "page": 6,
+      "citation": "SSI : Attestation I7.F7."
+     },
+     "sortie": "Exigence notée (12 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 4.6291970647871494e-05
+    },
+    {
+     "n": 32,
+     "outil": "terminer",
+     "entree": {
+      "decision": "a_verifier",
+      "raisons": [
+       "Seul le macro-lot 4 concerne l'entreprise : il couvre l'électricité (lot 7) ET le chauffage-ventilation (lot 8). L'offre doit couvrir les deux lots (réponse n°3 et n°5 aux questions). L'entreprise ne fait pas de CVC : il lui faut un cotraitant ou un sous-traitant CVC.",
+       "Qualifelec E2 exigée pour les courants forts : l'entreprise l'a.",
+       "Qualifelec CFMGTI3 (RC, AV, GT, mention FO) exigée pour les courants faibles : l'entreprise a Qualifelec CFA, qui n'est pas clairement équivalent. À vérifier, ainsi que la mention FO et l'attestation SSI I7.F7 demandée au CCTP.",
+       "QUALIBAT 8721 (perméabilité à l'air des réseaux aérauliques) : l'entreprise ne l'a pas. À couvrir par un partenaire CVC ou par une qualification équivalente.",
+       "Chiffre d'affaires : 3,2 M€ contre un minimum de 150 000 € (RC p.9) ou 200 000 € (RC p.12, incohérence entre les deux pages). Le critère est respecté dans les deux cas.",
+       "Assurances : RC pro 5 M€ (minimum CCAP 4,5 M€ par sinistre en cours de travaux) et décennale 1,5 M€ en cours de validité. À confirmer : l'attestation doit montrer l'étendue des garanties, dont 0,5 M€ de dommages immatériels purs et 3 M€ de RC après travaux.",
+       "Visite sur site obligatoire entre le 30/11 et le 4/12/2026 (créneaux de 10h à 11h30 les 30/11, 3/12 et 4/12), à réserver via la messagerie Maximilien. L'attestation de visite est à joindre à l'offre : sans elle, l'offre est éliminée.",
+       "Remise des offres le 21/12/2026 à 17h00 selon le RC (29 jours après la date de référence). L'annonce indique 15h00 : retenir 15h00 par prudence. Les questions sont possibles jusqu'au 11/12/2026.",
+       "Références : le gymnase du collège Pablo Neruda (410 k€, 2023) et le lycée Gustave Eiffel (Région IDF, 145 k€) sont proches. L'acte d'engagement du macro-lot 4 est illisible (.doc).",
+       "Critères : prix 50 %, valeur technique 40 % (éliminatoire sous 20/40), valeur environnementale 10 %. Chantier en site occupé, délai de 8 mois, début des travaux prévu le 01/03/2027."
+      ]
+     },
+     "sortie": "Analyse terminée.",
+     "jetons_entree": 1939,
+     "jetons_sortie": 1013,
+     "jetons_cache_lus": 40845,
+     "cout_usd": 0.019061,
+     "duree_s": 7.4863597500370815
+    }
+   ],
+   "memoire": null
+  }
+ }
+}

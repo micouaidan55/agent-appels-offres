@@ -1,0 +1,1100 @@
+[
+ {
+  "idweb": "26-105894",
+  "objet": "Travaux d'électricité dans les bâtiments communaux et du CCAS",
+  "acheteur": "Commune de Pontault-Combault",
+  "departements": [
+   "77"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-11-01",
+  "date_limite": "2026-11-25T11:00:00",
+  "descripteurs": [
+   "Electricité (travaux)"
+  ],
+  "lots": [
+   {
+    "numero": "0",
+    "intitule": "Travaux d'électricité dans les bâtiments communaux et du CCAS",
+    "montant_estime": null
+   }
+  ],
+  "lien_consultation": "https://marches.maximilien.fr/entreprise/consultation/947921?orgAcronyme=g8e",
+  "montant_estime": null,
+  "annonces_liees": [
+   "26-97648"
+  ]
+ },
+ {
+  "idweb": "26-107578",
+  "objet": "Travaux d'électricité pour l'exposition temporaire et itinérante « Caca, une histoire sérieuse »",
+  "acheteur": "Eppdcsi - Universcience Etablissement public à caractère industriel et commercial créé par décret interministériel du 3 décembre 2009",
+  "departements": [
+   "75"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-11-05",
+  "date_limite": "2026-11-27T12:00:00",
+  "descripteurs": [
+   "Electricité (travaux)"
+  ],
+  "lots": [],
+  "lien_consultation": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematent.login&type=Dce&Idm=1899249",
+  "montant_estime": null,
+  "annonces_liees": []
+ },
+ {
+  "idweb": "26-108048",
+  "objet": "Réhabilitation du bâtiment SERAMY et pôle Mère-enfant Lot CFO/CFA",
+  "acheteur": "GHSIF ETABLISSEMENT SUPPORT DU GHTSUD77",
+  "departements": [
+   "77"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-11-08",
+  "date_limite": "2026-11-27T11:00:00",
+  "descripteurs": [
+   "Electricité (travaux)"
+  ],
+  "lots": [
+   {
+    "numero": "T-PA-1891429",
+    "intitule": "Réhabilitation du bâtiment SERAMY et pôle Mère-enfant Lot CFO/CFA",
+    "montant_estime": null
+   }
+  ],
+  "lien_consultation": "http://www.agysoft.marches-publics.info",
+  "montant_estime": null,
+  "annonces_liees": [
+   "26-101338"
+  ]
+ },
+ {
+  "idweb": "26-110618",
+  "objet": "REMPLACEMENT DE LA CENTRALE DE DÉSENFUMAGE HABITATION ET DE L'ÉQUIPEMENT D'ALARME DU BATIMENT G DE LA RÉSIDENCE UNIVERSITAIRE DU CROUS DE CRÉTEIL À CACHAN",
+  "acheteur": "CROUS de Créteil",
+  "departements": [
+   "94",
+   "75",
+   "93",
+   "77"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-11-13",
+  "date_limite": "2026-11-26T12:00:00",
+  "descripteurs": [
+   "Sécurité incendie",
+   "Détection incendie"
+  ],
+  "lots": [],
+  "lien_consultation": "https://www.marches-publics.gouv.fr/entreprise/consultation/3099617?orgAcronyme=f2h",
+  "montant_estime": 300000.0,
+  "annonces_liees": []
+ },
+ {
+  "idweb": "26-106238",
+  "objet": "Construction d'un complexe multi-activités et d'une forêt urbaine sur la commune de Morangis",
+  "acheteur": "Ville de Morangis",
+  "departements": [
+   "91"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-11-03",
+  "date_limite": "2026-11-27T11:00:00",
+  "descripteurs": [
+   "Electricité (travaux)",
+   "Gros oeuvre",
+   "Menuiserie",
+   "Voirie et réseaux divers"
+  ],
+  "lots": [
+   {
+    "numero": "01",
+    "intitule": "Dépollution/VRD",
+    "montant_estime": 1233703.0
+   },
+   {
+    "numero": "02",
+    "intitule": "GO/Charpente/Etanchéité/Menuiserie extérieur - brise soleil/Bardage/Métallerie",
+    "montant_estime": 3831258.0
+   },
+   {
+    "numero": "03",
+    "intitule": "Cloison-plafonds suspendus-doublage/Menuierie intérieure/Revêtement sol souple/Revêtement dur sols et murs/Peinture - nettoyage",
+    "montant_estime": 476857.0
+   },
+   {
+    "numero": "04",
+    "intitule": "CVC PLB Géothermie",
+    "montant_estime": 825750.0
+   },
+   {
+    "numero": "05",
+    "intitule": "Eléctricité CFA CFO",
+    "montant_estime": 320456.0
+   },
+   {
+    "numero": "06",
+    "intitule": "Aménagement paysager",
+    "montant_estime": 509668.0
+   }
+  ],
+  "lien_consultation": "https://www.marches-publics.info/",
+  "montant_estime": 7197692.0,
+  "annonces_liees": [
+   "26-101672"
+  ]
+ },
+ {
+  "idweb": "26-106105",
+  "objet": "Les travaux de rénovation de plomberie, d’électricité et de chauffage, ventilation et climatisation des différents Campus de l’Université Paris Est Créteil Val-de-Marne en 3 lots séparés.",
+  "acheteur": "UNIVERSITE PARIS EST CRETEIL",
+  "departements": [
+   "77",
+   "93",
+   "94"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-11-03",
+  "date_limite": "2026-12-03T11:00:00",
+  "descripteurs": [
+   "Chauffage (travaux)",
+   "Climatisation",
+   "Electricité (travaux)",
+   "Plomberie (travaux)",
+   "Ventilation"
+  ],
+  "lots": [
+   {
+    "numero": "Lot 1",
+    "intitule": "Lot 1 - Travaux de rénovation des installations de plomberie des Campus de l’Université Paris-Est Créteil Val-de-Marne.",
+    "montant_estime": null
+   },
+   {
+    "numero": "Lot 2",
+    "intitule": "Lot 2 - Travaux de rénovation des installations électriques des Campus de l’Université Paris-Est Créteil Val-de-Marne.",
+    "montant_estime": null
+   },
+   {
+    "numero": "Lot 3",
+    "intitule": "Lot \" - Travaux de rénovation des installations chauffage, ventilation, climatisation (CVC) des Campus de l’Université Paris-Est Créteil Val-de-Marne.",
+    "montant_estime": null
+   }
+  ],
+  "lien_consultation": "https://www.marches-publics.gouv.fr",
+  "montant_estime": null,
+  "annonces_liees": []
+ },
+ {
+  "idweb": "26-107372",
+  "objet": "Travaux d'installation de systèmes de climatisation pour le rafraîchissement d'une pièce dans les 37 écoles de la Ville de Chelles",
+  "acheteur": "VILLE DE CHELLES",
+  "departements": [
+   "77"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-11-04",
+  "date_limite": "2026-12-01T12:00:00",
+  "descripteurs": [
+   "Climatisation"
+  ],
+  "lots": [
+   {
+    "numero": null,
+    "intitule": "Lot n°1 CVC - Système de climatisation\nLe présent lot concerne les installations de :\n•climatisation,\n•les raccordements électriques terminaux des équipements CVC sur les attentes du lot Électricité •travaux annexes\n•etc ...",
+    "montant_estime": null
+   },
+   {
+    "numero": null,
+    "intitule": "Lot n° 2 Electricité\nLe présent lot concerne les installations de :\n•Liaisons électriques pour les différents équipements du lot CVC,\n•La mise en attente des liaisons électriques des équipements CVC sur les attentes sous boites ;\n•La Fourniture des protections adapté à chaque équipement suivant la puissance fournie par le lot CVC.",
+    "montant_estime": null
+   }
+  ],
+  "lien_consultation": "https://www.achatpublic.com",
+  "montant_estime": null,
+  "annonces_liees": []
+ },
+ {
+  "idweb": "26-109186",
+  "objet": "Travaux d'électricité courants forts et courants faibles portant sur les alimentations relatives aux Ilot 04 Ouest et Ilot 03 de la Cité des sciences et de l'industrie",
+  "acheteur": "Eppdcsi - Universcience Etablissement public à caractère industriel et commercial créé par décret interministériel du 3 décembre 2009",
+  "departements": [
+   "75"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-11-10",
+  "date_limite": "2026-12-01T12:00:00",
+  "descripteurs": [
+   "Electricité (travaux)"
+  ],
+  "lots": [],
+  "lien_consultation": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematent.login&type=Dce&Idm=1901406",
+  "montant_estime": null,
+  "annonces_liees": []
+ },
+ {
+  "idweb": "26-113537",
+  "objet": "Maintenance et entretien des systèmes de sécurité incendie et des systèmes de désenfumage mécaniques et naturels pour les établissements GHT 92",
+  "acheteur": "centre hospitalier des 4 villes",
+  "departements": [
+   "92"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-11-25",
+  "date_limite": "2027-01-08T11:00:00",
+  "descripteurs": [
+   "Maintenance",
+   "Sécurité incendie"
+  ],
+  "lots": [
+   {
+    "numero": "1",
+    "intitule": "Maintenance et entretien des systèmes de sécurité incendie et de désenfumage du CH4V",
+    "montant_estime": 550000.0
+   },
+   {
+    "numero": "2",
+    "intitule": "Maintenance et entretien des systèmes de sécurité incendie et de désenfumage du CGA",
+    "montant_estime": null
+   },
+   {
+    "numero": "3",
+    "intitule": "Maintenance et entretien des systèmes de sécurité incendie et de désenfumage de la Fondation Roguet",
+    "montant_estime": null
+   },
+   {
+    "numero": "4",
+    "intitule": "Maintenance et entretien des systèmes de sécurité incendie et de désenfumage du CHD Stell",
+    "montant_estime": null
+   },
+   {
+    "numero": "5",
+    "intitule": "Maintenance et entretien des systèmes de sécurité incendie et de désenfumage du CHRDS et de de la Maison de Retraite de Neuilly sur seine",
+    "montant_estime": null
+   }
+  ],
+  "lien_consultation": "https://marches.maximilien.fr/entreprise/consultation/951372?orgAcronyme=e4y",
+  "montant_estime": null,
+  "annonces_liees": []
+ },
+ {
+  "idweb": "26-113831",
+  "objet": "Requalification des installations du Tennis Club de Fontainebleau",
+  "acheteur": "CA DU PAYS DE FONTAINEBLEAU",
+  "departements": [
+   "77"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-11-24",
+  "date_limite": "2027-01-05T11:00:00",
+  "descripteurs": [
+   "Bâtiment",
+   "Terrain de sport"
+  ],
+  "lots": [
+   {
+    "numero": "1",
+    "intitule": "VRD - Aménagements extérieurs",
+    "montant_estime": null
+   },
+   {
+    "numero": "2",
+    "intitule": "Démolition - Gros OEuvre",
+    "montant_estime": null
+   },
+   {
+    "numero": "3",
+    "intitule": "Clos et couvert",
+    "montant_estime": null
+   },
+   {
+    "numero": "4",
+    "intitule": "Electricité CFO-CFA",
+    "montant_estime": null
+   },
+   {
+    "numero": "5",
+    "intitule": "Plomberie - CVC",
+    "montant_estime": null
+   },
+   {
+    "numero": "6",
+    "intitule": "Sols et équipements sportifs",
+    "montant_estime": null
+   }
+  ],
+  "lien_consultation": "https://www.achatpublic.com/sdm/ent/gen/ent_detail.do?PCSLID=CSL_2026_0ZRtcbhk5i",
+  "montant_estime": null,
+  "annonces_liees": []
+ },
+ {
+  "idweb": "26-112527",
+  "objet": "MARCHE DE TRAVAUX D'ENTRETIEN, DE REPARATION ET DE PETITES REHABILITATIONS A BONS DE COMMANDE",
+  "acheteur": "GHT GPNE",
+  "departements": [
+   "93"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-11-21",
+  "date_limite": "2027-01-05T11:00:00",
+  "descripteurs": [
+   "Tous corps d'état"
+  ],
+  "lots": [
+   {
+    "numero": "1",
+    "intitule": "Maçonnerie",
+    "montant_estime": null
+   },
+   {
+    "numero": "2",
+    "intitule": "Menuiserie bois",
+    "montant_estime": null
+   },
+   {
+    "numero": "3",
+    "intitule": "Faux plafonds",
+    "montant_estime": null
+   },
+   {
+    "numero": "4",
+    "intitule": "Voiries et Réseaux Divers",
+    "montant_estime": null
+   },
+   {
+    "numero": "5",
+    "intitule": "Electricité",
+    "montant_estime": null
+   },
+   {
+    "numero": "6",
+    "intitule": "Chauffage - Ventilation - Plomberie",
+    "montant_estime": null
+   },
+   {
+    "numero": "7",
+    "intitule": "Fluides médicaux",
+    "montant_estime": null
+   },
+   {
+    "numero": "8",
+    "intitule": "Stores",
+    "montant_estime": null
+   },
+   {
+    "numero": "9",
+    "intitule": "Désamiantage",
+    "montant_estime": null
+   },
+   {
+    "numero": "10",
+    "intitule": "Aluminium - Métallerie",
+    "montant_estime": null
+   },
+   {
+    "numero": "11",
+    "intitule": "Portes - Barrières - Rideaux",
+    "montant_estime": null
+   }
+  ],
+  "lien_consultation": "https://marches.maximilien.fr/entreprise/consultation/951183?orgAcronyme=a1j",
+  "montant_estime": null,
+  "annonces_liees": []
+ },
+ {
+  "idweb": "26-110295",
+  "objet": "Entretien General Et Travaux Dans Les Batiments Communaux",
+  "acheteur": "Ville de Torcy",
+  "departements": [
+   "77"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-11-12",
+  "date_limite": "2026-12-15T12:00:00",
+  "descripteurs": [
+   "Bâtiment"
+  ],
+  "lots": [
+   {
+    "numero": "1",
+    "intitule": "Revetements De Sol - Peinture - Revetements Muraux",
+    "montant_estime": null
+   },
+   {
+    "numero": "2",
+    "intitule": "Cloisonnement",
+    "montant_estime": null
+   },
+   {
+    "numero": "3",
+    "intitule": "Plomberie",
+    "montant_estime": null
+   },
+   {
+    "numero": "4",
+    "intitule": "Electricite",
+    "montant_estime": null
+   },
+   {
+    "numero": "5",
+    "intitule": "Menuiseries Exterieures - Metallerie-Serrurerie",
+    "montant_estime": null
+   }
+  ],
+  "lien_consultation": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematent.login&type=Dce&Idm=1902820",
+  "montant_estime": null,
+  "annonces_liees": []
+ },
+ {
+  "idweb": "26-109545",
+  "objet": "travaux de construction du bâtiment BAC - NGAP",
+  "acheteur": "SMMAT",
+  "departements": [
+   "92",
+   "75",
+   "91",
+   "94",
+   "95",
+   "78",
+   "77",
+   "93"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-11-12",
+  "date_limite": "2027-01-15T16:00:00",
+  "descripteurs": [
+   "Matériaux de construction",
+   "Electricité (travaux)"
+  ],
+  "lots": [
+   {
+    "numero": "1",
+    "intitule": "Bâtiment",
+    "montant_estime": 500000.0
+   },
+   {
+    "numero": "2",
+    "intitule": "CFO Courant Fort – CFA Courant Faible",
+    "montant_estime": null
+   },
+   {
+    "numero": "003",
+    "intitule": "CVCD, plomberie et équipements techniques",
+    "montant_estime": null
+   }
+  ],
+  "lien_consultation": "https://www.marches-publics.gouv.fr/entreprise",
+  "montant_estime": null,
+  "annonces_liees": []
+ },
+ {
+  "idweb": "26-113085",
+  "objet": "Travaux d'aménagement des locaux CCAS et CMP situé à l'impasse du Clos Renault à Mennecy (4 lots).",
+  "acheteur": "Mairie de Mennecy",
+  "departements": [
+   "91"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-11-20",
+  "date_limite": "2026-12-15T12:00:00",
+  "descripteurs": [
+   "Cloison, faux plafond",
+   "Menuiserie",
+   "Carrelage",
+   "Revêtements de sols",
+   "Peinture (travaux)",
+   "Electricité (travaux)",
+   "Alarme",
+   "Sanitaire",
+   "Ventilation",
+   "Climatisation"
+  ],
+  "lots": [
+   {
+    "numero": "1",
+    "intitule": "Tous corps d'état",
+    "montant_estime": 139000.0
+   },
+   {
+    "numero": "2",
+    "intitule": "Finitions",
+    "montant_estime": 252000.0
+   },
+   {
+    "numero": "3",
+    "intitule": "Electricite",
+    "montant_estime": 140000.0
+   },
+   {
+    "numero": "4",
+    "intitule": "Plomberie/Chauffage/Vmc",
+    "montant_estime": 160000.0
+   }
+  ],
+  "lien_consultation": "https://www.achatpublic.com/sdm/ent/gen/ent_detail.do?PCSLID=CSL_2026_tPWN-0rlTu",
+  "montant_estime": 691000.0,
+  "annonces_liees": []
+ },
+ {
+  "idweb": "26-109090",
+  "objet": "Travaux d'aménagement pour l'exposition « Archéologie de la seconde guerre Mondiale » (Titre provisoire) présentée au musée de la Libération de Paris musée du Général Leclerc musée Jean Moulin du 2...",
+  "acheteur": "Paris Musées",
+  "departements": [
+   "75"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-11-09",
+  "date_limite": "2026-12-08T12:00:00",
+  "descripteurs": [
+   "Electricité (travaux)",
+   "Location (matériels)",
+   "Audiovisuel",
+   "Décoration (travaux)",
+   "Equipement muséographique"
+  ],
+  "lots": [
+   {
+    "numero": "1",
+    "intitule": "Éclairage - électricité",
+    "montant_estime": null
+   },
+   {
+    "numero": "2",
+    "intitule": "Soclage",
+    "montant_estime": null
+   },
+   {
+    "numero": "3",
+    "intitule": "Location et installation de matériel pour dispositifs numériques",
+    "montant_estime": null
+   }
+  ],
+  "lien_consultation": "https://www.achatpublic.com/sdm/ent/gen/ent_detail.do?PCSLID=CSL_2026_4ROshC8tHK",
+  "montant_estime": null,
+  "annonces_liees": []
+ },
+ {
+  "idweb": "26-105738",
+  "objet": "La présente consultation a pour objet des travaux d'extension de l'administration du centre pénitentiaire d'Osny-Pontoise (Construction d'un étage R+2 pour la création des locaux du SPIP 95).",
+  "acheteur": "DISP PARIS",
+  "departements": [
+   "75",
+   "77",
+   "78",
+   "91",
+   "92",
+   "93",
+   "94",
+   "95"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-10-30",
+  "date_limite": "2026-11-27T17:00:00",
+  "descripteurs": [
+   "Ascenseur",
+   "Electricité (travaux)",
+   "Menuiserie",
+   "Peinture (travaux)",
+   "Plomberie (travaux)"
+  ],
+  "lots": [
+   {
+    "numero": null,
+    "intitule": "Clos couvert / GO / Structure façade / Menuiseries extérieures",
+    "montant_estime": null
+   },
+   {
+    "numero": null,
+    "intitule": "Placo / Faux plafonds / Peinture / Sol / Faïence",
+    "montant_estime": null
+   },
+   {
+    "numero": null,
+    "intitule": "Travaux d'installation d'ascenseurs",
+    "montant_estime": null
+   },
+   {
+    "numero": null,
+    "intitule": "Technique (CVC / Plomberie / Électricité CFO-CFA / SSI / VDI / Vidéosurveillance)",
+    "montant_estime": null
+   }
+  ],
+  "lien_consultation": null,
+  "montant_estime": null,
+  "annonces_liees": []
+ },
+ {
+  "idweb": "26-108231",
+  "objet": "Travaux aménagement du siège social",
+  "acheteur": "Urps Medecins",
+  "departements": [
+   "75"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-11-06",
+  "date_limite": "2026-11-24T23:00:00",
+  "descripteurs": [
+   "Electricité (travaux)",
+   "Cloison, faux plafond",
+   "Menuiserie",
+   "Peinture (travaux)",
+   "Plomberie (travaux)"
+  ],
+  "lots": [],
+  "lien_consultation": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematent.login&type=Dce&Idm=1900056",
+  "montant_estime": null,
+  "annonces_liees": []
+ },
+ {
+  "idweb": "26-108420",
+  "objet": "Marché public de travaux – Construction d’un local technique en lien avec la halle - 2 MACROS LOTS- N°2026-12",
+  "acheteur": "Ville de Serris (77)",
+  "departements": [
+   "77"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-11-06",
+  "date_limite": "2026-12-04T12:00:00",
+  "descripteurs": [
+   "Tous corps d'état",
+   "Bâtiment"
+  ],
+  "lots": [
+   {
+    "numero": null,
+    "intitule": "macro lot 1- \"clos-couvert\"",
+    "montant_estime": null
+   },
+   {
+    "numero": null,
+    "intitule": "macro lot 2 corps d'états intérieurs",
+    "montant_estime": null
+   }
+  ],
+  "lien_consultation": "https://www.marches-securises.fr",
+  "montant_estime": null,
+  "annonces_liees": []
+ },
+ {
+  "idweb": "26-105402",
+  "objet": "Maintenance, création, renouvellement et extension de la vidéo protection de Paris La Défense",
+  "acheteur": "PARIS LA DEFENSE",
+  "departements": [
+   "92"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-10-30",
+  "date_limite": "2026-12-04T10:00:00",
+  "descripteurs": [
+   "Télésurveillance"
+  ],
+  "lots": [
+   {
+    "numero": "1",
+    "intitule": "Maintenance, création, renouvellement et extension de la vidéo protection de Paris La Défense",
+    "montant_estime": 5340000.0
+   }
+  ],
+  "lien_consultation": "https://www.achatpublic.com/sdm/ent/gen/ent_detail.do?PCSLID=CSL_2026_JPKmTGRs2j",
+  "montant_estime": 5340000.0,
+  "annonces_liees": []
+ },
+ {
+  "idweb": "26-108904",
+  "objet": "Travaux de remplacement des accélérateurs du tunnel de Belle-Rive",
+  "acheteur": "DRIEA IF",
+  "departements": [
+   "75",
+   "92"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-11-09",
+  "date_limite": "2026-12-03T12:00:00",
+  "descripteurs": [
+   "Voirie et réseaux divers"
+  ],
+  "lots": [],
+  "lien_consultation": "https://www.marches-publics.gouv.fr/entreprise/consultation/3100292?orgAcronyme=d4t",
+  "montant_estime": 5404000.0,
+  "annonces_liees": []
+ },
+ {
+  "idweb": "26-106482",
+  "objet": "Accords-cadres multi-attributaires à marchés mixtes à bons de commande et à marchés subséquents portant sur les travaux bâtimentaires du ressort de la Ville de Pantin.",
+  "acheteur": "Ville de Pantin",
+  "departements": [
+   "93"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-11-04",
+  "date_limite": "2026-12-04T10:00:00",
+  "descripteurs": [
+   "Menuiserie",
+   "Peinture (travaux)",
+   "Plomberie (travaux)",
+   "Electricité (travaux)",
+   "Terrassement",
+   "Démolition"
+  ],
+  "lots": [
+   {
+    "numero": "1",
+    "intitule": "Gros oeuvre, second oeuvre et aménagements intérieurs",
+    "montant_estime": 20000000.0
+   },
+   {
+    "numero": "2",
+    "intitule": "Peinture, revêtements (sol, mur, plafond), cloisons de doublage",
+    "montant_estime": 12000000.0
+   },
+   {
+    "numero": "3",
+    "intitule": "Curage, désamiantage, déplombage, démolition",
+    "montant_estime": 16000000.0
+   },
+   {
+    "numero": "4",
+    "intitule": "Façades, ITE, ravalement, réparations, habillages métalliques",
+    "montant_estime": null
+   },
+   {
+    "numero": "5",
+    "intitule": "Menuiseries extérieures - vitrerie - occultations",
+    "montant_estime": 12000000.0
+   },
+   {
+    "numero": "6",
+    "intitule": "Métallerie, serrurerie, clôtures, portails, fermetures métalliques",
+    "montant_estime": 12000000.0
+   },
+   {
+    "numero": "7",
+    "intitule": "Electricité courants forts - courants faibles",
+    "montant_estime": 14000000.0
+   },
+   {
+    "numero": "8",
+    "intitule": "Plomberie, chauffage, ventilation",
+    "montant_estime": 12000000.0
+   },
+   {
+    "numero": "9",
+    "intitule": "Auvents et préaux",
+    "montant_estime": 4000000.0
+   }
+  ],
+  "lien_consultation": "https://www.achatpublic.com/sdm/ent/gen/ent_detail.do?PCSLID=CSL_2026_6cJ1rSesyR",
+  "montant_estime": null,
+  "annonces_liees": []
+ },
+ {
+  "idweb": "26-107102",
+  "objet": "Maison de Georges Clemenceau - Mise en sécurité incendie et couverture (en 5 lots)",
+  "acheteur": "Centre des Monuments Nationaux",
+  "departements": [
+   "75",
+   "85"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-11-04",
+  "date_limite": "2026-12-01T12:00:00",
+  "descripteurs": [
+   "Monuments historiques"
+  ],
+  "lots": [
+   {
+    "numero": "1",
+    "intitule": "Maçonnerie et pierre de taille",
+    "montant_estime": null
+   },
+   {
+    "numero": "2",
+    "intitule": "Echafaudage, couverture, charpente",
+    "montant_estime": null
+   },
+   {
+    "numero": "3",
+    "intitule": "Menuiserie",
+    "montant_estime": null
+   },
+   {
+    "numero": "4",
+    "intitule": "Chauffage",
+    "montant_estime": null
+   },
+   {
+    "numero": "5",
+    "intitule": "Electricité",
+    "montant_estime": null
+   }
+  ],
+  "lien_consultation": "https://www.marches-publics.gouv.fr/?page=Entreprise.EntrepriseAdvancedSearch&AllCons&id=3098342&orgAcronyme=f5j",
+  "montant_estime": 667000.0,
+  "annonces_liees": []
+ },
+ {
+  "idweb": "26-107968",
+  "objet": "MARCHÉ DE FOURNITURES DE \nMATÉRIELS ELECTRIQUES",
+  "acheteur": "Société d'Exploitation de la Tour Eiffel",
+  "departements": [
+   "75"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-11-07",
+  "date_limite": "2026-11-26T10:00:00",
+  "descripteurs": [
+   "Matériel électrique"
+  ],
+  "lots": [
+   {
+    "numero": "LOT-0001",
+    "intitule": "LOT 2 : PILES & BATTERIES",
+    "montant_estime": 32000.0
+   },
+   {
+    "numero": "LOT-0002",
+    "intitule": "Lot 3 : LAMPES",
+    "montant_estime": 300000.0
+   },
+   {
+    "numero": "LOT-0003",
+    "intitule": "Lot 4 : MATERIEL HAUTE TENSION",
+    "montant_estime": 48000.0
+   }
+  ],
+  "lien_consultation": "https://www.achatpublic.com/sdm/ent/gen/ent_detail.do?PCSLID=CSL_2026_xh6b6-SyaB",
+  "montant_estime": 380000.0,
+  "annonces_liees": [
+   "26-101071"
+  ]
+ },
+ {
+  "idweb": "26-108692",
+  "objet": "Coordination des Systèmes de Sécurité Incendie pour l'Établissement Public Paris Musées",
+  "acheteur": "Paris Musées",
+  "departements": [
+   "75"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-11-09",
+  "date_limite": "2026-11-30T12:00:00",
+  "descripteurs": [
+   "Sécurité incendie",
+   "Prestations de services"
+  ],
+  "lots": [],
+  "lien_consultation": "https://www.achatpublic.com/sdm/ent/gen/ent_detail.do?PCSLID=CSL_2026_xIdmBJDXQj",
+  "montant_estime": null,
+  "annonces_liees": []
+ },
+ {
+  "idweb": "26-106648",
+  "objet": "Prestation de sécurité incendie et de gardiennage pour le site d’Alfort",
+  "acheteur": "Ecole nationale vétérinaire d'Alfort",
+  "departements": [
+   "94"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-11-04",
+  "date_limite": "2026-12-07T15:00:00",
+  "descripteurs": [
+   "Gardiennage",
+   "Sécurité incendie"
+  ],
+  "lots": [
+   {
+    "numero": "S482026",
+    "intitule": "Prestation de sécurité incendie et de gardiennage pour le site d’Alfort",
+    "montant_estime": null
+   }
+  ],
+  "lien_consultation": "https://www.marches-publics.gouv.fr/?page=Entreprise.EntrepriseAdvancedSearch&AllCons&id=3098267&orgAcronyme=b4n",
+  "montant_estime": null,
+  "annonces_liees": []
+ },
+ {
+  "idweb": "26-107517",
+  "objet": "FOURNITURE ET LA POSE D'UN MONTE CHARGE DANS LE BATIMENT GRAND HALL REHABILITE",
+  "acheteur": "Etablissement public d'aménagement universitaire de la région Ile-de-France (Epaurif)",
+  "departements": [
+   "75"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-11-05",
+  "date_limite": "2026-12-07T12:00:00",
+  "descripteurs": [
+   "Ascenseur"
+  ],
+  "lots": [],
+  "lien_consultation": "https://www.achatpublic.com/sdm/ent/gen/ent_detail.do?PCSLID=CSL_2026_Q_T3AfWrPn",
+  "montant_estime": null,
+  "annonces_liees": []
+ },
+ {
+  "idweb": "26-115635",
+  "objet": "Travaux de réfection d'étanchéité des toitures terrasses de l’Hôpital Antoine Béclère au sein du GHU AP-HP Université Paris-Saclay",
+  "acheteur": "ASSISTANCE PUBLIQUE HOPITAUX DE PARIS",
+  "departements": [
+   "75",
+   "78",
+   "91",
+   "92",
+   "94"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-11-30",
+  "date_limite": "2027-01-06T12:00:00",
+  "descripteurs": [
+   "Etanchéité"
+  ],
+  "lots": [],
+  "lien_consultation": "https://www.marches-publics.gouv.fr/entreprise",
+  "montant_estime": 700000.0,
+  "annonces_liees": []
+ },
+ {
+  "idweb": "26-115706",
+  "objet": "Travaux de rénovation des toitures terrasses du bâtiment S du lycée LA BRUYERE à Versailles (78000)",
+  "acheteur": "Région Ile de France",
+  "departements": [
+   "75"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-11-30",
+  "date_limite": "2027-01-07T17:00:00",
+  "descripteurs": [
+   "Etanchéité"
+  ],
+  "lots": [],
+  "lien_consultation": "https://marches.maximilien.fr/index.php?page=Entreprise.EntrepriseDetailsConsultation&id=951710&orgAcronyme=t5y",
+  "montant_estime": null,
+  "annonces_liees": []
+ },
+ {
+  "idweb": "26-115695",
+  "objet": "Mission de maîtrise d'oeuvre pour la réhabilitation de l'hôtel restaurant \"Le Brasil\" en maison médicale",
+  "acheteur": "Mairie De Villepinte",
+  "departements": [
+   "93"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-11-30",
+  "date_limite": "2027-01-06T12:00:00",
+  "descripteurs": [
+   "Maîtrise d'oeuvre"
+  ],
+  "lots": [],
+  "lien_consultation": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematent.login&type=Dce&Idm=1910473",
+  "montant_estime": null,
+  "annonces_liees": []
+ },
+ {
+  "idweb": "26-115590",
+  "objet": "Prestations de service de conception et de développement en mode Agile du système d’information du service de l’emploi, de la formation et de l’insertion professionnelles (SEFI).",
+  "acheteur": "Service de l'emploi, de la formation et de l'insertion professionnelles",
+  "departements": [
+   "75",
+   "987",
+   "988"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-11-30",
+  "date_limite": "2027-02-01T21:00:00",
+  "descripteurs": [
+   "Informatique (prestations de services)"
+  ],
+  "lots": [
+   {
+    "numero": "LOT-0001",
+    "intitule": "Lot 1 : Conception et développement",
+    "montant_estime": null
+   },
+   {
+    "numero": "LOT-0002",
+    "intitule": "Lot 2 : Sécurisation du système d'information et de la donnée",
+    "montant_estime": null
+   },
+   {
+    "numero": "LOT-0003",
+    "intitule": "Lot 3 : Accompagnement AIPD et conformité RGPD",
+    "montant_estime": null
+   },
+   {
+    "numero": "LOT-0004",
+    "intitule": "Lot 4 : Business Analyst",
+    "montant_estime": null
+   },
+   {
+    "numero": "LOT-0005",
+    "intitule": "Lot 5 : Mise en place du décisionnel",
+    "montant_estime": null
+   }
+  ],
+  "lien_consultation": "https://lexpol.cloud.pf/",
+  "montant_estime": null,
+  "annonces_liees": []
+ },
+ {
+  "idweb": "26-115659",
+  "objet": "Travaux de reprise de concessions ou sépultures échues ou abandonnées dans le cimetière de Montesson",
+  "acheteur": "Commune de Montesson",
+  "departements": [
+   "78",
+   "95"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-11-30",
+  "date_limite": "2027-01-18T12:00:00",
+  "descripteurs": [
+   "Cimetière"
+  ],
+  "lots": [
+   {
+    "numero": null,
+    "intitule": "Travaux de reprise de concessions ou sépultures échues ou abandonnées dans le cimetière de Montesson",
+    "montant_estime": null
+   }
+  ],
+  "lien_consultation": "https://www.achatpublic.com/sdm/ent/gen/ent_detail.do?PCSLID=CSL_2026_YGHXGgnOo0",
+  "montant_estime": null,
+  "annonces_liees": []
+ },
+ {
+  "idweb": "26-115682",
+  "objet": "Prestations de réservation de voyage dans le cadre de déplacements professionnels pour le GIP France Enfance Protégée",
+  "acheteur": "GIP France Enfance Protégée",
+  "departements": [
+   "92",
+   "75"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-11-30",
+  "date_limite": "2027-01-11T12:00:00",
+  "descripteurs": [
+   "Voyage",
+   "Prestations de services"
+  ],
+  "lots": [],
+  "lien_consultation": "https://gip-france.e-marchespublics.com/pack/annonce_marche_public_35693_1195325.html",
+  "montant_estime": 180000.0,
+  "annonces_liees": []
+ },
+ {
+  "idweb": "26-115697",
+  "objet": "Realisation De Prestations De Geometre Expert Avec Application Fonciere",
+  "acheteur": "Ville de Torcy",
+  "departements": [
+   "77"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-11-30",
+  "date_limite": "2026-12-28T12:00:00",
+  "descripteurs": [
+   "Topographie"
+  ],
+  "lots": [],
+  "lien_consultation": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematent.login&type=Dce&Idm=1910500",
+  "montant_estime": null,
+  "annonces_liees": []
+ }
+]

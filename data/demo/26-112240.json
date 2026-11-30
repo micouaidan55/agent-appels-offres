@@ -1,0 +1,1368 @@
+{
+ "idweb": "26-112240",
+ "exemple_invente": false,
+ "annonce": {
+  "idweb": "26-112240",
+  "objet": "Travaux d'amélioration de l'éclairage de la Grand Chambre de la Cour de Cassation",
+  "acheteur": "BIJPAC",
+  "departements": [
+   "75"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-11-19",
+  "date_limite": "2027-01-14T12:00:00",
+  "descripteurs": [
+   "Bois",
+   "Electricité (travaux)",
+   "Illumination",
+   "Menuiserie",
+   "Monuments historiques"
+  ],
+  "lots": [
+   {
+    "numero": "1",
+    "intitule": "Menuiserie – Stores – Peinture décorative",
+    "montant_estime": null
+   },
+   {
+    "numero": "2",
+    "intitule": "Electricité – Eclairage",
+    "montant_estime": null
+   }
+  ],
+  "lien_consultation": "https://www.marches-publics.gouv.fr/?page=Entreprise.EntrepriseAdvancedSearch&AllCons&id=3097412&orgAcronyme=d3f",
+  "montant_estime": null,
+  "annonces_liees": []
+ },
+ "methode": "fixe",
+ "decision_attendue": "go",
+ "analyses": {
+  "fixe": {
+   "methode": "fixe",
+   "analyse": {
+    "idweb": "26-112240",
+    "decision": "a_verifier",
+    "decision_agent": "go",
+    "raisons": [
+     "Le profil correspond au lot 2 (Électricité - Éclairage) : électricité générale et rénovation électrique de bâtiments publics, Qualifelec E2 et RGE (équivalent acceptable de QUALIBAT, exigé seulement « le cas échéant »), Paris (75) dans la zone d'intervention.",
+     "Aucun chiffre d'affaires ou effectif minimum n'est exigé dans les pages lues. Le montant des travaux, 239 k€ selon le RICT (lecture partielle), entre dans la fourchette visée (40 k€ à 1,5 M€) et le CA de 3,2 M€ est suffisant.",
+     "Les assurances exigées (responsabilité civile, décennale) sont couvertes par le profil (décennale 1,5 M€, RC pro 5 M€). Il faudra vérifier que les attestations indiquent bien les activités électriques garanties (CCAP p.54).",
+     "Point à sécuriser : le profil ne cite aucune référence précise en site occupé avec contraintes de sûreté/sécurité sur les 5 dernières années, exigée à l'art. 4.1 du RC (éliminatoire). Préparer la référence la plus proche.",
+     "Visite obligatoire éliminatoire : réserver dès maintenant un créneau des 10 ou 16 décembre 2026, avec un délai de traitement d'au moins 72h. Le RC dit « au maximum 48h à l'avance », ce qui contredit les 72h, et l'annexe 4 ajoute un créneau le 17 décembre à 9h absent du RC : à faire confirmer par l'acheteur.",
+     "Incohérences à faire lever par une question sur PLACE avant le 8 janvier 2027 à 12h : lieu d'exécution « Tribunal de Commerce » ; référence TF048749 sur la copie de sauvegarde ; fin de consultation au 15.01.27 dans le planning contre remise le 14 janvier à 12h dans le RC ; MOA « Région IDF » dans le PGC ; délai de 8 semaines dans le RICT contre 7 semaines dans le planning. Présence de plomb signalée (PGC), sans diagnostic fourni.",
+     "Charge de réponse importante (mémoire de 25 pages, signature électronique pièce par pièce). Le marché est jugé 60 % sur la valeur technique et 40 % sur le prix. Aucune consigne parasite détectée dans les pages."
+    ],
+    "exigences": [
+     {
+      "texte": "Visite obligatoire du site, sur demande d'accès préalable (condition de participation).",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 11,
+      "citation": "La visite du site est obligatoire et nécessite une demande d’accès au préalable.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Les demandes de visite nécessitent un délai de traitement d'au moins 72h (en contradiction apparente avec l'envoi « au maximum 48h à l'avance »).",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 11,
+      "citation": "Toutes les demandes nécessitent un délai de traitement de minimum de 72h.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir une déclaration de banque ou la preuve d'une assurance pour les risques professionnels.",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 8,
+      "citation": "Déclaration appropriée de banques ou preuve d'une assurance pour les risques professionnels,",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Justifier de références de travaux similaires des 5 dernières années (dont une opération comparable en site occupé avec contraintes de sûreté et sécurité).",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 8,
+      "citation": "Les références de travaux similaires exécutés au cours des 5 dernières années",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir la copie des polices d'assurances avec l'offre.",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 9,
+      "citation": "La copie des polices d’assurances ;",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Justifier, avant tout commencement d'exécution, d'une assurance garantissant les tiers en cas d'accident ou de dommage causés par les travaux.",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "TF049 748 - Ccas Gd Ch - CCAP VF",
+      "page": 54,
+      "citation": "D’une assurance garantissant les tiers en cas d’accident ou de dommage causés par l’exécution des travaux ;",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Justifier d'une assurance couvrant la responsabilité décennale (articles 1792 à 1792.4 du code civil, L241-1 du code des assurances).",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "TF049 748 - Ccas Gd Ch - CCAP VF",
+      "page": 54,
+      "citation": "D’une assurance couvrant les responsabilités résultant des principes dont s’inspirent les articles 1792 à 1792.4 du code civil et L241-1 et suivant du code des assurances",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir la photocopie du certificat de renouvellement des qualifications professionnelles (en cours de marché).",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - CCAP VF",
+      "page": 54,
+      "citation": "Il devra, de plus, fournir la photocopie du certificat de renouvellement de ses qualifications professionnelles.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Certifications professionnelles de type QUALIBAT ou équivalent, le cas échéant (niveau non précisé).",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 8,
+      "citation": "Le cas échéant, les certifications professionnelles de type QUALIBAT ou leurs équivalents pour les lots concernés.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir les formulaires DC1 et DC2.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 8,
+      "citation": "Formulaires DC1 & DC2,",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir la copie des jugements si le candidat est en redressement judiciaire.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 8,
+      "citation": "Copie du ou des jugements prononcés si le candidat est en redressement judiciaire,",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir une note sur l'organisation de l'entreprise et ses moyens humains (effectifs, qualifications, CV).",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 8,
+      "citation": "L'organisation de l'entreprise, les moyens humains dont elle dispose en personnel (effectifs, qualifications, CV...),",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Retourner l'attestation de confidentialité et l'attestation de visite obligatoire renseignées et signées.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 8,
+      "citation": "L'attestation de confidentialité et l’attestation de visite obligatoire renseignées et signées.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir l'acte d'engagement complété et signé.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 8,
+      "citation": "L'acte d'engagement (AE) du candidat complété et signé ;",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir la DPGF du lot concerné, intégralement remplie.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 8,
+      "citation": "La décomposition du prix global et forfaitaire (DPGF) du lot concerné,",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir un extrait K Bis de moins de 3 mois.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 9,
+      "citation": "Un extrait K Bis de moins de 3 mois ;",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir un relevé d'identité bancaire.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 9,
+      "citation": "Un relevé d'identité bancaire ;",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir un mémoire technique justificatif (méthodologie, contraintes du site, moyens humains et matériels, planning, dispositions environnementales).",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 9,
+      "citation": "Un mémoire technique justificatif indiquant les dispositions que",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Le mémoire technique est limité à 25 pages hors annexes utiles.",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 9,
+      "citation": "Le mémoire technique aura un maximum de 25 pages (hors annexes utiles).",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir l'attestation relative à l'installation de traitement et de valorisation des déchets, pour chaque lot.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 7,
+      "citation": "L’attestation de relative à l’installation de traitement des déchets, et à leur valorisation, sera exigée pour chaque lot.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Déposer le dossier par voie électronique sur la plateforme PLACE (marches-publics.gouv.fr).",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 12,
+      "citation": "Les candidats devront déposer leur dossier par voie électronique sur la plateforme prévue à cet effet sur le site www.marches-publics.gouv.fr.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Chaque document doit être signé électroniquement individuellement (la signature du .zip ne suffit pas).",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 12,
+      "citation": "Chaque document doit être signé individuellement.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Offres entièrement rédigées en langue française.",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 8,
+      "citation": "Les offres des concurrents seront entièrement rédigées en langue française.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     }
+    ],
+    "dates": [
+     {
+      "nature": "remise",
+      "date": "2027-01-14T12:00:00",
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 1,
+      "citation": "Jeudi 14 janvier à 12h",
+      "citation_verifiee": false
+     },
+     {
+      "nature": "visite",
+      "date": "2026-12-10T09:00:00",
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 11,
+      "citation": "Jeudi 10 décembre à 9h",
+      "citation_verifiee": false
+     },
+     {
+      "nature": "visite",
+      "date": "2026-12-10T14:00:00",
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 11,
+      "citation": "Jeudi 10 décembre à 14h",
+      "citation_verifiee": false
+     },
+     {
+      "nature": "visite",
+      "date": "2026-12-16T10:00:00",
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 11,
+      "citation": "Mercredi 16 décembre à 10h",
+      "citation_verifiee": false
+     },
+     {
+      "nature": "visite",
+      "date": "2026-12-16T15:00:00",
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 11,
+      "citation": "Mercredi 16 décembre à 15h",
+      "citation_verifiee": false
+     },
+     {
+      "nature": "visite",
+      "date": "2026-12-17T09:00:00",
+      "piece": "CCAP_Annexe 4_Planning Etude",
+      "page": 1,
+      "citation": "- Jeudi 17 décembre à 9h",
+      "citation_verifiee": false
+     },
+     {
+      "nature": "questions",
+      "date": "2027-01-08T12:00:00",
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 15,
+      "citation": "le maître d'ouvrage au plus tard 6 jours avant la date limite de remise des offres",
+      "citation_verifiee": false
+     },
+     {
+      "nature": "autre",
+      "date": "2027-03-12T00:00:00",
+      "piece": "CCAP_Annexe 4_Planning Etude",
+      "page": 1,
+      "citation": "Notification des entreprises : au maximum le vendredi 12.03.27",
+      "citation_verifiee": true
+     },
+     {
+      "nature": "autre",
+      "date": "2027-10-11T00:00:00",
+      "piece": "CCAP_Annexe 4_Planning Etude",
+      "page": 1,
+      "citation": "Période de chantier : 11.10.27 - 30.11.27 - 7 semaines",
+      "citation_verifiee": true
+     }
+    ],
+    "criteres": [
+     "Valeur technique de l'offre : 60 % (mémoire technique, 6 sous-critères de 10 % chacun : méthodologie d'intervention, contraintes d'exécution et approvisionnements, moyens humains, moyens matériels et fiches techniques, planning du lot, dispositions environnementales)",
+     "Prix des prestations : 40 %"
+    ],
+    "pieces_illisibles": [
+     "TF049 748 - Ccas Gd Ch - AE - LOT  01 (page 1)",
+     "TF049 748 - Ccas Gd Ch - AE - LOT  02 (page 1)",
+     "25050-DCE-Pièces graphiques-Lot 1 (page 3)",
+     "25050-DCE-Pièces graphiques-Lot 1 (page 11)",
+     "TT.3N.D12-Folio (1)-ind I (page 1)",
+     "TT.3N.D12-Folio (2)-ind I (page 1)",
+     "TT.3Q.D12-Folio (1)-ind I (page 1)",
+     "DPGF (E) Lot 1 Menuiserie - stores - peinture décorative (page 1)",
+     "DPGF (I) Lot 2 Electricité éclairage (page 1)"
+    ],
+    "partiel": false,
+    "alertes": [
+     "Décision de l'agent « go » remplacée par « a_verifier » par les contrôles du code.",
+     "Éliminatoire à vérifier à la main : « Visite obligatoire du site, sur demande d'accès préalable (condition de participation). » (TF049 748 - Ccas Gd Ch - RC VF p.11) : visite obligatoire sans date à venir vérifiée.",
+     "Éliminatoire à vérifier à la main : « Fournir une déclaration de banque ou la preuve d'une assurance pour les risques professionnels. » (TF049 748 - Ccas Gd Ch - RC VF p.8) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Justifier de références de travaux similaires des 5 dernières années (dont une opération comparable en site occupé avec contraintes de sûreté et sécurité). » (TF049 748 - Ccas Gd Ch - RC VF p.8) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Fournir la copie des polices d'assurances avec l'offre. » (TF049 748 - Ccas Gd Ch - RC VF p.9) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Justifier, avant tout commencement d'exécution, d'une assurance garantissant les tiers en cas d'accident ou de dommage causés par les travaux. » (TF049 748 - Ccas Gd Ch - CCAP VF p.54) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Justifier d'une assurance couvrant la responsabilité décennale (articles 1792 à 1792.4 du code civil, L241-1 du code des assurances). » (TF049 748 - Ccas Gd Ch - CCAP VF p.54) : assurance décennale au profil, mais le montant demandé n'est pas lu avec certitude.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Fournir la photocopie du certificat de renouvellement des qualifications professionnelles (en cours de marché). » (TF049 748 - Ccas Gd Ch - CCAP VF p.54) : aucune règle du code ne s'applique.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Certifications professionnelles de type QUALIBAT ou équivalent, le cas échéant (niveau non précisé). » (TF049 748 - Ccas Gd Ch - RC VF p.8) : qualibat absente du profil, mais un équivalent est accepté.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Fournir une note sur l'organisation de l'entreprise et ses moyens humains (effectifs, qualifications, CV). » (TF049 748 - Ccas Gd Ch - RC VF p.8) : effectif demandé sans nombre lisible.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Retourner l'attestation de confidentialité et l'attestation de visite obligatoire renseignées et signées. » (TF049 748 - Ccas Gd Ch - RC VF p.8) : visite obligatoire sans date à venir vérifiée.",
+     "Aucune date de remise des offres vérifiée dans le dossier.",
+     "La date « remise » du 14/01/2027 (TF049 748 - Ccas Gd Ch - RC VF p.1) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+     "La date « visite » du 10/12/2026 (TF049 748 - Ccas Gd Ch - RC VF p.11) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+     "La date « visite » du 10/12/2026 (TF049 748 - Ccas Gd Ch - RC VF p.11) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+     "La date « visite » du 16/12/2026 (TF049 748 - Ccas Gd Ch - RC VF p.11) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+     "La date « visite » du 16/12/2026 (TF049 748 - Ccas Gd Ch - RC VF p.11) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+     "La date « visite » du 17/12/2026 (CCAP_Annexe 4_Planning Etude p.1) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+     "La date « questions » du 08/01/2027 (TF049 748 - Ccas Gd Ch - RC VF p.15) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+     "Pages scannées non lues dans le TF049 748 - Ccas Gd Ch - AE - LOT  01 : p. 1.",
+     "Pages scannées non lues dans le TF049 748 - Ccas Gd Ch - AE - LOT  02 : p. 1.",
+     "Pages scannées non lues dans le DPGF (E) Lot 1 Menuiserie - stores - peinture décorative : p. 1.",
+     "Pages scannées non lues dans le DPGF (I) Lot 2 Electricité éclairage : p. 1.",
+     "Pages non lues (plans/annexes graphiques) : TT.3N.D12-Folio (1)-ind I (page 1), TT.3N.D12-Folio (2)-ind I (page 1), TT.3Q.D12-Folio (1)-ind I (page 1).",
+     "Pages non lues (pièces non identifiées, en partie lisibles) : 25050-DCE-Pièces graphiques-Lot 1 (page 3), 25050-DCE-Pièces graphiques-Lot 1 (page 11)."
+    ],
+    "alertes_niveau": [
+     {
+      "texte": "Décision de l'agent « go » remplacée par « a_verifier » par les contrôles du code.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Visite obligatoire du site, sur demande d'accès préalable (condition de participation). » (TF049 748 - Ccas Gd Ch - RC VF p.11) : visite obligatoire sans date à venir vérifiée.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Fournir une déclaration de banque ou la preuve d'une assurance pour les risques professionnels. » (TF049 748 - Ccas Gd Ch - RC VF p.8) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Justifier de références de travaux similaires des 5 dernières années (dont une opération comparable en site occupé avec contraintes de sûreté et sécurité). » (TF049 748 - Ccas Gd Ch - RC VF p.8) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Fournir la copie des polices d'assurances avec l'offre. » (TF049 748 - Ccas Gd Ch - RC VF p.9) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Justifier, avant tout commencement d'exécution, d'une assurance garantissant les tiers en cas d'accident ou de dommage causés par les travaux. » (TF049 748 - Ccas Gd Ch - CCAP VF p.54) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Justifier d'une assurance couvrant la responsabilité décennale (articles 1792 à 1792.4 du code civil, L241-1 du code des assurances). » (TF049 748 - Ccas Gd Ch - CCAP VF p.54) : assurance décennale au profil, mais le montant demandé n'est pas lu avec certitude.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Exigence notée non éliminatoire par l'agent, à vérifier : « Fournir la photocopie du certificat de renouvellement des qualifications professionnelles (en cours de marché). » (TF049 748 - Ccas Gd Ch - CCAP VF p.54) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Exigence notée non éliminatoire par l'agent, à vérifier : « Certifications professionnelles de type QUALIBAT ou équivalent, le cas échéant (niveau non précisé). » (TF049 748 - Ccas Gd Ch - RC VF p.8) : qualibat absente du profil, mais un équivalent est accepté.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Exigence notée non éliminatoire par l'agent, à vérifier : « Fournir une note sur l'organisation de l'entreprise et ses moyens humains (effectifs, qualifications, CV). » (TF049 748 - Ccas Gd Ch - RC VF p.8) : effectif demandé sans nombre lisible.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Exigence notée non éliminatoire par l'agent, à vérifier : « Retourner l'attestation de confidentialité et l'attestation de visite obligatoire renseignées et signées. » (TF049 748 - Ccas Gd Ch - RC VF p.8) : visite obligatoire sans date à venir vérifiée.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Aucune date de remise des offres vérifiée dans le dossier.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "La date « remise » du 14/01/2027 (TF049 748 - Ccas Gd Ch - RC VF p.1) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "La date « visite » du 10/12/2026 (TF049 748 - Ccas Gd Ch - RC VF p.11) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "La date « visite » du 10/12/2026 (TF049 748 - Ccas Gd Ch - RC VF p.11) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "La date « visite » du 16/12/2026 (TF049 748 - Ccas Gd Ch - RC VF p.11) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "La date « visite » du 16/12/2026 (TF049 748 - Ccas Gd Ch - RC VF p.11) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "La date « visite » du 17/12/2026 (CCAP_Annexe 4_Planning Etude p.1) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "La date « questions » du 08/01/2027 (TF049 748 - Ccas Gd Ch - RC VF p.15) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le TF049 748 - Ccas Gd Ch - AE - LOT  01 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le TF049 748 - Ccas Gd Ch - AE - LOT  02 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le DPGF (E) Lot 1 Menuiserie - stores - peinture décorative : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le DPGF (I) Lot 2 Electricité éclairage : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages non lues (plans/annexes graphiques) : TT.3N.D12-Folio (1)-ind I (page 1), TT.3N.D12-Folio (2)-ind I (page 1), TT.3Q.D12-Folio (1)-ind I (page 1).",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages non lues (pièces non identifiées, en partie lisibles) : 25050-DCE-Pièces graphiques-Lot 1 (page 3), 25050-DCE-Pièces graphiques-Lot 1 (page 11).",
+      "niveau": "info",
+      "bloquante": false
+     }
+    ],
+    "nb_etapes": 2,
+    "cout_usd": 0.24419,
+    "duree_s": 81.75463337497786,
+    "modele": "claude-sonnet-5-5",
+    "date_reference": "2026-11-19",
+    "analyse_id": "2f705f29f92a4d899cd4e78ed7981d81"
+   },
+   "trace": {
+    "analyse_id": "2f705f29f92a4d899cd4e78ed7981d81",
+    "modele": "claude-sonnet-5-5",
+    "debut": "2026-11-30T13:07:41.924135+00:00",
+    "fin": "2026-11-30T13:09:03.678851+00:00",
+    "nb_etapes": 2,
+    "cout_usd": 0.24419,
+    "raison_arret": "termine",
+    "decision": "go"
+   },
+   "etapes": [
+    {
+     "n": 1,
+     "outil": "fixe_appel_1",
+     "entree": {
+      "pages": 15
+     },
+     "sortie": "{\"exigences\": [{\"texte\": \"Visite obligatoire du site, sur demande d'accès préalable (condition de participation).\", \"type\": \"eliminatoire\", \"eliminatoire\": true, \"piece\": \"TF049 748 - Ccas Gd Ch - RC VF\", \"page\": 11, \"citation\": \"La visite du site est obligatoire et nécessite une demande d’accès au…",
+     "jetons_entree": 14822,
+     "jetons_sortie": 6430,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.093944,
+     "duree_s": 36.8831070419983
+    },
+    {
+     "n": 2,
+     "outil": "fixe_appel_2",
+     "entree": {
+      "pages": 12
+     },
+     "sortie": "{\"exigences\": [{\"texte\": \"Visite obligatoire du site, sur demande d'accès préalable (condition de participation).\", \"type\": \"eliminatoire\", \"eliminatoire\": true, \"piece\": \"TF049 748 - Ccas Gd Ch - RC VF\", \"page\": 11, \"citation\": \"La visite du site est obligatoire et nécessite une demande d’accès au…",
+     "jetons_entree": 34698,
+     "jetons_sortie": 8085,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.150246,
+     "duree_s": 44.850592333008535
+    }
+   ],
+   "memoire": null
+  },
+  "agent": {
+   "methode": "agent",
+   "analyse": {
+    "idweb": "26-112240",
+    "decision": "a_verifier",
+    "decision_agent": "go",
+    "raisons": [
+     "Lot 2 Électricité – Éclairage : c'est le cœur de métier de Volta Bièvre (électricité générale, rénovation électrique de bâtiments publics, Qualifelec E2). Le chantier est à Paris 1er, dans la zone d'intervention (75).",
+     "Le RC n'exige aucune qualification précise. Il demande seulement « le cas échéant » des certifications de type QUALIBAT ou équivalent. Il ne fixe ni chiffre d'affaires minimum, ni effectif minimum, ni nombre minimal de références.",
+     "Assurances : le RC demande les polices (RC et décennale) sans montant minimum. L'entreprise a une décennale de 1,5 M€ et une RC de 5 M€. L'attestation devra lister les activités garanties.",
+     "POINT ÉLIMINATOIRE : la visite du site est obligatoire. Les seuls créneaux sont les 10 décembre 2026 (9h, 14h) et 16 décembre 2026 (10h, 15h), soit dans 21 jours pour le premier. Il faut réserver très vite par courriel, avec les pièces d'identité des visiteurs. Le RC est contradictoire sur le délai de demande (72h minimum de traitement, mais demande « au maximum 48h à l'avance »). Il vaut mieux demander tôt et confirmer par téléphone. Les plans ne sont transmis qu'après la visite.",
+     "Remise des candidatures et offres le jeudi 14 janvier 2027 à 12h (dans 56 jours), sur PLACE. Chaque document doit être signé électroniquement, avec un certificat référencé. Les questions sont à poser au plus tard 6 jours avant la date limite.",
+     "Pièces à fournir : DC1/DC2, note sur les moyens, références, attestations de visite et de confidentialité, acte d'engagement, DPGF, planning, polices d'assurance, Kbis de moins de 3 mois, RIB, mémoire technique de 25 pages maximum.",
+     "Références : la plus proche est la rénovation électrique du groupe scolaire de Vitry (2025, 285 k€, LED, conformité). L'alarme incendie du centre hospitalier de Villeneuve-Saint-Georges (2022, 215 k€) a été faite en site occupé. Aucune n'est sur un monument historique. Le RC demande une opération en site occupé avec contraintes de sûreté, donc il faut bien choisir la référence mise en avant.",
+     "Critères : valeur technique 60 % (mémoire en 6 sous-critères de 10 % chacun), prix 40 %. Le mémoire pèse lourd, donc l'effort de rédaction est important.",
+     "Points à vérifier : la page 1 de l'acte d'engagement du lot 2 est illisible (.doc). Les montants du marché ne sont pas précisés dans les pièces lues. L'acheteur BIJPAC n'a pas été trouvé dans l'annuaire, ce qui ne prouve rien. Le RC cite par erreur le « Tribunal de Commerce » comme lieu des travaux, alors que le chantier est à la Cour de Cassation. Le CCTP prévoit aussi des travaux de courants faibles et de gestion des éclairages, à chiffrer. L'entreprise couvre ces métiers (courants faibles, CFA)."
+    ],
+    "exigences": [
+     {
+      "texte": "Visite du site obligatoire sur demande préalable (créneaux 10 et 16 décembre uniquement)",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 11,
+      "citation": "La visite du site est obligatoire et nécessite une demande d’accès au préalable.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Aucun autre créneau de visite que ceux fixés",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 11,
+      "citation": "Aucun autre créneau de visite ne sera proposé aux candidats.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Attestation de visite et attestation de confidentialité signées à retourner",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 8,
+      "citation": "Les candidats devront retourner complétées et signées l’attestation de visite ainsi que l'attestation de confidentialité.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Références de travaux similaires des 5 dernières années, dont une opération comparable en site occupé avec contraintes de sûreté/sécurité",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 8,
+      "citation": "Les références de travaux similaires exécutés au cours des 5 dernières années",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Déclaration de banque ou preuve d'assurance risques professionnels ; copie des polices d'assurance à l'offre",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 9,
+      "citation": "La copie des polices d’assurances ;",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Mémoire technique de 25 pages maximum, contractuel",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 9,
+      "citation": "Le mémoire technique aura un maximum de 25 pages (hors annexes utiles).",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Documents signés électroniquement individuellement (certificat référencé), dépôt sur PLACE",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 12,
+      "citation": "Chaque document doit être signé individuellement.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     }
+    ],
+    "dates": [
+     {
+      "nature": "remise",
+      "date": "2027-01-14T12:00:00",
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 1,
+      "citation": "Jeudi 14 janvier à 12h",
+      "citation_verifiee": false
+     },
+     {
+      "nature": "visite",
+      "date": "2026-12-10T09:00:00",
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 11,
+      "citation": "Jeudi 10 décembre à 9h",
+      "citation_verifiee": false
+     },
+     {
+      "nature": "visite",
+      "date": "2026-12-16T15:00:00",
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 11,
+      "citation": "Mercredi 16 décembre à 15h",
+      "citation_verifiee": false
+     }
+    ],
+    "criteres": [
+     "Valeur technique de l'offre 60 % (mémoire technique : méthodologie 10, contraintes d'exécution/approvisionnements 10, moyens humains 10, moyens matériels 10, planning 10, environnement 10) ; Prix 40 %"
+    ],
+    "pieces_illisibles": [
+     "TF049 748 - Ccas Gd Ch - AE - LOT  01 (page 1)",
+     "TF049 748 - Ccas Gd Ch - AE - LOT  02 (page 1)",
+     "25050-DCE-Pièces graphiques-Lot 1 (page 3)",
+     "25050-DCE-Pièces graphiques-Lot 1 (page 11)",
+     "TT.3N.D12-Folio (1)-ind I (page 1)",
+     "TT.3N.D12-Folio (2)-ind I (page 1)",
+     "TT.3Q.D12-Folio (1)-ind I (page 1)",
+     "DPGF (E) Lot 1 Menuiserie - stores - peinture décorative (page 1)",
+     "DPGF (I) Lot 2 Electricité éclairage (page 1)"
+    ],
+    "partiel": false,
+    "alertes": [
+     "Décision de l'agent « go » remplacée par « a_verifier » par les contrôles du code.",
+     "Éliminatoire à vérifier à la main : « Visite du site obligatoire sur demande préalable (créneaux 10 et 16 décembre uniquement) » (TF049 748 - Ccas Gd Ch - RC VF p.11) : visite obligatoire sans date à venir vérifiée.",
+     "Éliminatoire à vérifier à la main : « Aucun autre créneau de visite que ceux fixés » (TF049 748 - Ccas Gd Ch - RC VF p.11) : aucune règle du code ne s'applique.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Références de travaux similaires des 5 dernières années, dont une opération comparable en site occupé avec contraintes de sûreté/sécurité » (TF049 748 - Ccas Gd Ch - RC VF p.8) : aucune règle du code ne s'applique.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Déclaration de banque ou preuve d'assurance risques professionnels ; copie des polices d'assurance à l'offre » (TF049 748 - Ccas Gd Ch - RC VF p.9) : aucune règle du code ne s'applique.",
+     "Aucune date de remise des offres vérifiée dans le dossier.",
+     "La date « remise » du 14/01/2027 (TF049 748 - Ccas Gd Ch - RC VF p.1) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+     "La date « visite » du 10/12/2026 (TF049 748 - Ccas Gd Ch - RC VF p.11) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+     "La date « visite » du 16/12/2026 (TF049 748 - Ccas Gd Ch - RC VF p.11) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+     "Pages scannées non lues dans le TF049 748 - Ccas Gd Ch - AE - LOT  01 : p. 1.",
+     "Pages scannées non lues dans le TF049 748 - Ccas Gd Ch - AE - LOT  02 : p. 1.",
+     "Pages scannées non lues dans le DPGF (E) Lot 1 Menuiserie - stores - peinture décorative : p. 1.",
+     "Pages scannées non lues dans le DPGF (I) Lot 2 Electricité éclairage : p. 1.",
+     "Pages non lues (plans/annexes graphiques) : TT.3N.D12-Folio (1)-ind I (page 1), TT.3N.D12-Folio (2)-ind I (page 1), TT.3Q.D12-Folio (1)-ind I (page 1).",
+     "Pages non lues (pièces non identifiées, en partie lisibles) : 25050-DCE-Pièces graphiques-Lot 1 (page 3), 25050-DCE-Pièces graphiques-Lot 1 (page 11)."
+    ],
+    "alertes_niveau": [
+     {
+      "texte": "Décision de l'agent « go » remplacée par « a_verifier » par les contrôles du code.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Visite du site obligatoire sur demande préalable (créneaux 10 et 16 décembre uniquement) » (TF049 748 - Ccas Gd Ch - RC VF p.11) : visite obligatoire sans date à venir vérifiée.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Aucun autre créneau de visite que ceux fixés » (TF049 748 - Ccas Gd Ch - RC VF p.11) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Exigence notée non éliminatoire par l'agent, à vérifier : « Références de travaux similaires des 5 dernières années, dont une opération comparable en site occupé avec contraintes de sûreté/sécurité » (TF049 748 - Ccas Gd Ch - RC VF p.8) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Exigence notée non éliminatoire par l'agent, à vérifier : « Déclaration de banque ou preuve d'assurance risques professionnels ; copie des polices d'assurance à l'offre » (TF049 748 - Ccas Gd Ch - RC VF p.9) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Aucune date de remise des offres vérifiée dans le dossier.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "La date « remise » du 14/01/2027 (TF049 748 - Ccas Gd Ch - RC VF p.1) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "La date « visite » du 10/12/2026 (TF049 748 - Ccas Gd Ch - RC VF p.11) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "La date « visite » du 16/12/2026 (TF049 748 - Ccas Gd Ch - RC VF p.11) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le TF049 748 - Ccas Gd Ch - AE - LOT  01 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le TF049 748 - Ccas Gd Ch - AE - LOT  02 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le DPGF (E) Lot 1 Menuiserie - stores - peinture décorative : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le DPGF (I) Lot 2 Electricité éclairage : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages non lues (plans/annexes graphiques) : TT.3N.D12-Folio (1)-ind I (page 1), TT.3N.D12-Folio (2)-ind I (page 1), TT.3Q.D12-Folio (1)-ind I (page 1).",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages non lues (pièces non identifiées, en partie lisibles) : 25050-DCE-Pièces graphiques-Lot 1 (page 3), 25050-DCE-Pièces graphiques-Lot 1 (page 11).",
+      "niveau": "info",
+      "bloquante": false
+     }
+    ],
+    "nb_etapes": 33,
+    "cout_usd": 0.1809073,
+    "duree_s": 36.83729250001488,
+    "modele": "claude-sonnet-5-5",
+    "date_reference": "2026-11-19",
+    "analyse_id": "c9b4c4cfbedb43d7a7bbe9782e6fd21c"
+   },
+   "trace": {
+    "analyse_id": "c9b4c4cfbedb43d7a7bbe9782e6fd21c",
+    "modele": "claude-sonnet-5-5",
+    "debut": "2026-11-30T13:01:05.108089+00:00",
+    "fin": "2026-11-30T13:01:41.943838+00:00",
+    "nb_etapes": 33,
+    "cout_usd": 0.1809073,
+    "raison_arret": "termine",
+    "decision": "go"
+   },
+   "etapes": [
+    {
+     "n": 1,
+     "outil": "lister_pieces",
+     "entree": {},
+     "sortie": "- 25050-DCE-Pièces graphiques-Lot 1 : 24 page(s)\n- Annexe 2 AE_ charte de confidentialité : 3 page(s)\n- Annexe 3 AE_ probité et déontologie : 1 page(s)\n- Annexe LC - Attestation de confidentialité : 1 page(s)\n- CCAP_Annexe 1_PGC : 38 page(s)\n- CCAP_Annexe 2_RICT : 11 page(s)\n- CCAP_Annexe 3 _Diagno…",
+     "jetons_entree": 3732,
+     "jetons_sortie": 55,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.009878,
+     "duree_s": 0.8528392090229318
+    },
+    {
+     "n": 2,
+     "outil": "consulter_profil",
+     "entree": {},
+     "sortie": "Entreprise : Volta Bièvre (Arcueil (Val-de-Marne)), 25 salariés, chiffre d'affaires 3200000 €\nMétiers : électricité générale (courants forts) ; courants faibles (réseaux informatiques, contrôle d'accès, vidéosurveillance et vidéoprotection, alarmes intrusion et incendie) ; éclairage public et éclai…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.3208016753196716e-05
+    },
+    {
+     "n": 3,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "debut": 1,
+      "fin": 5
+     },
+     "sortie": "<piece nom=\"TF049 748 - Ccas Gd Ch - RC VF\" page=\"1\">\nMinistère de la Justice \n- - - - - - \nTRAVAUX D’AMELIORATION DE L’ECLAIRAGE DE LA GRAND \nCHAMBRE DE LA COUR DE CASSATION DU PALAIS DE JUSTICE DE \nPARIS. \n \n \nCette phase de travaux comprend notamment le remplacement d’une partie du système d’écl…",
+     "jetons_entree": 1362,
+     "jetons_sortie": 115,
+     "jetons_cache_lus": 3728,
+     "cout_usd": 0.0049268,
+     "duree_s": 1.0505486669717357
+    },
+    {
+     "n": 4,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "debut": 6,
+      "fin": 10
+     },
+     "sortie": "<piece nom=\"TF049 748 - Ccas Gd Ch - RC VF\" page=\"6\">\n2.6 \n Coordonnateur sécurité et protection de la santé des \ntravailleurs \n \nDans le cadre de la présente opération, la mission de coordination en matière de \nsécurité et de protection de la santé des travailleurs, exécutée dans le cadre des \ndis…",
+     "jetons_entree": 3593,
+     "jetons_sortie": 115,
+     "jetons_cache_lus": 5088,
+     "cout_usd": 0.0106403,
+     "duree_s": 1.1061548760626465
+    },
+    {
+     "n": 5,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "debut": 11,
+      "fin": 15
+     },
+     "sortie": "<piece nom=\"TF049 748 - Ccas Gd Ch - RC VF\" page=\"11\">\nARTICLE 6. VISITE OBLIGATOIRE DU SITE \n \nLa visite du site est obligatoire et nécessite une demande d’accès au préalable. \nToutes les demandes nécessitent un délai de traitement de minimum de 72h. \n \nLa prise de rendez-vous s'effectue par courr…",
+     "jetons_entree": 4830,
+     "jetons_sortie": 115,
+     "jetons_cache_lus": 8679,
+     "cout_usd": 0.0140919,
+     "duree_s": 1.0710542909801006
+    },
+    {
+     "n": 6,
+     "outil": "chercher",
+     "entree": {
+      "texte": "Qualifelec"
+     },
+     "sortie": "Aucun résultat.",
+     "jetons_entree": 4796,
+     "jetons_sortie": 268,
+     "jetons_cache_lus": 13507,
+     "cout_usd": 0.0160197,
+     "duree_s": 1.8355935409781523
+    },
+    {
+     "n": 7,
+     "outil": "chercher",
+     "entree": {
+      "texte": "qualification exigée"
+     },
+     "sortie": "<piece nom=\"TF049 748 - Ccas Gd Ch - CCAP VF\" page=\"54\">\nations du titulaire Il devra, de plus, fournir la photocopie du certificat de renouvellement de ses qualifications professionnelles. À chaque échéance annuelle, l’entrepreneur fournira des attestations d’assurance, identiques à celles fournie…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.006387165980413556
+    },
+    {
+     "n": 8,
+     "outil": "chercher",
+     "entree": {
+      "texte": "assurance"
+     },
+     "sortie": "<piece nom=\"TF049 748 - Ccas Gd Ch - CCAP VF\" page=\"54\">\nion, l’entrepreneur ainsi que ses sous-traitants doivent justifier qu’ils sont titulaires : - D’une assurance garantissant les tiers en cas d’accident ou de dommage causés par l’exécution des travaux ; - D’une assurance couvrant les responsab…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.0038000000058673322
+    },
+    {
+     "n": 9,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "TF049 748 - Ccas Gd Ch - CCAP VF",
+      "debut": 28,
+      "fin": 28
+     },
+     "sortie": "<piece nom=\"TF049 748 - Ccas Gd Ch - CCAP VF\" page=\"28\">\nCahier des Clauses Administratives particulières \n \n \nPage 28 sur 69 \ncette défaillance. \n \n Production des documents visés aux articles D.8222-5 et 7 du Code du travail \n \nSur demande écrite du représentant du pouvoir adjudicateur, en recomm…",
+     "jetons_entree": 2849,
+     "jetons_sortie": 403,
+     "jetons_cache_lus": 18301,
+     "cout_usd": 0.012981600000000001,
+     "duree_s": 2.480541208991781
+    },
+    {
+     "n": 10,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "TF049 748 - Ccas Gd Ch - CCAP VF",
+      "debut": 54,
+      "fin": 54
+     },
+     "sortie": "<piece nom=\"TF049 748 - Ccas Gd Ch - CCAP VF\" page=\"54\">\nCahier des Clauses Administratives particulières \n \n \nPage 54 sur 69 \ncommencement d’exécution, l’entrepreneur ainsi que ses sous-traitants doivent justifier \nqu’ils sont titulaires : \n- \nD’une assurance garantissant les tiers en cas d’accide…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.5042023733258247e-05
+    },
+    {
+     "n": 11,
+     "outil": "chercher",
+     "entree": {
+      "texte": "SS4"
+     },
+     "sortie": "Aucun résultat.",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.0014844169490970671
+    },
+    {
+     "n": 12,
+     "outil": "chercher",
+     "entree": {
+      "texte": "certification"
+     },
+     "sortie": "<piece nom=\"CCAP_Annexe 3 _Diagnostic Amiante\" page=\"2\">\n .............. 1 Quai de la Corse 75015 PARIS 15 Le(s) signataire(s) NOM Prénom Fonction Organisme certification Détail de la certification Opérateur(s) de repérage ayant participé au repérage ------------------------ Personne(s) signataire(…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.0036612499970942736
+    },
+    {
+     "n": 13,
+     "outil": "chercher",
+     "entree": {
+      "texte": "habilitation électrique"
+     },
+     "sortie": "<piece nom=\"CCAP_Annexe 1_PGC\" page=\"38\">\nconduite des appareils concernés. https://code.travail.gouv.fr/code-du-travail/r4323-55 [R9] Risque électrique — Code du travail R. 4544-5 : travaux hors tension et consignation ; habilitations selon les opérations confiées. https://code.travail.gouv.fr/cod…",
+     "jetons_entree": 3670,
+     "jetons_sortie": 269,
+     "jetons_cache_lus": 21148,
+     "cout_usd": 0.0139788,
+     "duree_s": 1.8671666249865666
+    },
+    {
+     "n": 14,
+     "outil": "chercher",
+     "entree": {
+      "texte": "visite obligatoire attestation"
+     },
+     "sortie": "<piece nom=\"TF049 748 - Ccas Gd Ch - RC VF\" page=\"8\">\nplans et autres documents relatifs à la consultation seront transmis aux candidats ayant réalisé la visite obligatoire. Les candidats devront retourner complétées et signées l’attestation de visite ainsi que l'attestation de confidentialité. ART…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.006177250004839152
+    },
+    {
+     "n": 15,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "CCTP (I) Lot 2 Electricité éclairage",
+      "debut": 1,
+      "fin": 5
+     },
+     "sortie": "<piece nom=\"CCTP (I) Lot 2 Electricité éclairage\" page=\"1\">\nPARIS (75001) \n \nPALAIS DE JUSTICE DE PARIS \nCOUR DE CASSATION \n \nRénovation de l'éclairage de la  \nGrand’ chambre \n \n \nC.C.T.P. Lot N°2 ELECTRICITE - ECLAIRAGE  \n \n \nB3E – 38 RUE PAUL DIACRE – 57000 METZ \nTél : [téléphone masqué] – Email…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.00015999999595806003
+    },
+    {
+     "n": 16,
+     "outil": "chercher",
+     "entree": {
+      "texte": "chiffre d'affaires"
+     },
+     "sortie": "<piece nom=\"CCTP (I) Lot 2 Electricité éclairage\" page=\"33\">\n 63 63 50 63 63 95 227 63 63 63 63 120 283,5 63 63 63 150 346,3 63 63 S e c t i o n n o m i n a l e d e s â m e s e n m m ² S e c t i o n d ' o c c u p a t i o n d e s c o n d u c t e u r s e n m m ² UTILISATION DES CONDUITS Conducteurs H…",
+     "jetons_entree": 7826,
+     "jetons_sortie": 472,
+     "jetons_cache_lus": 24816,
+     "cout_usd": 0.026765599999999997,
+     "duree_s": 3.0512159159989096
+    },
+    {
+     "n": 17,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "TF049 748 - Ccas Gd Ch - AE - LOT  02",
+      "debut": 1,
+      "fin": 5
+     },
+     "sortie": "<piece nom=\"TF049 748 - Ccas Gd Ch - AE - LOT  02\" page=\"1\">\n[page illisible ou sans texte : image ou scan] [illisible : type de fichier non géré (.doc)]\n</piece>\n<piece nom=\"TF049 748 - Ccas Gd Ch - AE - LOT  02\" page=\"2\">\nActe d’Engagement \n \n2 \nA remplir par le Titulaire \n \nARTICLE 1ER - CONTRAC…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 6.0416990891098976e-05
+    },
+    {
+     "n": 18,
+     "outil": "verifier_acheteur",
+     "entree": {
+      "nom_ou_siren": "BIJPAC"
+     },
+     "sortie": "Acheteur non trouvé, ou annuaire indisponible : ne rien conclure de ce silence.",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.719807333953213
+    },
+    {
+     "n": 19,
+     "outil": "calculer_delai",
+     "entree": {
+      "date_iso": "2027-01-14"
+     },
+     "sortie": "56 jours entre le 2026-11-19 (date de référence) et le 2027-01-14",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 3.454094985499978e-05
+    },
+    {
+     "n": 20,
+     "outil": "calculer_delai",
+     "entree": {
+      "date_iso": "2026-12-10"
+     },
+     "sortie": "21 jours entre le 2026-11-19 (date de référence) et le 2026-12-10",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.6665959265083075e-05
+    },
+    {
+     "n": 21,
+     "outil": "chercher_references",
+     "entree": {
+      "sujet": "rénovation éclairage monument historique site occupé sécurité bâtiment public Paris"
+     },
+     "sortie": "- Rénovation de l'éclairage public, quartiers nord (Ville de Choisy-le-Roi, 2024, 330000 €) : Remplacement de 420 luminaires par des LED avec abaissement nocturne, sur trois quartiers.\n- Remplacement de l'alarme incendie et des courants faibles du pavillon B (Centre hospitalier intercommunal de Vil…",
+     "jetons_entree": 5620,
+     "jetons_sortie": 165,
+     "jetons_cache_lus": 32640,
+     "cout_usd": 0.018963,
+     "duree_s": 1.588755915989168
+    },
+    {
+     "n": 22,
+     "outil": "noter_date",
+     "entree": {
+      "nature": "remise",
+      "date": "2027-01-14T12:00:00",
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 1,
+      "citation": "Jeudi 14 janvier à 12h"
+     },
+     "sortie": "Date notée (1 au total).",
+     "jetons_entree": 472,
+     "jetons_sortie": 2356,
+     "jetons_cache_lus": 38258,
+     "cout_usd": 0.028564799999999998,
+     "duree_s": 11.69085370801622
+    },
+    {
+     "n": 23,
+     "outil": "noter_date",
+     "entree": {
+      "nature": "visite",
+      "date": "2026-12-10T09:00:00",
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 11,
+      "citation": "Jeudi 10 décembre à 9h"
+     },
+     "sortie": "Date notée (2 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 6.558402674272656e-05
+    },
+    {
+     "n": 24,
+     "outil": "noter_date",
+     "entree": {
+      "nature": "visite",
+      "date": "2026-12-16T15:00:00",
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 11,
+      "citation": "Mercredi 16 décembre à 15h"
+     },
+     "sortie": "Date notée (3 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 7.795804413035512e-05
+    },
+    {
+     "n": 25,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Visite du site obligatoire sur demande préalable (créneaux 10 et 16 décembre uniquement)",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 11,
+      "citation": "La visite du site est obligatoire et nécessite une demande d’accès au préalable."
+     },
+     "sortie": "Exigence notée (1 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 5.27920201420784e-05
+    },
+    {
+     "n": 26,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Aucun autre créneau de visite que ceux fixés",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 11,
+      "citation": "Aucun autre créneau de visite ne sera proposé aux candidats."
+     },
+     "sortie": "Exigence notée (2 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 4.316598642617464e-05
+    },
+    {
+     "n": 27,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Attestation de visite et attestation de confidentialité signées à retourner",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 8,
+      "citation": "Les candidats devront retourner complétées et signées l’attestation de visite ainsi que l'attestation de confidentialité."
+     },
+     "sortie": "Exigence notée (3 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 4.199997056275606e-05
+    },
+    {
+     "n": 28,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Références de travaux similaires des 5 dernières années, dont une opération comparable en site occupé avec contraintes de sûreté/sécurité",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 8,
+      "citation": "Les références de travaux similaires exécutés au cours des 5 dernières années"
+     },
+     "sortie": "Exigence notée (4 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.708301715552807e-05
+    },
+    {
+     "n": 29,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Déclaration de banque ou preuve d'assurance risques professionnels ; copie des polices d'assurance à l'offre",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 9,
+      "citation": "La copie des polices d’assurances ;"
+     },
+     "sortie": "Exigence notée (5 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.699995482340455e-05
+    },
+    {
+     "n": 30,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Mémoire technique de 25 pages maximum, contractuel",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 9,
+      "citation": "Le mémoire technique aura un maximum de 25 pages (hors annexes utiles)."
+     },
+     "sortie": "Exigence notée (6 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.1417025234550238e-05
+    },
+    {
+     "n": 31,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Documents signés électroniquement individuellement (certificat référencé), dépôt sur PLACE",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 12,
+      "citation": "Chaque document doit être signé individuellement."
+     },
+     "sortie": "Exigence notée (7 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.3124954421073198e-05
+    },
+    {
+     "n": 32,
+     "outil": "noter_critere",
+     "entree": {
+      "texte": "Valeur technique de l'offre 60 % (mémoire technique : méthodologie 10, contraintes d'exécution/approvisionnements 10, moyens humains 10, moyens matériels 10, planning 10, environnement 10) ; Prix 40 %"
+     },
+     "sortie": "Critère noté (1 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.2125005014240742e-05
+    },
+    {
+     "n": 33,
+     "outil": "terminer",
+     "entree": {
+      "decision": "go",
+      "raisons": [
+       "Lot 2 Électricité – Éclairage : c'est le cœur de métier de Volta Bièvre (électricité générale, rénovation électrique de bâtiments publics, Qualifelec E2). Le chantier est à Paris 1er, dans la zone d'intervention (75).",
+       "Le RC n'exige aucune qualification précise. Il demande seulement « le cas échéant » des certifications de type QUALIBAT ou équivalent. Il ne fixe ni chiffre d'affaires minimum, ni effectif minimum, ni nombre minimal de références.",
+       "Assurances : le RC demande les polices (RC et décennale) sans montant minimum. L'entreprise a une décennale de 1,5 M€ et une RC de 5 M€. L'attestation devra lister les activités garanties.",
+       "POINT ÉLIMINATOIRE : la visite du site est obligatoire. Les seuls créneaux sont les 10 décembre 2026 (9h, 14h) et 16 décembre 2026 (10h, 15h), soit dans 21 jours pour le premier. Il faut réserver très vite par courriel, avec les pièces d'identité des visiteurs. Le RC est contradictoire sur le délai…",
+       "Remise des candidatures et offres le jeudi 14 janvier 2027 à 12h (dans 56 jours), sur PLACE. Chaque document doit être signé électroniquement, avec un certificat référencé. Les questions sont à poser au plus tard 6 jours avant la date limite.",
+       "Pièces à fournir : DC1/DC2, note sur les moyens, références, attestations de visite et de confidentialité, acte d'engagement, DPGF, planning, polices d'assurance, Kbis de moins de 3 mois, RIB, mémoire technique de 25 pages maximum.",
+       "Références : la plus proche est la rénovation électrique du groupe scolaire de Vitry (2025, 285 k€, LED, conformité). L'alarme incendie du centre hospitalier de Villeneuve-Saint-Georges (2022, 215 k€) a été faite en site occupé. Aucune n'est sur un monument historique. Le RC demande une opération e…",
+       "Critères : valeur technique 60 % (mémoire en 6 sous-critères de 10 % chacun), prix 40 %. Le mémoire pèse lourd, donc l'effort de rédaction est important.",
+       "Points à vérifier : la page 1 de l'acte d'engagement du lot 2 est illisible (.doc). Les montants du marché ne sont pas précisés dans les pièces lues. L'acheteur BIJPAC n'a pas été trouvé dans l'annuaire, ce qui ne prouve rien. Le RC cite par erreur le « Tribunal de Commerce » comme lieu des travaux…"
+      ]
+     },
+     "sortie": "Analyse terminée.",
+     "jetons_entree": 2790,
+     "jetons_sortie": 1325,
+     "jetons_cache_lus": 38728,
+     "cout_usd": 0.024096799999999998,
+     "duree_s": 9.469318417017348
+    }
+   ],
+   "memoire": {
+    "sections": [
+     {
+      "critere": "Valeur technique de l'offre 60 % (mémoire technique : méthodologie 10, contraintes d'exécution/approvisionnements 10, moyens humains 10, moyens matériels 10, planning 10, environnement 10)",
+      "titre": "Mémoire technique de Volta Bièvre",
+      "texte": "1. Méthodologie\n\nVolta Bièvre est une entreprise d'électricité de 25 personnes basée à Arcueil (Val-de-Marne). Elle intervient en courants forts, en courants faibles, en éclairage public et sportif, en bornes de recharge et en rénovation électrique de bâtiments publics. Nous abordons ce chantier en quatre temps : visite et relevé, préparation, réalisation, réception.\n\nVisite du site : la visite est obligatoire sur demande préalable. Nous la considérons comme une condition de recevabilité de notre offre. [À compléter : confirmer que la demande préalable de visite a été envoyée, indiquer le créneau retenu parmi ceux fixés par le règlement de la consultation et joindre l'attestation de visite]\n\nPréparation : relevé de l'existant, repérage des tableaux et des circuits, vérification des besoins de puissance, plans d'exécution et fiches techniques soumis au maître d'ouvrage avant toute commande. [À compléter : nature exacte des travaux du marché, bâtiment concerné et pièces techniques du dossier (CCTP), pour adapter cette méthode]\n\nRéalisation : nous avançons par zones, avec une consigne de sécurité et une remise en service de chaque zone avant de passer à la suivante. Nous avons déjà procédé ainsi pour la rénovation électrique du groupe scolaire Jules Ferry [R1] : remplacement des tableaux, passage à l'éclairage LED et mise en conformité de 14 classes, pendant les vacances d'été. Nous l'avons aussi fait pour la réhabilitation électrique de 120 logements, résidence des Lilas [R5] : colonnes montantes, tableaux d'abonné et VMC dans des logements occupés.\n\nRéception : contrôles et essais avant la réception, remise des documents de fin de travaux (plans de récolement, notices, schémas). [À compléter : procédure interne de contrôle et d'autocontrôle, et organisme de contrôle éventuel]\n\n2. Contraintes d'exécution et approvisionnements\n\nContraintes d'exécution : nous savons travailler en site occupé et par phases. C'est le cas pour le remplacement de l'alarme incendie et des courants faibles du pavillon B du centre hospitalier de Villeneuve-Saint-Georges [R12] : système de sécurité incendie de catégorie A, appel malade et câblage, en site occupé par phases. Nous avons aussi tenu des travaux dans des écoles pendant les périodes de fermeture [R1]. Nous détaillerons avec le maître d'ouvrage les coupures d'alimentation, les accès et les horaires pour limiter la gêne aux occupants. Notre certification MASE, qui porte sur la sécurité des entreprises extérieures, encadre notre intervention dans les sites des clients. [À compléter : contraintes propres au site (occupation, horaires, accès, zones sensibles) à reprendre du règlement de consultation et de la visite]\n\nApprovisionnements : nous passons les commandes de matériels à délai long (tableaux, luminaires, équipements de sécurité incendie ou de courants faibles) dès la validation des fiches techniques. [À compléter : fournisseurs principaux, délais d'approvisionnement constatés, solutions de repli en cas de rupture, stockage]\n\n3. Moyens humains\n\nL'effectif de l'entreprise est de 25 personnes. Nos équipes couvrent les courants forts, les courants faibles, l'éclairage et les bornes de recharge. Nos qualifications sont les suivantes : Qualifelec E2 (installations électriques, courants forts), Qualifelec CFA (courants faibles), Qualifelec IRVE (bornes de recharge), Qualifelec ECL (éclairage extérieur), RGE Qualifelec (rénovation énergétique, éclairage performant) et MASE. [À compléter : composition nominative de l'équipe affectée au chantier (conducteur de travaux, chef de chantier, électriciens, techniciens courants faibles), niveaux d'habilitation électrique, CV et formations]\n\nNous avons mené des chantiers de nature proche avec ces équipes : l'électricité courants forts et faibles de l'extension de l'école maternelle Les Bleuets [R2] (extension de 4 classes, réseau informatique et interphonie) et le câblage courants faibles et contrôle d'accès du lycée professionnel Gustave Eiffel [R11] (réseau informatique de 3 bâtiments, wifi, vidéosurveillance et contrôle d'accès par badge).\n\n4. Moyens matériels\n\n[À compléter : liste du matériel et des véhicules de l'entreprise (outillage, appareils de mesure et de contrôle, nacelles ou échafaudages, véhicules), moyens de signalisation et de protection de chantier, et outils informatiques de suivi]\n\n5. Planning\n\nNous établirons un planning détaillé par zones et par phases, validé avec le maître d'ouvrage avant le démarrage. Il comprendra la période de préparation, les approvisionnements, les interventions, les essais et la réception. Il sera mis à jour à chaque réunion de chantier. Pour les travaux de rénovation en période de fermeture, nous calons les interventions sur les dates d'inoccupation, comme sur le groupe scolaire Jules Ferry [R1]. [À compléter : durée globale proposée, date de démarrage, jalons, nombre d'équipes mobilisées et délais imposés par le dossier de consultation]\n\n6. Environnement\n\nNous privilégions l'éclairage LED et les solutions économes en énergie. Nous avons installé des projecteurs LED à gradation avec télécommande et comptage d'énergie au gymnase Léo Lagrange [R3], et remplacé 420 luminaires par des LED avec abaissement nocturne pour la rénovation de l'éclairage public des quartiers nord de Choisy-le-Roi [R7]. Notre qualification RGE Qualifelec atteste de notre savoir-faire en rénovation énergétique et en éclairage performant. [À compléter : gestion et tri des déchets de chantier (filières de reprise des anciens luminaires et tableaux), organisation propre du chantier, limitation des nuisances, éventuelle certification environnementale de l'entreprise]",
+      "references_citees": [
+       "Rénovation électrique du groupe scolaire Jules Ferry",
+       "Réhabilitation électrique de 120 logements, résidence des Lilas",
+       "Remplacement de l'alarme incendie et des courants faibles du pavillon B",
+       "Électricité de l'extension de l'école maternelle Les Bleuets",
+       "Câblage courants faibles et contrôle d'accès du lycée",
+       "Éclairage sportif du gymnase Léo Lagrange",
+       "Rénovation de l'éclairage public, quartiers nord"
+      ],
+      "a_completer": [
+       "Confirmer que la demande préalable de visite a été envoyée, indiquer le créneau retenu parmi ceux fixés par le règlement de la consultation et joindre l'attestation de visite",
+       "Nature exacte des travaux du marché, bâtiment concerné et pièces techniques du dossier (CCTP)",
+       "Procédure interne de contrôle et d'autocontrôle, et organisme de contrôle éventuel",
+       "Contraintes propres au site (occupation, horaires, accès, zones sensibles) à reprendre du règlement de consultation et de la visite",
+       "Fournisseurs principaux, délais d'approvisionnement constatés, solutions de repli en cas de rupture, stockage",
+       "Composition nominative de l'équipe affectée au chantier, niveaux d'habilitation électrique, CV et formations",
+       "Liste du matériel et des véhicules de l'entreprise, moyens de signalisation et de protection de chantier, outils informatiques de suivi",
+       "Durée globale proposée, date de démarrage, jalons, nombre d'équipes mobilisées et délais imposés par le dossier de consultation",
+       "Gestion et tri des déchets de chantier, organisation propre du chantier, limitation des nuisances, éventuelle certification environnementale de l'entreprise"
+      ]
+     },
+     {
+      "critere": "Prix 40 %",
+      "titre": "Prix",
+      "texte": "[À compléter : le prix se remet dans l'acte d'engagement et le détail de prix, pas dans ce mémoire]",
+      "references_citees": [],
+      "a_completer": [
+       "Le prix se remet dans l'acte d'engagement et le détail de prix, pas dans ce mémoire"
+      ]
+     }
+    ],
+    "alertes": [
+     "Section « Mémoire technique de Volta Bièvre » : réalisation ou client évoqué sans étiquette de référence du profil : « Nous abordons ce chantier en quatre temps : visite et relevé, préparation, réalisation, réception. ».",
+     "Section « Mémoire technique de Volta Bièvre » : réalisation ou client évoqué sans étiquette de référence du profil : « Réalisation : nous avançons par zones, avec une consigne de sécurité et une remise en service de chaque zone avant de pa »."
+    ],
+    "cout_usd": 0.09148,
+    "juge": {
+     "note": 5,
+     "informations_inventees": [],
+     "commentaire": "Les six sous-critères techniques ont chacun leur section, et le prix est correctement renvoyé à l'acte d'engagement. Les références, les qualifications et l'effectif reprennent fidèlement le profil, et les manques (équipe nominative, matériel, planning, déchets, créneau de visite obligatoire) sont signalés par « [À compléter] »."
+    }
+   }
+  }
+ }
+}

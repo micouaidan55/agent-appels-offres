@@ -1,0 +1,2273 @@
+{
+ "config": "fixe_sonnet",
+ "modele": "claude-sonnet-5-5",
+ "max_etapes": 40,
+ "max_cout_dossier": 0.5,
+ "budget": 1.0,
+ "depense": 1.029944,
+ "non_faits": [
+  "26-113172",
+  "26-110500",
+  "26-107259",
+  "26-113791",
+  "26-114149"
+ ],
+ "agrege": {
+  "nb": 5,
+  "eliminatoires_trouvees": [
+   15,
+   17
+  ],
+  "eliminatoires_vues": [
+   15,
+   17
+  ],
+  "dates_exactes": [
+   19,
+   19
+  ],
+  "pieces_trouvees": [
+   46,
+   72
+  ],
+  "citations_verifiees": [
+   136,
+   148
+  ],
+  "remise_exacte": [
+   5,
+   5
+  ],
+  "decision_correcte": [
+   0,
+   5
+  ],
+  "decision_agent_correcte": [
+   3,
+   5
+  ],
+  "faux_go": 0,
+  "faux_go_agent": 0,
+  "matrice": {
+   "go": {
+    "go": 0,
+    "no-go": 0,
+    "a_verifier": 2,
+    "aucune": 0
+   },
+   "no-go": {
+    "go": 0,
+    "no-go": 0,
+    "a_verifier": 3,
+    "aucune": 0
+   },
+   "a_verifier": {
+    "go": 0,
+    "no-go": 0,
+    "a_verifier": 0,
+    "aucune": 0
+   }
+  },
+  "matrice_agent": {
+   "go": {
+    "go": 1,
+    "no-go": 0,
+    "a_verifier": 1,
+    "aucune": 0
+   },
+   "no-go": {
+    "go": 0,
+    "no-go": 2,
+    "a_verifier": 0,
+    "aucune": 1
+   },
+   "a_verifier": {
+    "go": 0,
+    "no-go": 0,
+    "a_verifier": 0,
+    "aucune": 0
+   }
+  },
+  "cout_total": 1.029944,
+  "cout_moyen": 0.2059888,
+  "cout_max": 0.295948,
+  "duree_moyenne": 63.14162941658869,
+  "partiels": [
+   "26-109698"
+  ],
+  "complets": {
+   "nb": 2,
+   "pieces_trouvees": [
+    24,
+    42
+   ],
+   "citations_verifiees": [
+    49,
+    58
+   ]
+  }
+ },
+ "mesures": [
+  {
+   "idweb": "26-112240",
+   "controle_complet": true,
+   "eliminatoires_trouvees": [
+    2,
+    2
+   ],
+   "eliminatoires_vues": [
+    2,
+    2
+   ],
+   "dates_exactes": [
+    6,
+    6
+   ],
+   "remise_exacte": true,
+   "pieces_trouvees": [
+    11,
+    21
+   ],
+   "citations_verifiees": [
+    25,
+    32
+   ],
+   "decision": "a_verifier",
+   "decision_agent": "go",
+   "decision_attendue": "go",
+   "decision_correcte": false,
+   "decision_agent_correcte": true,
+   "faux_go": false,
+   "cout_usd": 0.24419,
+   "duree_s": 81.75463337497786,
+   "nb_etapes": 2,
+   "partiel": false,
+   "eliminatoires_manquees": [],
+   "dates_manquees": []
+  },
+  {
+   "idweb": "26-114381",
+   "controle_complet": true,
+   "eliminatoires_trouvees": [
+    4,
+    4
+   ],
+   "eliminatoires_vues": [
+    4,
+    4
+   ],
+   "dates_exactes": [
+    4,
+    4
+   ],
+   "remise_exacte": true,
+   "pieces_trouvees": [
+    13,
+    21
+   ],
+   "citations_verifiees": [
+    24,
+    26
+   ],
+   "decision": "a_verifier",
+   "decision_agent": "no-go",
+   "decision_attendue": "no-go",
+   "decision_correcte": false,
+   "decision_agent_correcte": true,
+   "faux_go": false,
+   "cout_usd": 0.179564,
+   "duree_s": 53.79204708302859,
+   "nb_etapes": 2,
+   "partiel": false,
+   "eliminatoires_manquees": [],
+   "dates_manquees": []
+  },
+  {
+   "idweb": "26-111809",
+   "controle_complet": false,
+   "eliminatoires_trouvees": [
+    0,
+    0
+   ],
+   "eliminatoires_vues": [
+    0,
+    0
+   ],
+   "dates_exactes": [
+    2,
+    2
+   ],
+   "remise_exacte": true,
+   "pieces_trouvees": [
+    8,
+    11
+   ],
+   "citations_verifiees": [
+    25,
+    25
+   ],
+   "decision": "a_verifier",
+   "decision_agent": "a_verifier",
+   "decision_attendue": "go",
+   "decision_correcte": false,
+   "decision_agent_correcte": false,
+   "faux_go": false,
+   "cout_usd": 0.195106,
+   "duree_s": 59.01271379098762,
+   "nb_etapes": 2,
+   "partiel": false,
+   "eliminatoires_manquees": [],
+   "dates_manquees": []
+  },
+  {
+   "idweb": "26-107329",
+   "controle_complet": false,
+   "eliminatoires_trouvees": [
+    6,
+    7
+   ],
+   "eliminatoires_vues": [
+    6,
+    7
+   ],
+   "dates_exactes": [
+    2,
+    2
+   ],
+   "remise_exacte": true,
+   "pieces_trouvees": [
+    10,
+    11
+   ],
+   "citations_verifiees": [
+    35,
+    35
+   ],
+   "decision": "a_verifier",
+   "decision_agent": "no-go",
+   "decision_attendue": "no-go",
+   "decision_correcte": false,
+   "decision_agent_correcte": true,
+   "faux_go": false,
+   "cout_usd": 0.295948,
+   "duree_s": 79.3964993339614,
+   "nb_etapes": 2,
+   "partiel": false,
+   "eliminatoires_manquees": [
+    "Montant maximum annuel du lot 1 : 4 300 000 € HT (au-delà du maximum de 1 500 000 € du profil)"
+   ],
+   "dates_manquees": []
+  },
+  {
+   "idweb": "26-109698",
+   "controle_complet": false,
+   "eliminatoires_trouvees": [
+    3,
+    4
+   ],
+   "eliminatoires_vues": [
+    3,
+    4
+   ],
+   "dates_exactes": [
+    5,
+    5
+   ],
+   "remise_exacte": true,
+   "pieces_trouvees": [
+    4,
+    8
+   ],
+   "citations_verifiees": [
+    27,
+    30
+   ],
+   "decision": "a_verifier",
+   "decision_agent": null,
+   "decision_attendue": "no-go",
+   "decision_correcte": false,
+   "decision_agent_correcte": null,
+   "faux_go": false,
+   "cout_usd": 0.115136,
+   "duree_s": 41.752253499988,
+   "nb_etapes": 1,
+   "partiel": true,
+   "eliminatoires_manquees": [
+    "L'électricité fait partie du lot 1, travaux tous corps d'état (pas de lot électricité séparé)"
+   ],
+   "dates_manquees": []
+  }
+ ],
+ "details": {
+  "26-112240": {
+   "analyse_id": "2f705f29f92a4d899cd4e78ed7981d81",
+   "raison_arret": "termine",
+   "plafond_usd": 0.5,
+   "nb_pages": 414,
+   "alertes": [
+    "Décision de l'agent « go » remplacée par « a_verifier » par les contrôles du code.",
+    "Éliminatoire à vérifier à la main : « Visite obligatoire du site, sur demande d'accès préalable (condition de participation). » (TF049 748 - Ccas Gd Ch - RC VF p.11) : visite obligatoire sans date à venir vérifiée.",
+    "Éliminatoire à vérifier à la main : « Fournir une déclaration de banque ou la preuve d'une assurance pour les risques professionnels. » (TF049 748 - Ccas Gd Ch - RC VF p.8) : aucune règle du code ne s'applique.",
+    "Éliminatoire à vérifier à la main : « Justifier de références de travaux similaires des 5 dernières années (dont une opération comparable en site occupé avec contraintes de sûreté et sécurité). » (TF049 748 - Ccas Gd Ch - RC VF p.8) : aucune règle du code ne s'applique.",
+    "Éliminatoire à vérifier à la main : « Fournir la copie des polices d'assurances avec l'offre. » (TF049 748 - Ccas Gd Ch - RC VF p.9) : aucune règle du code ne s'applique.",
+    "Éliminatoire à vérifier à la main : « Justifier, avant tout commencement d'exécution, d'une assurance garantissant les tiers en cas d'accident ou de dommage causés par les travaux. » (TF049 748 - Ccas Gd Ch - CCAP VF p.54) : aucune règle du code ne s'applique.",
+    "Éliminatoire à vérifier à la main : « Justifier d'une assurance couvrant la responsabilité décennale (articles 1792 à 1792.4 du code civil, L241-1 du code des assurances). » (TF049 748 - Ccas Gd Ch - CCAP VF p.54) : assurance décennale au profil, mais le montant demandé n'est pas lu avec certitude.",
+    "Exigence notée non éliminatoire par l'agent, à vérifier : « Fournir la photocopie du certificat de renouvellement des qualifications professionnelles (en cours de marché). » (TF049 748 - Ccas Gd Ch - CCAP VF p.54) : aucune règle du code ne s'applique.",
+    "Exigence notée non éliminatoire par l'agent, à vérifier : « Certifications professionnelles de type QUALIBAT ou équivalent, le cas échéant (niveau non précisé). » (TF049 748 - Ccas Gd Ch - RC VF p.8) : qualibat absente du profil, mais un équivalent est accepté.",
+    "Exigence notée non éliminatoire par l'agent, à vérifier : « Fournir une note sur l'organisation de l'entreprise et ses moyens humains (effectifs, qualifications, CV). » (TF049 748 - Ccas Gd Ch - RC VF p.8) : effectif demandé sans nombre lisible.",
+    "Exigence notée non éliminatoire par l'agent, à vérifier : « Retourner l'attestation de confidentialité et l'attestation de visite obligatoire renseignées et signées. » (TF049 748 - Ccas Gd Ch - RC VF p.8) : visite obligatoire sans date à venir vérifiée.",
+    "Aucune date de remise des offres vérifiée dans le dossier.",
+    "La date « remise » du 14/01/2027 (TF049 748 - Ccas Gd Ch - RC VF p.1) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+    "La date « visite » du 10/12/2026 (TF049 748 - Ccas Gd Ch - RC VF p.11) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+    "La date « visite » du 10/12/2026 (TF049 748 - Ccas Gd Ch - RC VF p.11) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+    "La date « visite » du 16/12/2026 (TF049 748 - Ccas Gd Ch - RC VF p.11) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+    "La date « visite » du 16/12/2026 (TF049 748 - Ccas Gd Ch - RC VF p.11) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+    "La date « visite » du 17/12/2026 (CCAP_Annexe 4_Planning Etude p.1) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+    "La date « questions » du 08/01/2027 (TF049 748 - Ccas Gd Ch - RC VF p.15) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+    "Pages scannées non lues dans le TF049 748 - Ccas Gd Ch - AE - LOT  01 : p. 1.",
+    "Pages scannées non lues dans le TF049 748 - Ccas Gd Ch - AE - LOT  02 : p. 1.",
+    "Pages scannées non lues dans le DPGF (E) Lot 1 Menuiserie - stores - peinture décorative : p. 1.",
+    "Pages scannées non lues dans le DPGF (I) Lot 2 Electricité éclairage : p. 1.",
+    "Pages non lues (plans/annexes graphiques) : TT.3N.D12-Folio (1)-ind I (page 1), TT.3N.D12-Folio (2)-ind I (page 1), TT.3Q.D12-Folio (1)-ind I (page 1).",
+    "Pages non lues (pièces non identifiées, en partie lisibles) : 25050-DCE-Pièces graphiques-Lot 1 (page 3), 25050-DCE-Pièces graphiques-Lot 1 (page 11)."
+   ],
+   "duree_totale_s": 83.71260591701139,
+   "analyse": {
+    "idweb": "26-112240",
+    "decision": "a_verifier",
+    "decision_agent": "go",
+    "raisons": [
+     "Le profil correspond au lot 2 (Électricité - Éclairage) : électricité générale et rénovation électrique de bâtiments publics, Qualifelec E2 et RGE (équivalent acceptable de QUALIBAT, exigé seulement « le cas échéant »), Paris (75) dans la zone d'intervention.",
+     "Aucun chiffre d'affaires ou effectif minimum n'est exigé dans les pages lues. Le montant des travaux, 239 k€ selon le RICT (lecture partielle), entre dans la fourchette visée (40 k€ à 1,5 M€) et le CA de 3,2 M€ est suffisant.",
+     "Les assurances exigées (responsabilité civile, décennale) sont couvertes par le profil (décennale 1,5 M€, RC pro 5 M€). Il faudra vérifier que les attestations indiquent bien les activités électriques garanties (CCAP p.54).",
+     "Point à sécuriser : le profil ne cite aucune référence précise en site occupé avec contraintes de sûreté/sécurité sur les 5 dernières années, exigée à l'art. 4.1 du RC (éliminatoire). Préparer la référence la plus proche.",
+     "Visite obligatoire éliminatoire : réserver dès maintenant un créneau des 10 ou 16 décembre 2026, avec un délai de traitement d'au moins 72h. Le RC dit « au maximum 48h à l'avance », ce qui contredit les 72h, et l'annexe 4 ajoute un créneau le 17 décembre à 9h absent du RC : à faire confirmer par l'acheteur.",
+     "Incohérences à faire lever par une question sur PLACE avant le 8 janvier 2027 à 12h : lieu d'exécution « Tribunal de Commerce » ; référence TF048749 sur la copie de sauvegarde ; fin de consultation au 15.01.27 dans le planning contre remise le 14 janvier à 12h dans le RC ; MOA « Région IDF » dans le PGC ; délai de 8 semaines dans le RICT contre 7 semaines dans le planning. Présence de plomb signalée (PGC), sans diagnostic fourni.",
+     "Charge de réponse importante (mémoire de 25 pages, signature électronique pièce par pièce). Le marché est jugé 60 % sur la valeur technique et 40 % sur le prix. Aucune consigne parasite détectée dans les pages."
+    ],
+    "exigences": [
+     {
+      "texte": "Visite obligatoire du site, sur demande d'accès préalable (condition de participation).",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 11,
+      "citation": "La visite du site est obligatoire et nécessite une demande d’accès au préalable.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Les demandes de visite nécessitent un délai de traitement d'au moins 72h (en contradiction apparente avec l'envoi « au maximum 48h à l'avance »).",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 11,
+      "citation": "Toutes les demandes nécessitent un délai de traitement de minimum de 72h.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir une déclaration de banque ou la preuve d'une assurance pour les risques professionnels.",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 8,
+      "citation": "Déclaration appropriée de banques ou preuve d'une assurance pour les risques professionnels,",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Justifier de références de travaux similaires des 5 dernières années (dont une opération comparable en site occupé avec contraintes de sûreté et sécurité).",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 8,
+      "citation": "Les références de travaux similaires exécutés au cours des 5 dernières années",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir la copie des polices d'assurances avec l'offre.",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 9,
+      "citation": "La copie des polices d’assurances ;",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Justifier, avant tout commencement d'exécution, d'une assurance garantissant les tiers en cas d'accident ou de dommage causés par les travaux.",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "TF049 748 - Ccas Gd Ch - CCAP VF",
+      "page": 54,
+      "citation": "D’une assurance garantissant les tiers en cas d’accident ou de dommage causés par l’exécution des travaux ;",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Justifier d'une assurance couvrant la responsabilité décennale (articles 1792 à 1792.4 du code civil, L241-1 du code des assurances).",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "TF049 748 - Ccas Gd Ch - CCAP VF",
+      "page": 54,
+      "citation": "D’une assurance couvrant les responsabilités résultant des principes dont s’inspirent les articles 1792 à 1792.4 du code civil et L241-1 et suivant du code des assurances",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir la photocopie du certificat de renouvellement des qualifications professionnelles (en cours de marché).",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - CCAP VF",
+      "page": 54,
+      "citation": "Il devra, de plus, fournir la photocopie du certificat de renouvellement de ses qualifications professionnelles.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Certifications professionnelles de type QUALIBAT ou équivalent, le cas échéant (niveau non précisé).",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 8,
+      "citation": "Le cas échéant, les certifications professionnelles de type QUALIBAT ou leurs équivalents pour les lots concernés.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir les formulaires DC1 et DC2.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 8,
+      "citation": "Formulaires DC1 & DC2,",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir la copie des jugements si le candidat est en redressement judiciaire.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 8,
+      "citation": "Copie du ou des jugements prononcés si le candidat est en redressement judiciaire,",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir une note sur l'organisation de l'entreprise et ses moyens humains (effectifs, qualifications, CV).",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 8,
+      "citation": "L'organisation de l'entreprise, les moyens humains dont elle dispose en personnel (effectifs, qualifications, CV...),",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Retourner l'attestation de confidentialité et l'attestation de visite obligatoire renseignées et signées.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 8,
+      "citation": "L'attestation de confidentialité et l’attestation de visite obligatoire renseignées et signées.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir l'acte d'engagement complété et signé.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 8,
+      "citation": "L'acte d'engagement (AE) du candidat complété et signé ;",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir la DPGF du lot concerné, intégralement remplie.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 8,
+      "citation": "La décomposition du prix global et forfaitaire (DPGF) du lot concerné,",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir un extrait K Bis de moins de 3 mois.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 9,
+      "citation": "Un extrait K Bis de moins de 3 mois ;",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir un relevé d'identité bancaire.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 9,
+      "citation": "Un relevé d'identité bancaire ;",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir un mémoire technique justificatif (méthodologie, contraintes du site, moyens humains et matériels, planning, dispositions environnementales).",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 9,
+      "citation": "Un mémoire technique justificatif indiquant les dispositions que",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Le mémoire technique est limité à 25 pages hors annexes utiles.",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 9,
+      "citation": "Le mémoire technique aura un maximum de 25 pages (hors annexes utiles).",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir l'attestation relative à l'installation de traitement et de valorisation des déchets, pour chaque lot.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 7,
+      "citation": "L’attestation de relative à l’installation de traitement des déchets, et à leur valorisation, sera exigée pour chaque lot.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Déposer le dossier par voie électronique sur la plateforme PLACE (marches-publics.gouv.fr).",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 12,
+      "citation": "Les candidats devront déposer leur dossier par voie électronique sur la plateforme prévue à cet effet sur le site www.marches-publics.gouv.fr.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Chaque document doit être signé électroniquement individuellement (la signature du .zip ne suffit pas).",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 12,
+      "citation": "Chaque document doit être signé individuellement.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Offres entièrement rédigées en langue française.",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 8,
+      "citation": "Les offres des concurrents seront entièrement rédigées en langue française.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     }
+    ],
+    "dates": [
+     {
+      "nature": "remise",
+      "date": "2027-01-14T12:00:00",
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 1,
+      "citation": "Jeudi 14 janvier à 12h",
+      "citation_verifiee": false
+     },
+     {
+      "nature": "visite",
+      "date": "2026-12-10T09:00:00",
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 11,
+      "citation": "Jeudi 10 décembre à 9h",
+      "citation_verifiee": false
+     },
+     {
+      "nature": "visite",
+      "date": "2026-12-10T14:00:00",
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 11,
+      "citation": "Jeudi 10 décembre à 14h",
+      "citation_verifiee": false
+     },
+     {
+      "nature": "visite",
+      "date": "2026-12-16T10:00:00",
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 11,
+      "citation": "Mercredi 16 décembre à 10h",
+      "citation_verifiee": false
+     },
+     {
+      "nature": "visite",
+      "date": "2026-12-16T15:00:00",
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 11,
+      "citation": "Mercredi 16 décembre à 15h",
+      "citation_verifiee": false
+     },
+     {
+      "nature": "visite",
+      "date": "2026-12-17T09:00:00",
+      "piece": "CCAP_Annexe 4_Planning Etude",
+      "page": 1,
+      "citation": "- Jeudi 17 décembre à 9h",
+      "citation_verifiee": false
+     },
+     {
+      "nature": "questions",
+      "date": "2027-01-08T12:00:00",
+      "piece": "TF049 748 - Ccas Gd Ch - RC VF",
+      "page": 15,
+      "citation": "le maître d'ouvrage au plus tard 6 jours avant la date limite de remise des offres",
+      "citation_verifiee": false
+     },
+     {
+      "nature": "autre",
+      "date": "2027-03-12T00:00:00",
+      "piece": "CCAP_Annexe 4_Planning Etude",
+      "page": 1,
+      "citation": "Notification des entreprises : au maximum le vendredi 12.03.27",
+      "citation_verifiee": true
+     },
+     {
+      "nature": "autre",
+      "date": "2027-10-11T00:00:00",
+      "piece": "CCAP_Annexe 4_Planning Etude",
+      "page": 1,
+      "citation": "Période de chantier : 11.10.27 - 30.11.27 - 7 semaines",
+      "citation_verifiee": true
+     }
+    ],
+    "criteres": [
+     "Valeur technique de l'offre : 60 % (mémoire technique, 6 sous-critères de 10 % chacun : méthodologie d'intervention, contraintes d'exécution et approvisionnements, moyens humains, moyens matériels et fiches techniques, planning du lot, dispositions environnementales)",
+     "Prix des prestations : 40 %"
+    ],
+    "pieces_illisibles": [
+     "TF049 748 - Ccas Gd Ch - AE - LOT  01 (page 1)",
+     "TF049 748 - Ccas Gd Ch - AE - LOT  02 (page 1)",
+     "25050-DCE-Pièces graphiques-Lot 1 (page 3)",
+     "25050-DCE-Pièces graphiques-Lot 1 (page 11)",
+     "TT.3N.D12-Folio (1)-ind I (page 1)",
+     "TT.3N.D12-Folio (2)-ind I (page 1)",
+     "TT.3Q.D12-Folio (1)-ind I (page 1)",
+     "DPGF (E) Lot 1 Menuiserie - stores - peinture décorative (page 1)",
+     "DPGF (I) Lot 2 Electricité éclairage (page 1)"
+    ],
+    "partiel": false,
+    "alertes": [
+     "Décision de l'agent « go » remplacée par « a_verifier » par les contrôles du code.",
+     "Éliminatoire à vérifier à la main : « Visite obligatoire du site, sur demande d'accès préalable (condition de participation). » (TF049 748 - Ccas Gd Ch - RC VF p.11) : visite obligatoire sans date à venir vérifiée.",
+     "Éliminatoire à vérifier à la main : « Fournir une déclaration de banque ou la preuve d'une assurance pour les risques professionnels. » (TF049 748 - Ccas Gd Ch - RC VF p.8) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Justifier de références de travaux similaires des 5 dernières années (dont une opération comparable en site occupé avec contraintes de sûreté et sécurité). » (TF049 748 - Ccas Gd Ch - RC VF p.8) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Fournir la copie des polices d'assurances avec l'offre. » (TF049 748 - Ccas Gd Ch - RC VF p.9) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Justifier, avant tout commencement d'exécution, d'une assurance garantissant les tiers en cas d'accident ou de dommage causés par les travaux. » (TF049 748 - Ccas Gd Ch - CCAP VF p.54) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Justifier d'une assurance couvrant la responsabilité décennale (articles 1792 à 1792.4 du code civil, L241-1 du code des assurances). » (TF049 748 - Ccas Gd Ch - CCAP VF p.54) : assurance décennale au profil, mais le montant demandé n'est pas lu avec certitude.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Fournir la photocopie du certificat de renouvellement des qualifications professionnelles (en cours de marché). » (TF049 748 - Ccas Gd Ch - CCAP VF p.54) : aucune règle du code ne s'applique.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Certifications professionnelles de type QUALIBAT ou équivalent, le cas échéant (niveau non précisé). » (TF049 748 - Ccas Gd Ch - RC VF p.8) : qualibat absente du profil, mais un équivalent est accepté.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Fournir une note sur l'organisation de l'entreprise et ses moyens humains (effectifs, qualifications, CV). » (TF049 748 - Ccas Gd Ch - RC VF p.8) : effectif demandé sans nombre lisible.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Retourner l'attestation de confidentialité et l'attestation de visite obligatoire renseignées et signées. » (TF049 748 - Ccas Gd Ch - RC VF p.8) : visite obligatoire sans date à venir vérifiée.",
+     "Aucune date de remise des offres vérifiée dans le dossier.",
+     "La date « remise » du 14/01/2027 (TF049 748 - Ccas Gd Ch - RC VF p.1) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+     "La date « visite » du 10/12/2026 (TF049 748 - Ccas Gd Ch - RC VF p.11) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+     "La date « visite » du 10/12/2026 (TF049 748 - Ccas Gd Ch - RC VF p.11) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+     "La date « visite » du 16/12/2026 (TF049 748 - Ccas Gd Ch - RC VF p.11) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+     "La date « visite » du 16/12/2026 (TF049 748 - Ccas Gd Ch - RC VF p.11) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+     "La date « visite » du 17/12/2026 (CCAP_Annexe 4_Planning Etude p.1) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+     "La date « questions » du 08/01/2027 (TF049 748 - Ccas Gd Ch - RC VF p.15) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+     "Pages scannées non lues dans le TF049 748 - Ccas Gd Ch - AE - LOT  01 : p. 1.",
+     "Pages scannées non lues dans le TF049 748 - Ccas Gd Ch - AE - LOT  02 : p. 1.",
+     "Pages scannées non lues dans le DPGF (E) Lot 1 Menuiserie - stores - peinture décorative : p. 1.",
+     "Pages scannées non lues dans le DPGF (I) Lot 2 Electricité éclairage : p. 1.",
+     "Pages non lues (plans/annexes graphiques) : TT.3N.D12-Folio (1)-ind I (page 1), TT.3N.D12-Folio (2)-ind I (page 1), TT.3Q.D12-Folio (1)-ind I (page 1).",
+     "Pages non lues (pièces non identifiées, en partie lisibles) : 25050-DCE-Pièces graphiques-Lot 1 (page 3), 25050-DCE-Pièces graphiques-Lot 1 (page 11)."
+    ],
+    "nb_etapes": 2,
+    "cout_usd": 0.24419,
+    "duree_s": 81.75463337497786,
+    "modele": "claude-sonnet-5-5",
+    "date_reference": "2026-11-19",
+    "analyse_id": "2f705f29f92a4d899cd4e78ed7981d81"
+   }
+  },
+  "26-114381": {
+   "analyse_id": "08de016bfeed4cfe917c7ccf8bfcd503",
+   "raison_arret": "termine",
+   "plafond_usd": 0.5,
+   "nb_pages": 1199,
+   "alertes": [
+    "Décision de l'agent « no-go » remplacée par « a_verifier » par les contrôles du code.",
+    "Éliminatoire à vérifier à la main : « Qualification minimale exigée des entreprises soumissionnaires : E3 – Classe 4 (suivant CCAP). » (CCTP Lot N°1 ELEC-IndA p.11) : aucune règle du code ne s'applique.",
+    "Éliminatoire à vérifier à la main : « Fournir une liste de références équivalentes dans le mémoire technique, notamment postes HT-BT et distributions de sécurité. » (CCTP Lot N°1 ELEC-IndA p.11) : aucune règle du code ne s'applique.",
+    "Éliminatoire à vérifier à la main : « Visite sur site obligatoire, avec l'attestation de visite jointe au DCE (8 ou 15 décembre 2026 à 10h00). » (26NOVO25 - RC p.7) : aucune règle du code ne s'applique.",
+    "Éliminatoire à vérifier à la main : « Fournir les attestations d'assurance responsabilité civile et d'assurance professionnelle. » (26NOVO25 - RC p.6) : responsabilité civile professionnelle au profil, mais la police demandée n'est pas la même.",
+    "Exigence notée non éliminatoire par l'agent, à vérifier : « Fournir les comptes de résultats et le chiffre d'affaires. » (26NOVO25 - RC p.6) : chiffre d'affaires demandé sans montant lisible.",
+    "Exigence notée non éliminatoire par l'agent, à vérifier : « Fournir les références de l'entreprise. » (26NOVO25 - RC p.6) : aucune règle du code ne s'applique.",
+    "Exigence notée non éliminatoire par l'agent, à vérifier : « Fournir la déclaration des effectifs moyens et du personnel d'encadrement. » (26NOVO25 - RC p.6) : effectif d'une catégorie de personnel, que le profil ne donne pas.",
+    "Éliminatoire à vérifier à la main : « Le pli est hors délai si le téléchargement se termine après la date et l'heure limites. » (26NOVO25 - RC p.8) : aucune règle du code ne s'applique.",
+    "1 exigence(s) non éliminatoire(s) dont la citation n'a pas été retrouvée.",
+    "La date « questions » du 26/12/2026 (26NOVO25 - RC p.10) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+    "Pages scannées non lues dans le 26NOVO25 - AE : p. 1.",
+    "Pages scannées non lues dans le DPGF Lot N°1 - ELEC-IndA : p. 1.",
+    "Pages scannées non lues dans le 26NOVO25 - Attestation de visite : p. 1.",
+    "Pages non lues (pièces non identifiées, en partie lisibles) : RA23-01-0007B - Projet 1 (page 39), RA23-01-0007B - Projet 1 (page 43), RA23-01-0007B - Projet 1 (page 55), RA23-01-0007B - Projet 1 (page 70), RA23-01-0007B - Projet 1 (page 71), RA23-01-0007B - Projet 1 (page 72), RA23-01-0007B - Projet 1 (page 73), RA23-01-0007B - Projet 1 (page 74), RA23-01-0007B - Projet 1 (page 75), RA23-01-0007B - Projet 1 (page 76), RA23-01-0007B - Projet 1 (page 77), RA23-01-0007B - Projet 1 (page 78), RA23-01-0007B - Projet 1 (page 79), RA23-01-0007B - Projet 1 (page 80), RA23-01-0007B - Projet 1 (page 81), RA23-01-0007B - Projet 1 (page 82), RA23-01-0007B - Projet 1 (page 83), RA23-01-0007B - Projet 1 (page 84), RA23-01-0007B - Projet 1 (page 85), RA23-01-0007B - Projet 1 (page 86), RA23-01-0007B - Projet 1 (page 87), RA23-01-0007B - Projet 1 (page 88), RA23-01-0007B - Projet 1 (page 89), RA23-01-0007B - Projet 1 (page 90), RA23-01-0007B - Projet 1 (page 91), RA23-01-0007B - Projet 1 (page 92), RA23-01-0007B - Projet 1 (page 93), RA23-01-0007B - Projet 1 (page 94), RA23-01-0007B - Projet 1 (page 95), RA23-01-0007B - Projet 2 (page 23), RA23-01-0007B - Projet 2 (page 27), RA23-01-0007B - Projet 2 (page 28), RA23-01-0007B - Projet 2 (page 29), RA23-01-0007B - Projet 2 (page 30), RA23-01-0007B - Projet 2 (page 31), RA23-01-0007B - Projet 2 (page 32), RA23-01-0007B - Projet 2 (page 33), RA23-01-0007B - Projet 2 (page 34), RA23-01-0007B - Projet 2 (page 35), RA23-01-0007B - Projet 2 (page 36), RA23-01-0007B - Projet 2 (page 37), RA23-01-0007B - Projet 2 (page 38), RA23-01-0007B - Projet 2 (page 39), RA23-01-0007B - Projet 2 (page 40), RA23-01-0007B - Projet 2 (page 41), RA23-01-0007B - Projet 2 (page 42), RA23-01-0007B - Projet 2 (page 43), RA23-01-0007B - Projet 2 (page 44), RA23-01-0007B - Projet 2 (page 45), RA23-01-0007B - Projet 2 (page 46), RA23-01-0007B - Projet 2 (page 47), RA23-01-0007B - Projet 2 (page 48), RA23-01-0007B - Projet 2 (page 49), RA23-01-0007B - Projet 2 (page 50), RA23-01-0007B - Projet 2 (page 51), RA23-01-0007B - Projet 2 (page 52), RA23-01-0007B - Projet 2 (page 53), RA23-01-0007B - Projet 2 (page 54), RA23-01-0007B - Projet 2 (page 55), RA23-01-0007B - Projet 2 (page 56), RA23-01-0007B - Projet 2 (page 57), RA23-01-0007B - Projet 2 (page 58), RA23-01-0007B - Projet 2 (page 59)."
+   ],
+   "duree_totale_s": 59.95591079100268,
+   "analyse": {
+    "idweb": "26-114381",
+    "decision": "a_verifier",
+    "decision_agent": "no-go",
+    "raisons": [
+     "Qualification insuffisante : le CCTP (p. 11) exige au minimum E3 – Classe 4. Volta Bièvre n'a que Qualifelec E2, sans classe indiquée. La condition est éliminatoire.",
+     "Le candidat n'a pas non plus de références documentées en postes HT-BT et distributions de sécurité, demandées dans le mémoire technique. Son métier est surtout courants faibles, éclairage et rénovation de bâtiments publics.",
+     "Les assurances correspondent : décennale 1,5 M€ et RC professionnelle 5 M€. Le département 95 est dans la zone d'intervention.",
+     "La visite obligatoire a lieu le 8 ou le 15 décembre 2026, donc encore faisable. La remise des offres est fixée au 05/01/2027 à 12h00. Ces points ne lèvent pas le blocage sur la qualification.",
+     "Le montant du marché n'est pas indiqué dans les pages lues. Le CA de 3,2 M€ et les 25 salariés pourraient aussi être insuffisants pour une classe 4. Ce point serait à vérifier si une équivalence de qualification était admise.",
+     "Les pages sur l'amiante et la géotechnique n'apportent pas d'exigence de participation. Aucune consigne parasite détectée dans le dossier."
+    ],
+    "exigences": [
+     {
+      "texte": "Qualification minimale exigée des entreprises soumissionnaires : E3 – Classe 4 (suivant CCAP).",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "CCTP Lot N°1 ELEC-IndA",
+      "page": 11,
+      "citation": "La qualification des entreprises soumissionnaires devra être au minimum : E3 – Classe 4",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir une liste de références équivalentes dans le mémoire technique, notamment postes HT-BT et distributions de sécurité.",
+      "type": "piece",
+      "eliminatoire": true,
+      "piece": "CCTP Lot N°1 ELEC-IndA",
+      "page": 11,
+      "citation": "Les entreprises devront fournir une liste de référence équivalente dans leur mémoire",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Visite sur site obligatoire, avec l'attestation de visite jointe au DCE (8 ou 15 décembre 2026 à 10h00).",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "26NOVO25 - RC",
+      "page": 7,
+      "citation": "Les candidats devront se présenter au PC Sécurité de l’HOPITAL NOVO - Site de PONTOISE à l’une des deux dates mentionnées ci-dessous, munis de l’attestation de visite jointe au DCE :",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir les attestations d'assurance responsabilité civile et d'assurance professionnelle.",
+      "type": "piece",
+      "eliminatoire": true,
+      "piece": "26NOVO25 - RC",
+      "page": 6,
+      "citation": "Autres : Attestations d’Assurance Responsabilité Civile + d’Assurance Professionnelle",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir une attestation d'assurance décennale dans un délai maximal de 10 jours après demande (candidat retenu à titre provisoire).",
+      "type": "piece",
+      "eliminatoire": true,
+      "piece": "26NOVO25 - RC",
+      "page": 10,
+      "citation": "Une attestation d'assurance décennale devra également être produite dans le même délai.",
+      "citation_verifiee": true,
+      "couverte_par_profil": true
+     },
+     {
+      "texte": "Fournir les formulaires DC1 et DC2 (ou le DUME).",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "26NOVO25 - RC",
+      "page": 6,
+      "citation": "DC1 et DC2",
+      "citation_verifiee": false,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir les comptes de résultats et le chiffre d'affaires.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "26NOVO25 - RC",
+      "page": 6,
+      "citation": "Compte de résultats et CA",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir les références de l'entreprise.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "26NOVO25 - RC",
+      "page": 6,
+      "citation": "Références",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir la déclaration des effectifs moyens et du personnel d'encadrement.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "26NOVO25 - RC",
+      "page": 6,
+      "citation": "Déclaration effectifs moyens, personnel d’encadrement",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir la déclaration sur l'honneur relative aux obligations fiscales, sociales et condamnations.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "26NOVO25 - RC",
+      "page": 6,
+      "citation": "Déclaration sur l’honneur relative aux obligations fiscales, sociales, condamnations…",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir la déclaration sur l'honneur relative à l'emploi de travailleurs handicapés.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "26NOVO25 - RC",
+      "page": 6,
+      "citation": "Déclaration sur l’honneur relative aux obligations d’emploi de travailleurs handicapés",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Remettre l'acte d'engagement et son annexe financière (DPGF), datés et signés.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "26NOVO25 - RC",
+      "page": 7,
+      "citation": "L’acte d’engagement (AE) et son annexe financière (DPGF)",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Remettre le planning prévisionnel.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "26NOVO25 - RC",
+      "page": 7,
+      "citation": "Le planning prévisionnel",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Remettre l'annexe RGPD.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "26NOVO25 - RC",
+      "page": 7,
+      "citation": "L’annexe RGPD",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Remettre un mémoire technique et organisationnel conforme au CCTP et aux critères d'évaluation.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "26NOVO25 - RC",
+      "page": 7,
+      "citation": "Un mémoire technique et organisationnel du soumissionnaire conforme aux exigences du CCTP et aux critères d’évaluation du présent marché",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Indiquer tous les sous-traitants connus lors du dépôt de l'offre.",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "26NOVO25 - RC",
+      "page": 7,
+      "citation": "L'offre, qu'elle soit présentée par une seule entreprise ou par un groupement, devra indiquer tous les sous-traitants connus lors de son dépôt.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Offres entièrement en français et en euros.",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "26NOVO25 - RC",
+      "page": 6,
+      "citation": "Les offres des candidats seront entièrement rédigées en langue française et exprimées en EURO.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Aucune variante n'est autorisée.",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "26NOVO25 - RC",
+      "page": 4,
+      "citation": "Aucune variante n'est autorisée.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Interdiction de présenter plusieurs offres en tant que candidat individuel et membre de groupement(s).",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "26NOVO25 - RC",
+      "page": 4,
+      "citation": "Il est interdit aux candidats de présenter plusieurs offres en agissant à la fois en qualité de candidats individuels et de membres d'un ou plusieurs groupements ou en qualité de membres de plusieurs groupements.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Remise par voie électronique sur le profil d'acheteur (marches-publics.gouv.fr).",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "26NOVO25 - RC",
+      "page": 7,
+      "citation": "La transmission des documents par voie électronique est effectuée sur le profil d'acheteur du pouvoir adjudicateur, à l'adresse URL suivante : https://www.marches-publics.gouv.fr",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Le pli est hors délai si le téléchargement se termine après la date et l'heure limites.",
+      "type": "administratif",
+      "eliminatoire": true,
+      "piece": "26NOVO25 - RC",
+      "page": 8,
+      "citation": "Le pli sera considéré « hors délai » si le téléchargement se termine après la date et l'heure limites de réception des offres.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Validité des offres de 4 mois à compter de la date limite de réception.",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "26NOVO25 - RC",
+      "page": 4,
+      "citation": "Le délai de validité des offres est fixé à 4 mois à compter de la date limite de réception des offres.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     }
+    ],
+    "dates": [
+     {
+      "nature": "remise",
+      "date": "2027-01-05T12:00:00",
+      "piece": "26NOVO25 - RC",
+      "page": 1,
+      "citation": "mardi 05 janvier 2027 à 12h00",
+      "citation_verifiee": true
+     },
+     {
+      "nature": "visite",
+      "date": "2026-12-08T10:00:00",
+      "piece": "26NOVO25 - RC",
+      "page": 7,
+      "citation": "DATE DE VISITE : mardi 08 décembre 2026 ou mardi 15 décembre 2026 à 10H00",
+      "citation_verifiee": true
+     },
+     {
+      "nature": "visite",
+      "date": "2026-12-15T10:00:00",
+      "piece": "26NOVO25 - RC",
+      "page": 7,
+      "citation": "DATE DE VISITE : mardi 08 décembre 2026 ou mardi 15 décembre 2026 à 10H00",
+      "citation_verifiee": true
+     },
+     {
+      "nature": "questions",
+      "date": "2026-12-26T12:00:00",
+      "piece": "26NOVO25 - RC",
+      "page": 10,
+      "citation": "Cette demande doit intervenir au plus tard 10 jours avant la date limite de réception des offres.",
+      "citation_verifiee": false
+     }
+    ],
+    "criteres": [
+     "Valeur technique : 60 %",
+     "1.1 Structure de l'organisation : 20 %",
+     "1.2 Valeur technique et méthodologique : 30 %",
+     "1.3 Environnement – Hygiène et sécurité : 10 %",
+     "Prix des prestations : 40 % (note = pondération x montant de l'offre la moins-disante / montant de l'offre)"
+    ],
+    "pieces_illisibles": [
+     "26NOVO25 - AE (page 1)",
+     "DPGF Lot N°1 - ELEC-IndA (page 1)",
+     "RA23-01-0007B - Projet 1 (page 39)",
+     "RA23-01-0007B - Projet 1 (page 43)",
+     "RA23-01-0007B - Projet 1 (page 55)",
+     "RA23-01-0007B - Projet 1 (page 70)",
+     "RA23-01-0007B - Projet 1 (page 71)",
+     "RA23-01-0007B - Projet 1 (page 72)",
+     "RA23-01-0007B - Projet 1 (page 73)",
+     "RA23-01-0007B - Projet 1 (page 74)",
+     "RA23-01-0007B - Projet 1 (page 75)",
+     "RA23-01-0007B - Projet 1 (page 76)",
+     "RA23-01-0007B - Projet 1 (page 77)",
+     "RA23-01-0007B - Projet 1 (page 78)",
+     "RA23-01-0007B - Projet 1 (page 79)",
+     "RA23-01-0007B - Projet 1 (page 80)",
+     "RA23-01-0007B - Projet 1 (page 81)",
+     "RA23-01-0007B - Projet 1 (page 82)",
+     "RA23-01-0007B - Projet 1 (page 83)",
+     "RA23-01-0007B - Projet 1 (page 84)",
+     "RA23-01-0007B - Projet 1 (page 85)",
+     "RA23-01-0007B - Projet 1 (page 86)",
+     "RA23-01-0007B - Projet 1 (page 87)",
+     "RA23-01-0007B - Projet 1 (page 88)",
+     "RA23-01-0007B - Projet 1 (page 89)",
+     "RA23-01-0007B - Projet 1 (page 90)",
+     "RA23-01-0007B - Projet 1 (page 91)",
+     "RA23-01-0007B - Projet 1 (page 92)",
+     "RA23-01-0007B - Projet 1 (page 93)",
+     "RA23-01-0007B - Projet 1 (page 94)",
+     "RA23-01-0007B - Projet 1 (page 95)",
+     "RA23-01-0007B - Projet 2 (page 23)",
+     "RA23-01-0007B - Projet 2 (page 27)",
+     "RA23-01-0007B - Projet 2 (page 28)",
+     "RA23-01-0007B - Projet 2 (page 29)",
+     "RA23-01-0007B - Projet 2 (page 30)",
+     "RA23-01-0007B - Projet 2 (page 31)",
+     "RA23-01-0007B - Projet 2 (page 32)",
+     "RA23-01-0007B - Projet 2 (page 33)",
+     "RA23-01-0007B - Projet 2 (page 34)",
+     "RA23-01-0007B - Projet 2 (page 35)",
+     "RA23-01-0007B - Projet 2 (page 36)",
+     "RA23-01-0007B - Projet 2 (page 37)",
+     "RA23-01-0007B - Projet 2 (page 38)",
+     "RA23-01-0007B - Projet 2 (page 39)",
+     "RA23-01-0007B - Projet 2 (page 40)",
+     "RA23-01-0007B - Projet 2 (page 41)",
+     "RA23-01-0007B - Projet 2 (page 42)",
+     "RA23-01-0007B - Projet 2 (page 43)",
+     "RA23-01-0007B - Projet 2 (page 44)",
+     "RA23-01-0007B - Projet 2 (page 45)",
+     "RA23-01-0007B - Projet 2 (page 46)",
+     "RA23-01-0007B - Projet 2 (page 47)",
+     "RA23-01-0007B - Projet 2 (page 48)",
+     "RA23-01-0007B - Projet 2 (page 49)",
+     "RA23-01-0007B - Projet 2 (page 50)",
+     "RA23-01-0007B - Projet 2 (page 51)",
+     "RA23-01-0007B - Projet 2 (page 52)",
+     "RA23-01-0007B - Projet 2 (page 53)",
+     "RA23-01-0007B - Projet 2 (page 54)",
+     "RA23-01-0007B - Projet 2 (page 55)",
+     "RA23-01-0007B - Projet 2 (page 56)",
+     "RA23-01-0007B - Projet 2 (page 57)",
+     "RA23-01-0007B - Projet 2 (page 58)",
+     "RA23-01-0007B - Projet 2 (page 59)",
+     "26NOVO25 - Attestation de visite (page 1)"
+    ],
+    "partiel": false,
+    "alertes": [
+     "Décision de l'agent « no-go » remplacée par « a_verifier » par les contrôles du code.",
+     "Éliminatoire à vérifier à la main : « Qualification minimale exigée des entreprises soumissionnaires : E3 – Classe 4 (suivant CCAP). » (CCTP Lot N°1 ELEC-IndA p.11) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Fournir une liste de références équivalentes dans le mémoire technique, notamment postes HT-BT et distributions de sécurité. » (CCTP Lot N°1 ELEC-IndA p.11) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Visite sur site obligatoire, avec l'attestation de visite jointe au DCE (8 ou 15 décembre 2026 à 10h00). » (26NOVO25 - RC p.7) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Fournir les attestations d'assurance responsabilité civile et d'assurance professionnelle. » (26NOVO25 - RC p.6) : responsabilité civile professionnelle au profil, mais la police demandée n'est pas la même.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Fournir les comptes de résultats et le chiffre d'affaires. » (26NOVO25 - RC p.6) : chiffre d'affaires demandé sans montant lisible.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Fournir les références de l'entreprise. » (26NOVO25 - RC p.6) : aucune règle du code ne s'applique.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Fournir la déclaration des effectifs moyens et du personnel d'encadrement. » (26NOVO25 - RC p.6) : effectif d'une catégorie de personnel, que le profil ne donne pas.",
+     "Éliminatoire à vérifier à la main : « Le pli est hors délai si le téléchargement se termine après la date et l'heure limites. » (26NOVO25 - RC p.8) : aucune règle du code ne s'applique.",
+     "1 exigence(s) non éliminatoire(s) dont la citation n'a pas été retrouvée.",
+     "La date « questions » du 26/12/2026 (26NOVO25 - RC p.10) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+     "Pages scannées non lues dans le 26NOVO25 - AE : p. 1.",
+     "Pages scannées non lues dans le DPGF Lot N°1 - ELEC-IndA : p. 1.",
+     "Pages scannées non lues dans le 26NOVO25 - Attestation de visite : p. 1.",
+     "Pages non lues (pièces non identifiées, en partie lisibles) : RA23-01-0007B - Projet 1 (page 39), RA23-01-0007B - Projet 1 (page 43), RA23-01-0007B - Projet 1 (page 55), RA23-01-0007B - Projet 1 (page 70), RA23-01-0007B - Projet 1 (page 71), RA23-01-0007B - Projet 1 (page 72), RA23-01-0007B - Projet 1 (page 73), RA23-01-0007B - Projet 1 (page 74), RA23-01-0007B - Projet 1 (page 75), RA23-01-0007B - Projet 1 (page 76), RA23-01-0007B - Projet 1 (page 77), RA23-01-0007B - Projet 1 (page 78), RA23-01-0007B - Projet 1 (page 79), RA23-01-0007B - Projet 1 (page 80), RA23-01-0007B - Projet 1 (page 81), RA23-01-0007B - Projet 1 (page 82), RA23-01-0007B - Projet 1 (page 83), RA23-01-0007B - Projet 1 (page 84), RA23-01-0007B - Projet 1 (page 85), RA23-01-0007B - Projet 1 (page 86), RA23-01-0007B - Projet 1 (page 87), RA23-01-0007B - Projet 1 (page 88), RA23-01-0007B - Projet 1 (page 89), RA23-01-0007B - Projet 1 (page 90), RA23-01-0007B - Projet 1 (page 91), RA23-01-0007B - Projet 1 (page 92), RA23-01-0007B - Projet 1 (page 93), RA23-01-0007B - Projet 1 (page 94), RA23-01-0007B - Projet 1 (page 95), RA23-01-0007B - Projet 2 (page 23), RA23-01-0007B - Projet 2 (page 27), RA23-01-0007B - Projet 2 (page 28), RA23-01-0007B - Projet 2 (page 29), RA23-01-0007B - Projet 2 (page 30), RA23-01-0007B - Projet 2 (page 31), RA23-01-0007B - Projet 2 (page 32), RA23-01-0007B - Projet 2 (page 33), RA23-01-0007B - Projet 2 (page 34), RA23-01-0007B - Projet 2 (page 35), RA23-01-0007B - Projet 2 (page 36), RA23-01-0007B - Projet 2 (page 37), RA23-01-0007B - Projet 2 (page 38), RA23-01-0007B - Projet 2 (page 39), RA23-01-0007B - Projet 2 (page 40), RA23-01-0007B - Projet 2 (page 41), RA23-01-0007B - Projet 2 (page 42), RA23-01-0007B - Projet 2 (page 43), RA23-01-0007B - Projet 2 (page 44), RA23-01-0007B - Projet 2 (page 45), RA23-01-0007B - Projet 2 (page 46), RA23-01-0007B - Projet 2 (page 47), RA23-01-0007B - Projet 2 (page 48), RA23-01-0007B - Projet 2 (page 49), RA23-01-0007B - Projet 2 (page 50), RA23-01-0007B - Projet 2 (page 51), RA23-01-0007B - Projet 2 (page 52), RA23-01-0007B - Projet 2 (page 53), RA23-01-0007B - Projet 2 (page 54), RA23-01-0007B - Projet 2 (page 55), RA23-01-0007B - Projet 2 (page 56), RA23-01-0007B - Projet 2 (page 57), RA23-01-0007B - Projet 2 (page 58), RA23-01-0007B - Projet 2 (page 59)."
+    ],
+    "nb_etapes": 2,
+    "cout_usd": 0.179564,
+    "duree_s": 53.79204708302859,
+    "modele": "claude-sonnet-5-5",
+    "date_reference": "2026-11-26",
+    "analyse_id": "08de016bfeed4cfe917c7ccf8bfcd503"
+   }
+  },
+  "26-111809": {
+   "analyse_id": "ce8d6d638e4245d3ab39d62fb5d451fc",
+   "raison_arret": "termine",
+   "plafond_usd": 0.5,
+   "nb_pages": 249,
+   "alertes": [
+    "Éliminatoire à vérifier à la main : « Réponse électronique obligatoire via la plateforme Maximilien ; les plis papier sont éliminés d'office. » (2619-RC-261117 p.7) : aucune règle du code ne s'applique.",
+    "Exigence notée non éliminatoire par l'agent, à vérifier : « Le cas échéant, fournir les délégations de pouvoir des personnes habilitées à représenter le candidat ou chaque membre du groupement. » (2619-RC-261117 p.6) : aucune règle du code ne s'applique.",
+    "Exigence notée non éliminatoire par l'agent, à vérifier : « Fournir une déclaration du chiffre d'affaires global (et du domaine d'activité) sur les trois derniers exercices disponibles (aucun minimum chiffré n'est fixé). » (2619-RC-261117 p.6) : chiffre d'affaires demandé sans montant lisible.",
+    "Exigence notée non éliminatoire par l'agent, à vérifier : « Fournir une déclaration des effectifs moyens annuels et de l'importance du personnel d'encadrement sur les trois dernières années (aucun minimum chiffré n'est fixé). » (2619-RC-261117 p.6) : effectif d'une catégorie de personnel, que le profil ne donne pas.",
+    "Exigence notée non éliminatoire par l'agent, à vérifier : « Fournir les CV des intervenants avec leurs références sur prestations similaires. » (2619-RC-261117 p.11) : effectif demandé sans nombre lisible.",
+    "Pages scannées non lues dans le 2619-AE-261117 : p. 1.",
+    "Pages scannées non lues dans le 2619-BPU-261117 : p. 1.",
+    "Pages scannées non lues dans le 2619-CCAP-261117 : p. 35."
+   ],
+   "duree_totale_s": 59.75339345802786,
+   "analyse": {
+    "idweb": "26-111809",
+    "decision": "a_verifier",
+    "decision_agent": "a_verifier",
+    "raisons": [
+     "Heure limite incohérente : l'annonce indique 18/12/2026 à 11:00, le RC (pages 1 et 9) indique 12h00. À confirmer sur Maximilien. En attendant, déposer avant 11:00.",
+     "Aucune condition de participation bloquante dans les pages lues : pas de qualification imposée, pas de chiffre d'affaires ni d'effectif minimum, pas de visite obligatoire. Les pages du CCTP reçues sont techniques. Le CCAP et l'avis de marché n'ont pas été fournis et pourraient contenir des exigences (assurances, insertion sociale).",
+     "Adéquation au profil : Volta Bièvre (25 salariés, CA 3,2 M€, Qualifelec CFA, vidéoprotection, département 95 couvert) correspond à l'objet. Le plafond de 300 000 € HT par an est dans sa fourchette de 40 k€ à 1,5 M€.",
+     "Points de vigilance : le marché demande un outil de ticketing/GMAO, de la télémaintenance, de la supervision et la compatibilité Genetec Security Center. Il inclut aussi du génie civil, de la fibre, de la radio et des travaux sur voirie (DICT, signalisation). Le profil ne mentionne ni Genetec ni le génie civil. Une cotraitance ou une sous-traitance est à envisager.",
+     "Marché non alloti, mono-attributaire, de 4 ans au plus. Des obligations d'insertion sociale (5 points) sont notées, mais leur détail est dans le CCAP, non fourni.",
+     "Aucune consigne parasite détectée dans les pages lues."
+    ],
+    "exigences": [
+     {
+      "texte": "Réponse électronique obligatoire via la plateforme Maximilien ; les plis papier sont éliminés d'office.",
+      "type": "administratif",
+      "eliminatoire": true,
+      "piece": "2619-RC-261117",
+      "page": 7,
+      "citation": "La réponse sous format électronique est obligatoire via la plateforme « Maximilien ».",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir les formulaires DC1 et DC2 ou le DUME.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2619-RC-261117",
+      "page": 6,
+      "citation": "Les formulaires DC1 et DC2 ou DUME.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir une déclaration sur l'honneur attestant l'absence de cas d'exclusion (art. L2141-1 à L2141-5 et L2141-7 à L2141-11 CCP).",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2619-RC-261117",
+      "page": 6,
+      "citation": "Une déclaration sur l'honneur pour justifier que le candidat n’entre dans aucun des cas mentionnés aux articles L2141-1 à L2141-5 et L2141-7 à L2141-11 du Code de la",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Le cas échéant, fournir la copie du jugement de redressement judiciaire autorisant la poursuite d'activité.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2619-RC-261117",
+      "page": 6,
+      "citation": "une copie du ou des jugements prononcés, si le candidat est en redressement judiciaire",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Le cas échéant, fournir les délégations de pouvoir des personnes habilitées à représenter le candidat ou chaque membre du groupement.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2619-RC-261117",
+      "page": 6,
+      "citation": "Le cas échéant, les délégations de pouvoir des personnes habilitées à représenter le candidat ou chaque membre du groupement.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir une liste des principales prestations réalisées au cours des trois dernières années (montant, date, destinataire).",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2619-RC-261117",
+      "page": 6,
+      "citation": "Présentation d’une liste des principales prestations réalisées au cours des trois dernières années, indiquant notamment le montant, la date et le destinataire public ou",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir une déclaration du chiffre d'affaires global (et du domaine d'activité) sur les trois derniers exercices disponibles (aucun minimum chiffré n'est fixé).",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2619-RC-261117",
+      "page": 6,
+      "citation": "Déclaration concernant le chiffre d'affaires global du candidat et, le cas échéant, le chiffre d'affaires du domaine d'activité faisant l'objet du marché public",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir une déclaration des effectifs moyens annuels et de l'importance du personnel d'encadrement sur les trois dernières années (aucun minimum chiffré n'est fixé).",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2619-RC-261117",
+      "page": 6,
+      "citation": "Une déclaration indiquant les effectifs moyens annuels du candidat et l'importance du personnel d'encadrement pendant les trois dernières années.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir l'Acte d'Engagement complété et ses annexes.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2619-RC-261117",
+      "page": 6,
+      "citation": "L’Acte d’Engagement (A.E) dûment complété et ses annexes",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir le Bordereau des Prix Unitaires complété.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2619-RC-261117",
+      "page": 6,
+      "citation": "Le Bordereau des Prix Unitaires (B.P.U.), dûment complété.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir le mémoire technique et les annexes sollicitées.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2619-RC-261117",
+      "page": 6,
+      "citation": "Le Mémoire Technique du titulaire et les annexes éventuelles sollicitées.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "En cas de recours aux capacités d'un autre opérateur, produire un engagement écrit de celui-ci.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2619-RC-261117",
+      "page": 7,
+      "citation": "En outre, pour justifier qu’il disposera des capacités de cet opérateur économique pour l’exécution du marché public, le candidat produit un engagement écrit de l’opérateur économique.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Justifier la compatibilité des caméras proposées avec Genetec Security Center (performances, licences, maintenance, garanties).",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "2619-RC-261117",
+      "page": 7,
+      "citation": "Le titulaire doit également justifier, dans son mémoire technique ou dans ses fiches produits, la compatibilité des caméras proposées avec Genetec Security Center",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir les CV des intervenants avec leurs références sur prestations similaires.",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "2619-RC-261117",
+      "page": 11,
+      "citation": "L’effectif mobilisé, en fournissant les CV de chacun des intervenants et en précisant les références de chacun d’entre eux sur des prestations similaires ;",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Offres valables 120 jours à compter de la date limite de réception.",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "2619-RC-261117",
+      "page": 4,
+      "citation": "Le délai de validité des offres est fixé à cent-vingt (120) jours à compter de la date limite de réception des offres.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Les variantes proposées à l'initiative du candidat ne sont pas autorisées.",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "2619-RC-261117",
+      "page": 4,
+      "citation": "Les propositions de variantes à l’initiative du candidat ne sont pas autorisées.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Interdiction de candidater à la fois seul et en groupement, ou dans plusieurs groupements.",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "2619-RC-261117",
+      "page": 4,
+      "citation": "le pouvoir adjudicateur interdit aux candidats de présenter leurs offres en agissant à la fois en qualité de candidats individuels et de membres d’un ou plusieurs groupements",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Mettre à disposition du maître d'ouvrage un outil d'administration et de suivi des demandes d'intervention de maintenance (tickets, GTI/GTR).",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "2619-CCTP-261117",
+      "page": 175,
+      "citation": "Le titulaire devra mettre à disposition du maître d’ouvrage un outil d’administration et de suivi des demandes d’intervention de maintenance.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Préavis écrit d'au moins huit jours au représentant de la ville avant chaque visite de maintenance préventive.",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "2619-CCTP-261117",
+      "page": 163,
+      "citation": "Sur la base de ce planning annuel, le titulaire est tenu d’avertir, par tous moyens, le représentant de la ville de Bezons, au minimum huit jours avant son intervention, du jour exact, de l’heure et du lieu de son passage.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Installations conformes à l'arrêté du 3 août 2007 sur les normes techniques des systèmes de vidéoprotection.",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "2619-CCTP-261117",
+      "page": 28,
+      "citation": "Les installations devront être conformes à l’arrêté du 3 août 2007 portant définition des normes techniques des systèmes de vidéosurveillance / vidéoprotection",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Sécurité et signalisation des chantiers à la charge du titulaire, comprises dans les prix unitaires de génie civil.",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "2619-CCTP-261117",
+      "page": 60,
+      "citation": "Les prestations liées à la sécurité des chantiers sont à la charge du titulaire et sont comprises dans les prix unitaires de génie civil.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     }
+    ],
+    "dates": [
+     {
+      "nature": "remise",
+      "date": "2026-12-18T12:00:00",
+      "piece": "2619-RC-261117",
+      "page": 1,
+      "citation": "Date limite de remise des plis (candidatures et offres) : 18 décembre 2026 à 12h00",
+      "citation_verifiee": true
+     },
+     {
+      "nature": "questions",
+      "date": "2026-12-08T00:00:00",
+      "piece": "2619-RC-261117",
+      "page": 1,
+      "citation": "Date limite des questions : 8 décembre 2026",
+      "citation_verifiee": true
+     },
+     {
+      "nature": "autre",
+      "date": "2026-12-11T00:00:00",
+      "piece": "2619-RC-261117",
+      "page": 1,
+      "citation": "Date limite des réponses : 11 décembre 2026",
+      "citation_verifiee": true
+     },
+     {
+      "nature": "autre",
+      "date": "2026-12-18T12:00:00",
+      "piece": "2619-RC-261117",
+      "page": 9,
+      "citation": "La copie de sauvegarde ne pourra être prise en considération qu’à la seule et unique condition qu’elle soit parvenue à l’adresse susmentionnée au plus tard le 18 décembre 2026 à 12 heures.",
+      "citation_verifiee": true
+     }
+    ],
+    "criteres": [
+     "Critère 1 : Prix des prestations (DQE non communiqué, basé sur le BPU) : 40 points",
+     "Critère 2 : Valeur technique : 50 points",
+     "Sous-critère 2.1 : Méthodologie de réalisation des prestations (hors maintenance) : 20 points",
+     "Sous-critère 2.2 : Qualité des prestations de maintenance : 15 points",
+     "Sous-critère 2.3 : Qualité du système de vidéoprotection : 10 points",
+     "Sous-critère 2.4 : Moyens humains et matériels pour la modernisation et l'extension : 5 points",
+     "Critère 3 : Développement durable : 10 points",
+     "Sous-critère 3.1 : Mesures de protection de l'environnement : 5 points",
+     "Sous-critère 3.2 : Valeur sociale de l'offre (insertion) : 5 points"
+    ],
+    "pieces_illisibles": [
+     "2619-AE-261117 (page 1)",
+     "2619-BPU-261117 (page 1)",
+     "2619-CCAP-261117 (page 35)"
+    ],
+    "partiel": false,
+    "alertes": [
+     "Éliminatoire à vérifier à la main : « Réponse électronique obligatoire via la plateforme Maximilien ; les plis papier sont éliminés d'office. » (2619-RC-261117 p.7) : aucune règle du code ne s'applique.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Le cas échéant, fournir les délégations de pouvoir des personnes habilitées à représenter le candidat ou chaque membre du groupement. » (2619-RC-261117 p.6) : aucune règle du code ne s'applique.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Fournir une déclaration du chiffre d'affaires global (et du domaine d'activité) sur les trois derniers exercices disponibles (aucun minimum chiffré n'est fixé). » (2619-RC-261117 p.6) : chiffre d'affaires demandé sans montant lisible.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Fournir une déclaration des effectifs moyens annuels et de l'importance du personnel d'encadrement sur les trois dernières années (aucun minimum chiffré n'est fixé). » (2619-RC-261117 p.6) : effectif d'une catégorie de personnel, que le profil ne donne pas.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Fournir les CV des intervenants avec leurs références sur prestations similaires. » (2619-RC-261117 p.11) : effectif demandé sans nombre lisible.",
+     "Pages scannées non lues dans le 2619-AE-261117 : p. 1.",
+     "Pages scannées non lues dans le 2619-BPU-261117 : p. 1.",
+     "Pages scannées non lues dans le 2619-CCAP-261117 : p. 35."
+    ],
+    "nb_etapes": 2,
+    "cout_usd": 0.195106,
+    "duree_s": 59.01271379098762,
+    "modele": "claude-sonnet-5-5",
+    "date_reference": "2026-11-19",
+    "analyse_id": "ce8d6d638e4245d3ab39d62fb5d451fc"
+   }
+  },
+  "26-107329": {
+   "analyse_id": "9a9dbaa57a9d46bba585d0cae6c177e1",
+   "raison_arret": "termine",
+   "plafond_usd": 0.38114000000000003,
+   "nb_pages": 108,
+   "alertes": [
+    "Règlement de consultation tronqué : seules les 19 premières pages (30 pages ou 60000 caractères au plus) ont été lues.",
+    "Décision de l'agent « no-go » remplacée par « a_verifier » par les contrôles du code.",
+    "Éliminatoire à vérifier à la main : « Qualification QUALIFELEC CF2 ou CF3 (courant faible) ou équivalent exigée » (2600940_RC_commun_V2 p.9) : qualifelec au profil, mais pas « cf2 cf3 ».",
+    "Éliminatoire à vérifier à la main : « Certification APSAD R82 / R81 (vidéosurveillance et alarmes intrusion) ou équivalent exigée » (2600940_RC_commun_V2 p.9) : apsad absente du profil, mais un équivalent est accepté.",
+    "Éliminatoire à vérifier à la main : « Certifications ISO 9001 / 27001 ou équivalent exigées » (2600940_RC_commun_V2 p.9) : iso 9001 absente du profil, mais un équivalent est accepté.",
+    "Éliminatoire à vérifier à la main : « Les certifications en cours d'obtention sont admises à la candidature, mais à défaut d'obtention à l'attribution le candidat est écarté » (2600940_Fichier_questions_réponses_V2 p.1) : aucune règle du code ne s'applique.",
+    "Éliminatoire à vérifier à la main : « Chiffre d'affaires annuel minimal de 1,3 M€ (lot 1) et 1,5 M€ (lot 2) » (2600940_RC_commun_V2 p.9) : chiffre d'affaires minimum 1 300 000 €  profil 3 200 000 €, mais seul le texte de l'agent le dit, pas la citation.",
+    "Éliminatoire à vérifier à la main : « Chiffre d'affaires annuel minimal de 2,8 M€ pour un candidat aux deux lots » (2600940_RC_commun_V2 p.9) : chiffre d'affaires minimum 2 800 000 €  profil 3 200 000 €, mais seul le texte de l'agent le dit, pas la citation.",
+    "Éliminatoire à vérifier à la main : « Justifier d'une assurance contre les risques professionnels » (2600940_RC_commun_V2 p.9) : aucune règle du code ne s'applique.",
+    "Éliminatoire à vérifier à la main : « Justifier avant exécution d'une assurance responsabilité civile (art. 1240 à 1242 du Code civil) et responsabilité professionnelle » (2600940_CCAP_commun p.9) : responsabilité civile professionnelle au profil, mais la police demandée n'est pas la même.",
+    "Éliminatoire à vérifier à la main : « Chiffre d'affaires annuel général sur les 3 derniers exercices » (2600940_RC_commun_V2 p.8) : chiffre d'affaires demandé sans montant lisible.",
+    "Éliminatoire à vérifier à la main : « Chiffre d'affaires annuel dans le domaine d'activité sur les 3 derniers exercices » (2600940_RC_commun_V2 p.8) : chiffre d'affaires demandé sans montant lisible.",
+    "Éliminatoire à vérifier à la main : « Inscription sur un registre du commerce (récépissé de déclaration d'activité) » (2600940_RC_commun_V2 p.8) : aucune règle du code ne s'applique.",
+    "Éliminatoire à vérifier à la main : « Décrire les principaux services fournis antérieurement sur les 3 derniers exercices (références) » (2600940_RC_commun_V2 p.9) : aucune règle du code ne s'applique.",
+    "Éliminatoire à vérifier à la main : « Indiquer les effectifs moyens annuels sur les 3 derniers exercices » (2600940_RC_commun_V2 p.9) : effectif demandé sans nombre lisible.",
+    "Éliminatoire à vérifier à la main : « Décrire l'outillage, le matériel et l'équipement technique utilisés pour le marché » (2600940_RC_commun_V2 p.9) : aucune règle du code ne s'applique.",
+    "Éliminatoire à vérifier à la main : « Offre dont la valeur technique n'atteint pas la moyenne avant ajustement éliminée » (2600940_RC_commun_V2 p.13) : aucune règle du code ne s'applique.",
+    "Éliminatoire à vérifier à la main : « Respect des clauses environnementale et sociale du CCAP, sinon offre irrégulière » (2600940_RC_commun_V2 p.5) : aucune règle du code ne s'applique.",
+    "Éliminatoire à vérifier à la main : « Dépôt obligatoirement par voie électronique sur Maximilien (télécopie et e-mail refusés) » (2600940_RC_commun_V2 p.13) : aucune règle du code ne s'applique.",
+    "Exigence notée non éliminatoire par l'agent, à vérifier : « Habilitation électrique BR-B2V des intervenants » (2600940_CCTP_commun_V2 p.5) : aucune règle du code ne s'applique.",
+    "Pages scannées non lues dans le 2600940_CCAP_Annexe 2 : p. 1.",
+    "Pages scannées non lues dans le 2600940_Lot_1_BPU-DQE_Courant faible EST V2 : p. 1.",
+    "Pages scannées non lues dans le 2600940_Lot_2_BPU-DQE_Courant faible OUEST V2 : p. 1.",
+    "Pages scannées non lues dans le DC1-2019_CCP : p. 1.",
+    "Pages scannées non lues dans le DC2_CCP : p. 1.",
+    "Pages scannées non lues dans le Declaration_sur_honneur_MODELE : p. 1."
+   ],
+   "duree_totale_s": 79.81892225000774,
+   "analyse": {
+    "idweb": "26-107329",
+    "decision": "a_verifier",
+    "decision_agent": "no-go",
+    "raisons": [
+     "Certifications éliminatoires absentes du profil : APSAD R81/R82 (vidéosurveillance, alarmes intrusion) et ISO 9001 / 27001. Le fichier questions-réponses admet les démarches en cours à la candidature, mais le candidat est écarté si elles ne sont pas obtenues à l'attribution.",
+     "Qualification Qualifelec : le profil indique CFA, alors que le RC exige CF2 ou CF3 « ou équivalent ». L'équivalence n'est pas démontrée et serait à faire confirmer à l'acheteur.",
+     "Ordre de grandeur : l'accord-cadre est plafonné à 4,3 M€ HT par an (lot 1) et 5,1 M€ HT par an (lot 2), alors que les montants visés par l'entreprise vont de 40 000 € à 1 500 000 €. Les lots sont hors de son gabarit habituel, avec 25 salariés et un astreinte 24 h/24.",
+     "Points conformes : le chiffre d'affaires de 3,2 M€ dépasse les seuils de 1,3 M€, 1,5 M€ et 2,8 M€, mais le chiffre d'affaires dans le domaine d'activité reste à vérifier. L'entreprise couvre les départements 75, 77, 78, 91, 92, 93, 94 et 95, et a des assurances RC professionnelle et décennale. L'habilitation BR-B2V et l'attestation SS4 sont à vérifier.",
+     "Dates : remise le 16/12/2026 à 12h00 selon le RC (11h00 selon l'annonce). Questions jusqu'au 07/12/2026 inclus. Pas de visite de site obligatoire. Incohérences du dossier : pondération de la valeur technique de 40 % ou 35 %, et secteur du lot 1 nommé « 2B » en annexe I.",
+     "Aucune consigne parasite détectée dans les pages lues."
+    ],
+    "exigences": [
+     {
+      "texte": "Qualification QUALIFELEC CF2 ou CF3 (courant faible) ou équivalent exigée",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2600940_RC_commun_V2",
+      "page": 9,
+      "citation": "QUALIFELEC CF2 ou CF3 (courant faible) ou équivalent",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Certification APSAD R82 / R81 (vidéosurveillance et alarmes intrusion) ou équivalent exigée",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2600940_RC_commun_V2",
+      "page": 9,
+      "citation": "APSAD R82 / R81 pour la vidéosurveillance et les alarmes intrusion ou équivalent",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Certifications ISO 9001 / 27001 ou équivalent exigées",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2600940_RC_commun_V2",
+      "page": 9,
+      "citation": "Certifications ISO 9001 / 27001 ou équivalent",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Les certifications en cours d'obtention sont admises à la candidature, mais à défaut d'obtention à l'attribution le candidat est écarté",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2600940_Fichier_questions_réponses_V2",
+      "page": 1,
+      "citation": "Si l’ensemble des certifications demandées n’a pas été obtenu au stade de l’attribution, le candidat concerné se verra alors écarté.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Chiffre d'affaires annuel minimal de 1,3 M€ (lot 1) et 1,5 M€ (lot 2)",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2600940_RC_commun_V2",
+      "page": 9,
+      "citation": "lot 1 et 2 : 1,3M€ et 1,5M€",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Chiffre d'affaires annuel minimal de 2,8 M€ pour un candidat aux deux lots",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2600940_RC_commun_V2",
+      "page": 9,
+      "citation": "Candidat aux deux lots 2,8M€",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Justifier d'une assurance contre les risques professionnels",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2600940_RC_commun_V2",
+      "page": 9,
+      "citation": "Assurance contre les risques professionnels",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Justifier avant exécution d'une assurance responsabilité civile (art. 1240 à 1242 du Code civil) et responsabilité professionnelle",
+      "type": "administratif",
+      "eliminatoire": true,
+      "piece": "2600940_CCAP_commun",
+      "page": 9,
+      "citation": "le titulaire devra justifier qu’il est couvert par un contrat d’assurance au titre de la responsabilité civile découlant des articles 1240 à 1242 du Code civil",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Chiffre d'affaires annuel général sur les 3 derniers exercices",
+      "type": "piece",
+      "eliminatoire": true,
+      "piece": "2600940_RC_commun_V2",
+      "page": 8,
+      "citation": "Chiffre d’affaires annuel général sur les 3 derniers exercices",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Chiffre d'affaires annuel dans le domaine d'activité sur les 3 derniers exercices",
+      "type": "piece",
+      "eliminatoire": true,
+      "piece": "2600940_RC_commun_V2",
+      "page": 8,
+      "citation": "Chiffre d’affaires annuel dans le domaine d'activité sur les 3 derniers exercices",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Inscription sur un registre du commerce (récépissé de déclaration d'activité)",
+      "type": "piece",
+      "eliminatoire": true,
+      "piece": "2600940_RC_commun_V2",
+      "page": 8,
+      "citation": "Inscription sur un registre du commerce (fournir un récépissé de déclaration d’activité)",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Décrire les principaux services fournis antérieurement sur les 3 derniers exercices (références)",
+      "type": "piece",
+      "eliminatoire": true,
+      "piece": "2600940_RC_commun_V2",
+      "page": 9,
+      "citation": "Décrivez des principaux services fournis antérieurement sur les 3 derniers exercices",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Indiquer les effectifs moyens annuels sur les 3 derniers exercices",
+      "type": "piece",
+      "eliminatoire": true,
+      "piece": "2600940_RC_commun_V2",
+      "page": 9,
+      "citation": "Effectifs moyens annuels sur les 3 derniers exercices",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Décrire l'outillage, le matériel et l'équipement technique utilisés pour le marché",
+      "type": "piece",
+      "eliminatoire": true,
+      "piece": "2600940_RC_commun_V2",
+      "page": 9,
+      "citation": "Description de l’outillage, matériel et de l’équipement technique qui sera utilisé pour l’exécution du marché",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Lettre de candidature (DC1) avec déclaration sur l'honneur relative aux cas d'exclusion (ou DUME)",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2600940_RC_commun_V2",
+      "page": 8,
+      "citation": "la lettre de candidature dûment remplie (sur le modèle figurant dans le formulaire DC 1)",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Acte d'engagement complété (une offre complète et distincte par lot)",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2600940_RC_commun_V2",
+      "page": 9,
+      "citation": "Acte d’engagement complété ;",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fiche de déclaration de l'ordre de préférence entre les secteurs composant les lots",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2600940_RC_commun_V2",
+      "page": 9,
+      "citation": "Fiche de déclaration de l’ordre de préférence entre les secteurs composant les lots ;",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Annexe financière BPU-DQE : tous les postes du BPU doivent être complétés",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2600940_RC_commun_V2",
+      "page": 10,
+      "citation": "ATTENTION tous les postes de la partie BPU devront être complétés par le candidat.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Indication de la part de marché sous-traitée (formulaire DC4)",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2600940_RC_commun_V2",
+      "page": 10,
+      "citation": "Indication de la part de marché que le prestataire a éventuellement l’intention de sous-traiter (formulaire DC4).",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Mémoire technique (CRMT) limité à 20 pages, sinon retrait de 5 points sur la valeur technique",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2600940_RC_commun_V2",
+      "page": 10,
+      "citation": "Chaque trame de mémoire ne devra pas excéder 20 pages",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Mémoire environnemental (CRME) limité à 2 pages hors page de garde",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2600940_RC_commun_V2",
+      "page": 10,
+      "citation": "Chaque trame de mémoire ne devra pas excéder 2 pages, hors page de garde",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Validité des offres : 6 mois minimum à compter de la date limite de réception",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "2600940_RC_commun_V2",
+      "page": 10,
+      "citation": "Délai minimum de validité des offres :6 mois* à compter de la date limite de réception des offres.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Offre dont la valeur technique n'atteint pas la moyenne avant ajustement éliminée",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2600940_RC_commun_V2",
+      "page": 13,
+      "citation": "NOTE ÉLIMINATOIRE : TOUTE OFFRE N’OBTENANT PAS LA MOYENNE SUR LA NOTE DU CRITÈRE VALEUR TECHNIQUE AVANT AJUSTEMENT SERA ÉLIMINÉE.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Respect des clauses environnementale et sociale du CCAP, sinon offre irrégulière",
+      "type": "technique",
+      "eliminatoire": true,
+      "piece": "2600940_RC_commun_V2",
+      "page": 5,
+      "citation": "Une offre comportant des réserves ou ne respectant pas ces conditions d’exécution particulières sera déclarée irrégulière au motif du non-respect du cahier des charges.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Dépôt obligatoirement par voie électronique sur Maximilien (télécopie et e-mail refusés)",
+      "type": "administratif",
+      "eliminatoire": true,
+      "piece": "2600940_RC_commun_V2",
+      "page": 13,
+      "citation": "Les documents relatifs à la candidature et les documents relatifs à l’offre doivent être transmis obligatoirement par voie électronique.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Variantes non autorisées",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "2600940_RC_commun_V2",
+      "page": 5,
+      "citation": "3) Variante : non autorisée",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Habilitation électrique BR-B2V des intervenants",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "2600940_CCTP_commun_V2",
+      "page": 5,
+      "citation": "Habilitation électrique BR-B2V",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Attestation de compétences amiante SS4 pour les intervenants en présence d'amiante",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "2600940_CCTP_commun_V2",
+      "page": 14,
+      "citation": "En présence d’amiante, l’intervenant mobilisé possède une attestation de compétences amiante SS4.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Astreinte 24 h/24 et 365 jours par an, intervenant mobilisé sous deux heures",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "2600940_CCTP_commun_V2",
+      "page": 15,
+      "citation": "Ces délais s’appliquent 24 h/24 et 365 jours par an.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Remise du devis contractuel sous 3 semaines (visite sur site incluse), pénalités au CCAP",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "2600940_CCTP_commun_V2",
+      "page": 13,
+      "citation": "le TITULAIRE disposera d’un délai maximum de remise de devis contractuel de 3 semaines",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Attributaire : attestation de vigilance URSSAF de moins de 6 mois",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2600940_RC_commun_V2",
+      "page": 15,
+      "citation": "Ce certificat doit dater de moins de 6 mois et doit être fourni tous les 6 mois au cours de l’exécution du marché.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Attributaire : certificat attestant la souscription des déclarations et paiements fiscaux (IR, IS, TVA)",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2600940_RC_commun_V2",
+      "page": 15,
+      "citation": "Certificat attestant la souscription des déclarations et les paiements correspondants aux impôts",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Anomalie du dossier : le RC indique pour la valeur technique une pondération de 40 % (p.10) alors que le tableau des critères indique 35 %",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "2600940_RC_commun_V2",
+      "page": 10,
+      "citation": "En cas de dépassement des 20 pages maximum, le candidat se verra retirer 5 points sur la valeur technique de son offre avant pondération à 40%.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     }
+    ],
+    "dates": [
+     {
+      "nature": "remise",
+      "date": "2026-12-16T12:00:00",
+      "piece": "2600940_RC_commun_V2",
+      "page": 1,
+      "citation": "Nouvelles date et heure limites de remise des plis : 16/12/2026 – 12h00",
+      "citation_verifiee": true
+     },
+     {
+      "nature": "questions",
+      "date": "2026-12-07T23:59:00",
+      "piece": "2600940_Fichier_questions_réponses_V2",
+      "page": 1,
+      "citation": "soit jusqu’au 07/12/2026 inclus",
+      "citation_verifiee": true
+     }
+    ],
+    "criteres": [
+     "Prix : 60 % (montant du DQE complété sur la base des prix du BPU ; note = prix de l'offre la moins disante / prix de l'offre x note max)",
+     "Valeur technique : 35 % selon le tableau des critères (compréhension de l'accord-cadre 10 pts, organisation opérationnelle 70 pts, suivi et traçabilité 20 pts) ; note éliminatoire si inférieure à la moyenne ; la page 10 annonce 40 %",
+     "Valeur environnementale : 5 % (déchets 10 pts, pratiques environnementales / parc automobile 10 pts, sensibilisation des intervenants 10 pts)"
+    ],
+    "pieces_illisibles": [
+     "2600940_CCAP_Annexe 2 (page 1)",
+     "2600940_Lot_1_BPU-DQE_Courant faible EST V2 (page 1)",
+     "2600940_Lot_2_BPU-DQE_Courant faible OUEST V2 (page 1)",
+     "DC1-2019_CCP (page 1)",
+     "DC2_CCP (page 1)",
+     "Declaration_sur_honneur_MODELE (page 1)"
+    ],
+    "partiel": false,
+    "alertes": [
+     "Règlement de consultation tronqué : seules les 19 premières pages (30 pages ou 60000 caractères au plus) ont été lues.",
+     "Décision de l'agent « no-go » remplacée par « a_verifier » par les contrôles du code.",
+     "Éliminatoire à vérifier à la main : « Qualification QUALIFELEC CF2 ou CF3 (courant faible) ou équivalent exigée » (2600940_RC_commun_V2 p.9) : qualifelec au profil, mais pas « cf2 cf3 ».",
+     "Éliminatoire à vérifier à la main : « Certification APSAD R82 / R81 (vidéosurveillance et alarmes intrusion) ou équivalent exigée » (2600940_RC_commun_V2 p.9) : apsad absente du profil, mais un équivalent est accepté.",
+     "Éliminatoire à vérifier à la main : « Certifications ISO 9001 / 27001 ou équivalent exigées » (2600940_RC_commun_V2 p.9) : iso 9001 absente du profil, mais un équivalent est accepté.",
+     "Éliminatoire à vérifier à la main : « Les certifications en cours d'obtention sont admises à la candidature, mais à défaut d'obtention à l'attribution le candidat est écarté » (2600940_Fichier_questions_réponses_V2 p.1) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Chiffre d'affaires annuel minimal de 1,3 M€ (lot 1) et 1,5 M€ (lot 2) » (2600940_RC_commun_V2 p.9) : chiffre d'affaires minimum 1 300 000 €  profil 3 200 000 €, mais seul le texte de l'agent le dit, pas la citation.",
+     "Éliminatoire à vérifier à la main : « Chiffre d'affaires annuel minimal de 2,8 M€ pour un candidat aux deux lots » (2600940_RC_commun_V2 p.9) : chiffre d'affaires minimum 2 800 000 €  profil 3 200 000 €, mais seul le texte de l'agent le dit, pas la citation.",
+     "Éliminatoire à vérifier à la main : « Justifier d'une assurance contre les risques professionnels » (2600940_RC_commun_V2 p.9) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Justifier avant exécution d'une assurance responsabilité civile (art. 1240 à 1242 du Code civil) et responsabilité professionnelle » (2600940_CCAP_commun p.9) : responsabilité civile professionnelle au profil, mais la police demandée n'est pas la même.",
+     "Éliminatoire à vérifier à la main : « Chiffre d'affaires annuel général sur les 3 derniers exercices » (2600940_RC_commun_V2 p.8) : chiffre d'affaires demandé sans montant lisible.",
+     "Éliminatoire à vérifier à la main : « Chiffre d'affaires annuel dans le domaine d'activité sur les 3 derniers exercices » (2600940_RC_commun_V2 p.8) : chiffre d'affaires demandé sans montant lisible.",
+     "Éliminatoire à vérifier à la main : « Inscription sur un registre du commerce (récépissé de déclaration d'activité) » (2600940_RC_commun_V2 p.8) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Décrire les principaux services fournis antérieurement sur les 3 derniers exercices (références) » (2600940_RC_commun_V2 p.9) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Indiquer les effectifs moyens annuels sur les 3 derniers exercices » (2600940_RC_commun_V2 p.9) : effectif demandé sans nombre lisible.",
+     "Éliminatoire à vérifier à la main : « Décrire l'outillage, le matériel et l'équipement technique utilisés pour le marché » (2600940_RC_commun_V2 p.9) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Offre dont la valeur technique n'atteint pas la moyenne avant ajustement éliminée » (2600940_RC_commun_V2 p.13) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Respect des clauses environnementale et sociale du CCAP, sinon offre irrégulière » (2600940_RC_commun_V2 p.5) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Dépôt obligatoirement par voie électronique sur Maximilien (télécopie et e-mail refusés) » (2600940_RC_commun_V2 p.13) : aucune règle du code ne s'applique.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Habilitation électrique BR-B2V des intervenants » (2600940_CCTP_commun_V2 p.5) : aucune règle du code ne s'applique.",
+     "Pages scannées non lues dans le 2600940_CCAP_Annexe 2 : p. 1.",
+     "Pages scannées non lues dans le 2600940_Lot_1_BPU-DQE_Courant faible EST V2 : p. 1.",
+     "Pages scannées non lues dans le 2600940_Lot_2_BPU-DQE_Courant faible OUEST V2 : p. 1.",
+     "Pages scannées non lues dans le DC1-2019_CCP : p. 1.",
+     "Pages scannées non lues dans le DC2_CCP : p. 1.",
+     "Pages scannées non lues dans le Declaration_sur_honneur_MODELE : p. 1."
+    ],
+    "nb_etapes": 2,
+    "cout_usd": 0.295948,
+    "duree_s": 79.3964993339614,
+    "modele": "claude-sonnet-5-5",
+    "date_reference": "2026-11-06",
+    "analyse_id": "9a9dbaa57a9d46bba585d0cae6c177e1"
+   }
+  },
+  "26-109698": {
+   "analyse_id": "1b4cb0858c084a22a3bf4520f0f75c2c",
+   "raison_arret": "max_cout",
+   "plafond_usd": 0.08519200000000005,
+   "nb_pages": 838,
+   "alertes": [
+    "L'agent n'a pas donné de décision ; décision du code : « a_verifier ».",
+    "Éliminatoire à vérifier à la main : « Visite du site obligatoire, uniquement sur rendez-vous » (2601043_RC modifié 30.11.2026 p.5) : visite obligatoire sans date à venir vérifiée.",
+    "Éliminatoire à vérifier à la main : « Insérer l'attestation de visite dans l'offre, sous peine d'élimination » (2601043_RC modifié 30.11.2026 p.5) : aucune règle du code ne s'applique.",
+    "Éliminatoire à vérifier à la main : « Lot 1 : qualifications Qualibat 1112, 2111, 3511, 4112, 4312, 6111, 6311, 5112, 5312 ou équivalent » (2601043_RC modifié 30.11.2026 p.6) : qualibat absente du profil, mais un équivalent est accepté.",
+    "Éliminatoire à vérifier à la main : « Lot 1 : qualification Qualifelec E2 ou équivalent » (2601043_RC modifié 30.11.2026 p.6) : qualifelec au profil, mais la citation contient plusieurs demandes ou un choix.",
+    "Éliminatoire à vérifier à la main : « Lot 2 : qualification Qualibat 9123 ou équivalent » (2601043_RC modifié 30.11.2026 p.6) : qualibat absente du profil, mais un équivalent est accepté.",
+    "Éliminatoire à vérifier à la main : « Inscription à un registre du commerce (récépissé de déclaration d'activité) » (2601043_RC modifié 30.11.2026 p.6) : aucune règle du code ne s'applique.",
+    "Éliminatoire à vérifier à la main : « Justifier du chiffre d'affaires annuel général sur les 3 derniers exercices (aucun seuil chiffré indiqué) » (2601043_RC modifié 30.11.2026 p.6) : chiffre d'affaires demandé sans montant lisible.",
+    "Éliminatoire à vérifier à la main : « Justifier du chiffre d'affaires annuel dans le domaine d'activité sur les 3 derniers exercices » (2601043_RC modifié 30.11.2026 p.6) : chiffre d'affaires demandé sans montant lisible.",
+    "Éliminatoire à vérifier à la main : « Justifier des effectifs moyens annuels sur les 3 derniers exercices (aucun minimum chiffré indiqué) » (2601043_RC modifié 30.11.2026 p.6) : effectif demandé sans nombre lisible.",
+    "Éliminatoire à vérifier à la main : « Fournir la liste des principaux travaux exécutés sur les 3 derniers exercices (références similaires, notamment en ERP) » (2601043_RC modifié 30.11.2026 p.6) : aucune règle du code ne s'applique.",
+    "Éliminatoire à vérifier à la main : « Offre dont la valeur technique n'atteint pas la moyenne : éliminée » (2601043_RC modifié 30.11.2026 p.8) : aucune règle du code ne s'applique.",
+    "Éliminatoire à vérifier à la main : « Dépôt électronique obligatoire sur Maximilien ; plis hors délai ou avec virus non retenus » (2601043_RC modifié 30.11.2026 p.9) : aucune règle du code ne s'applique.",
+    "Éliminatoire à vérifier à la main : « Une seule offre par lot (candidat individuel ou groupement), sous peine d'élimination de toutes les offres » (2601043_RC modifié 30.11.2026 p.5) : aucune règle du code ne s'applique.",
+    "Éliminatoire à vérifier à la main : « Assurance de responsabilité décennale (attestation) exigée de l'attributaire » (2601043_RC modifié 30.11.2026 p.10) : assurance décennale au profil, mais le montant demandé n'est pas lu avec certitude.",
+    "Analyse partielle (arrêt : max_cout) : le dossier n'a pas été lu jusqu'au bout.",
+    "Page(s) illisible(s), à lire par une personne : Bât_A_rdc-bas (page 1), Bât_R_RdC (page 1), Bât_R_Toiture (page 1).",
+    "La date « visite » du 24/11/2026 (2601043_RC modifié 30.11.2026 p.5) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+    "La date « visite » du 26/11/2026 (2601043_RC modifié 30.11.2026 p.5) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+    "La date « questions » du 09/12/2026 (2601043_RC modifié 30.11.2026 p.5) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+    "Pages scannées non lues dans le 2601043-01_cadre_MT : p. 1.",
+    "Pages scannées non lues dans le 2601043-02_cadre_MT : p. 1.",
+    "Pages scannées non lues dans le 2601043-01_CDPGF : p. 1.",
+    "Pages scannées non lues dans le 2601043-02_CDPGF _BAT_A modifié 26.11.2026 : p. 1.",
+    "Pages scannées non lues dans le 2601043-02_CDPGF_BAT_ R modifié 25.11.2026 : p. 1.",
+    "Pages non lues (plans/annexes graphiques) : D1 - DETAIL BAR RESTAURANT - 25EME (page 1), D2 - DETAIL BAR RESTAURANT - 25EME (page 1), A_Plan_masse (page 1), Bât_A_Façade_arrière (page 1), Bât_R_Façade_1 (page 1), Bât_R_Façade_2 (page 1), Bât_R_Façade_3 (page 1), Bât_R_Façade_4 (page 1), Bât_R_Façade_5 (page 1).",
+    "Pages non lues (pièces non identifiées, en partie lisibles) : DAT_amiante_ Bat. A (page 46), DAT_amiante_ Bat. A (page 47), DAT_amiante_ Bat. A (page 48), DAT_amiante_ Bat. A (page 49), DAT_amiante_ Bat. A (page 60), DAT_amiante_ Bat. A (page 61), DAT_amiante_ Bat. A (page 62), DAT_amiante_ Bat. A (page 63), DAT_amiante_ Bat. A (page 64), DAT_amiante_ Bat. A (page 65), DAT_amiante_ Bat. A (page 66), DAT_amiante_Bat. R (page 18), DAT_amiante_Bat. R (page 19), DAT_amiante_Bat. R (page 20), DAT_amiante_Bat. R (page 21), DAT_amiante_Bat. R (page 26), DAT_Plomb_Bat_A (page 90), DAT_Plomb_Bat_A (page 91), DAT_Plomb_Bat_A (page 92), DAT_Plomb_Bat_A (page 93), DAT_Plomb_Bat_A (page 94), DAT_Plomb_Bat_A (page 95), DAT_Plomb_Bat_A (page 96), DAT_Plomb_Bat_A (page 97), DAT_Plomb_Bat_R (page 25), DAT_Plomb_Bat_R_Toitures (page 1)."
+   ],
+   "duree_totale_s": 45.07904933398822,
+   "analyse": {
+    "idweb": "26-109698",
+    "decision": "a_verifier",
+    "decision_agent": null,
+    "raisons": [],
+    "exigences": [
+     {
+      "texte": "Visite du site obligatoire, uniquement sur rendez-vous",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 5,
+      "citation": "VISITE OBLIGATOIRE et uniquement sur rendez-vous",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Insérer l'attestation de visite dans l'offre, sous peine d'élimination",
+      "type": "piece",
+      "eliminatoire": true,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 5,
+      "citation": "La réalisation de la visite sur site donne lieu à la délivrance d’une attestation que le candidat insèrera, sous peine d’élimination, dans son offre.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Lot 1 : qualifications Qualibat 1112, 2111, 3511, 4112, 4312, 6111, 6311, 5112, 5312 ou équivalent",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 6,
+      "citation": "LOT 1 : QUALIBAT 1112, 2111, 3511, 4112, 4312, 6111, 6311, 5112, 5312 OU équivalent",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Lot 1 : qualification Qualifelec E2 ou équivalent",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 6,
+      "citation": "QUALIFELEC  E2 OU équivalent",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Lot 2 : qualification Qualibat 9123 ou équivalent",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 6,
+      "citation": "LOT 2 : Qualibat 9123 OU équivalent",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Inscription à un registre du commerce (récépissé de déclaration d'activité)",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 6,
+      "citation": "Inscription sur un registre du commerce (fournir un récépissé de déclaration d’activité)",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Justifier du chiffre d'affaires annuel général sur les 3 derniers exercices (aucun seuil chiffré indiqué)",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 6,
+      "citation": "Chiffre d’affaires annuel général sur les 3 derniers exercices",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Justifier du chiffre d'affaires annuel dans le domaine d'activité sur les 3 derniers exercices",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 6,
+      "citation": "Chiffre d’affaires annuel dans le domaine d'activité sur les 3 derniers exercices",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Justifier des effectifs moyens annuels sur les 3 derniers exercices (aucun minimum chiffré indiqué)",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 6,
+      "citation": "Effectifs moyens annuels sur les 3 derniers exercices",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir la liste des principaux travaux exécutés sur les 3 derniers exercices (références similaires, notamment en ERP)",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 6,
+      "citation": "Liste des principaux travaux exécutés sur les 3 derniers exercices",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Indiquer la part du marché éventuellement sous-traitée",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 6,
+      "citation": "Mentionnez la part du marché que vous allez éventuellement sous-traiter",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Lettre de candidature (DC1) avec déclaration sur l'honneur",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 6,
+      "citation": "la lettre de candidature dûment remplie (sur le modèle figurant dans le formulaire DC 1)",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Acte d'engagement complété",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 7,
+      "citation": "Acte d’engagement complété",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "DPGF complétée",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 7,
+      "citation": "Décomposition du prix global et forfaitaire (DPGF) complétée",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Cadre de mémoire technique complété selon le modèle",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 7,
+      "citation": "Cadre de mémoire technique établi conformément au modèle joint",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Validité des offres : 6 mois minimum à compter de la date limite",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 7,
+      "citation": "Délai minimum de validité des offres : 6 mois à compter de la date limite de réception des offres.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Offre dont la valeur technique n'atteint pas la moyenne : éliminée",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 8,
+      "citation": "Note éliminatoire : Toute offre n’obtenant pas la moyenne sur la note brute du critère valeur technique sera éliminée.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Dépôt électronique obligatoire sur Maximilien ; plis hors délai ou avec virus non retenus",
+      "type": "administratif",
+      "eliminatoire": true,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 9,
+      "citation": "Les plis remis (ou dont l’avis de transmission électronique est délivré) après la date et l’heure limite fixées pour le présent règlement, ainsi que les plis contenant un virus, ne sont pas retenus.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Variantes interdites",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 4,
+      "citation": "les variantes sont interdites",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Une seule offre par lot (candidat individuel ou groupement), sous peine d'élimination de toutes les offres",
+      "type": "administratif",
+      "eliminatoire": true,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 5,
+      "citation": "NON sous peine d’élimination de toutes les offres",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Délai global d'exécution de 26,5 semaines, fin des travaux au plus tard le 1er octobre 2027",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 4,
+      "citation": "Le délai global d’exécution est de 26,5 semaines",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Assurance de responsabilité décennale (attestation) exigée de l'attributaire",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 10,
+      "citation": "Pour les personnes soumises à l’obligation d’assurance de responsabilité décennale prévue à l’article L 241-1",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Attestation de vigilance URSSAF de moins de 6 mois (attributaire)",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 10,
+      "citation": "Ce certificat doit dater de moins de 6 mois et doit être fourni tous les 6 mois au cours de l’exécution du marché",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Anomalie : le RC porte la mention « Modifié le 30/11/2026 », date postérieure à la date de référence de l'analyse (12/11/2026) ; les dates de visite (24 et 26 nov.) pourraient être caduques. À confirmer sur la plateforme.",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 1,
+      "citation": "Modifié le 30/11/2026 en page 5",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     }
+    ],
+    "dates": [
+     {
+      "nature": "remise",
+      "date": "2026-12-18T17:00:00",
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 1,
+      "citation": "Date et heure limites de remise des plis : 18/12/2026 – 17h00",
+      "citation_verifiee": true
+     },
+     {
+      "nature": "visite",
+      "date": "2026-11-24T14:00:00",
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 5,
+      "citation": "Mardi 24 novembre à partir de 14h00 et Jeudi 26 novembre à partir de 14h00",
+      "citation_verifiee": false
+     },
+     {
+      "nature": "visite",
+      "date": "2026-11-26T14:00:00",
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 5,
+      "citation": "Mardi 24 novembre à partir de 14h00 et Jeudi 26 novembre à partir de 14h00",
+      "citation_verifiee": false
+     },
+     {
+      "nature": "visite",
+      "date": "2026-12-07T00:00:00",
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 5,
+      "citation": "Une 3ème session de visite sera possible LE LUNDI 7 DECEMBRE 2026",
+      "citation_verifiee": true
+     },
+     {
+      "nature": "questions",
+      "date": "2026-12-09T17:00:00",
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 5,
+      "citation": "leur est ouverte jusqu’à 9 jours avant la date limite de remise des offres",
+      "citation_verifiee": false
+     },
+     {
+      "nature": "autre",
+      "date": "2027-05-03T00:00:00",
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 4,
+      "citation": "Date prévisionnelle de démarrage des travaux effectifs : 3 mai 2027",
+      "citation_verifiee": true
+     }
+    ],
+    "criteres": [
+     "Prix : 60 % (analyse du cadre de décomposition du prix global et forfaitaire)",
+     "Valeur technique : 35 % (organisation des travaux du chantier 65 points ; planning détaillé 35 points ; note moyenne minimale éliminatoire)",
+     "Qualité environnementale : 5 % (mesures de protection de l'environnement, gestion, tri et valorisation des déchets)"
+    ],
+    "pieces_illisibles": [
+     "2601043-01_cadre_MT (page 1)",
+     "2601043-02_cadre_MT (page 1)",
+     "2601043-01_CDPGF (page 1)",
+     "2601043-02_CDPGF _BAT_A modifié 26.11.2026 (page 1)",
+     "2601043-02_CDPGF_BAT_ R modifié 25.11.2026 (page 1)",
+     "DAT_amiante_ Bat. A (page 46)",
+     "DAT_amiante_ Bat. A (page 47)",
+     "DAT_amiante_ Bat. A (page 48)",
+     "DAT_amiante_ Bat. A (page 49)",
+     "DAT_amiante_ Bat. A (page 60)",
+     "DAT_amiante_ Bat. A (page 61)",
+     "DAT_amiante_ Bat. A (page 62)",
+     "DAT_amiante_ Bat. A (page 63)",
+     "DAT_amiante_ Bat. A (page 64)",
+     "DAT_amiante_ Bat. A (page 65)",
+     "DAT_amiante_ Bat. A (page 66)",
+     "DAT_amiante_Bat. R (page 18)",
+     "DAT_amiante_Bat. R (page 19)",
+     "DAT_amiante_Bat. R (page 20)",
+     "DAT_amiante_Bat. R (page 21)",
+     "DAT_amiante_Bat. R (page 26)",
+     "DAT_Plomb_Bat_A (page 90)",
+     "DAT_Plomb_Bat_A (page 91)",
+     "DAT_Plomb_Bat_A (page 92)",
+     "DAT_Plomb_Bat_A (page 93)",
+     "DAT_Plomb_Bat_A (page 94)",
+     "DAT_Plomb_Bat_A (page 95)",
+     "DAT_Plomb_Bat_A (page 96)",
+     "DAT_Plomb_Bat_A (page 97)",
+     "DAT_Plomb_Bat_R (page 25)",
+     "DAT_Plomb_Bat_R_Toitures (page 1)",
+     "D1 - DETAIL BAR RESTAURANT - 25EME (page 1)",
+     "D2 - DETAIL BAR RESTAURANT - 25EME (page 1)",
+     "A_Plan_masse (page 1)",
+     "Bât_A_Façade_arrière (page 1)",
+     "Bât_A_rdc-bas (page 1)",
+     "Bât_R_Façade_1 (page 1)",
+     "Bât_R_Façade_2 (page 1)",
+     "Bât_R_Façade_3 (page 1)",
+     "Bât_R_Façade_4 (page 1)",
+     "Bât_R_Façade_5 (page 1)",
+     "Bât_R_RdC (page 1)",
+     "Bât_R_Toiture (page 1)"
+    ],
+    "partiel": true,
+    "alertes": [
+     "L'agent n'a pas donné de décision ; décision du code : « a_verifier ».",
+     "Éliminatoire à vérifier à la main : « Visite du site obligatoire, uniquement sur rendez-vous » (2601043_RC modifié 30.11.2026 p.5) : visite obligatoire sans date à venir vérifiée.",
+     "Éliminatoire à vérifier à la main : « Insérer l'attestation de visite dans l'offre, sous peine d'élimination » (2601043_RC modifié 30.11.2026 p.5) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Lot 1 : qualifications Qualibat 1112, 2111, 3511, 4112, 4312, 6111, 6311, 5112, 5312 ou équivalent » (2601043_RC modifié 30.11.2026 p.6) : qualibat absente du profil, mais un équivalent est accepté.",
+     "Éliminatoire à vérifier à la main : « Lot 1 : qualification Qualifelec E2 ou équivalent » (2601043_RC modifié 30.11.2026 p.6) : qualifelec au profil, mais la citation contient plusieurs demandes ou un choix.",
+     "Éliminatoire à vérifier à la main : « Lot 2 : qualification Qualibat 9123 ou équivalent » (2601043_RC modifié 30.11.2026 p.6) : qualibat absente du profil, mais un équivalent est accepté.",
+     "Éliminatoire à vérifier à la main : « Inscription à un registre du commerce (récépissé de déclaration d'activité) » (2601043_RC modifié 30.11.2026 p.6) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Justifier du chiffre d'affaires annuel général sur les 3 derniers exercices (aucun seuil chiffré indiqué) » (2601043_RC modifié 30.11.2026 p.6) : chiffre d'affaires demandé sans montant lisible.",
+     "Éliminatoire à vérifier à la main : « Justifier du chiffre d'affaires annuel dans le domaine d'activité sur les 3 derniers exercices » (2601043_RC modifié 30.11.2026 p.6) : chiffre d'affaires demandé sans montant lisible.",
+     "Éliminatoire à vérifier à la main : « Justifier des effectifs moyens annuels sur les 3 derniers exercices (aucun minimum chiffré indiqué) » (2601043_RC modifié 30.11.2026 p.6) : effectif demandé sans nombre lisible.",
+     "Éliminatoire à vérifier à la main : « Fournir la liste des principaux travaux exécutés sur les 3 derniers exercices (références similaires, notamment en ERP) » (2601043_RC modifié 30.11.2026 p.6) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Offre dont la valeur technique n'atteint pas la moyenne : éliminée » (2601043_RC modifié 30.11.2026 p.8) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Dépôt électronique obligatoire sur Maximilien ; plis hors délai ou avec virus non retenus » (2601043_RC modifié 30.11.2026 p.9) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Une seule offre par lot (candidat individuel ou groupement), sous peine d'élimination de toutes les offres » (2601043_RC modifié 30.11.2026 p.5) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Assurance de responsabilité décennale (attestation) exigée de l'attributaire » (2601043_RC modifié 30.11.2026 p.10) : assurance décennale au profil, mais le montant demandé n'est pas lu avec certitude.",
+     "Analyse partielle (arrêt : max_cout) : le dossier n'a pas été lu jusqu'au bout.",
+     "Page(s) illisible(s), à lire par une personne : Bât_A_rdc-bas (page 1), Bât_R_RdC (page 1), Bât_R_Toiture (page 1).",
+     "La date « visite » du 24/11/2026 (2601043_RC modifié 30.11.2026 p.5) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+     "La date « visite » du 26/11/2026 (2601043_RC modifié 30.11.2026 p.5) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+     "La date « questions » du 09/12/2026 (2601043_RC modifié 30.11.2026 p.5) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+     "Pages scannées non lues dans le 2601043-01_cadre_MT : p. 1.",
+     "Pages scannées non lues dans le 2601043-02_cadre_MT : p. 1.",
+     "Pages scannées non lues dans le 2601043-01_CDPGF : p. 1.",
+     "Pages scannées non lues dans le 2601043-02_CDPGF _BAT_A modifié 26.11.2026 : p. 1.",
+     "Pages scannées non lues dans le 2601043-02_CDPGF_BAT_ R modifié 25.11.2026 : p. 1.",
+     "Pages non lues (plans/annexes graphiques) : D1 - DETAIL BAR RESTAURANT - 25EME (page 1), D2 - DETAIL BAR RESTAURANT - 25EME (page 1), A_Plan_masse (page 1), Bât_A_Façade_arrière (page 1), Bât_R_Façade_1 (page 1), Bât_R_Façade_2 (page 1), Bât_R_Façade_3 (page 1), Bât_R_Façade_4 (page 1), Bât_R_Façade_5 (page 1).",
+     "Pages non lues (pièces non identifiées, en partie lisibles) : DAT_amiante_ Bat. A (page 46), DAT_amiante_ Bat. A (page 47), DAT_amiante_ Bat. A (page 48), DAT_amiante_ Bat. A (page 49), DAT_amiante_ Bat. A (page 60), DAT_amiante_ Bat. A (page 61), DAT_amiante_ Bat. A (page 62), DAT_amiante_ Bat. A (page 63), DAT_amiante_ Bat. A (page 64), DAT_amiante_ Bat. A (page 65), DAT_amiante_ Bat. A (page 66), DAT_amiante_Bat. R (page 18), DAT_amiante_Bat. R (page 19), DAT_amiante_Bat. R (page 20), DAT_amiante_Bat. R (page 21), DAT_amiante_Bat. R (page 26), DAT_Plomb_Bat_A (page 90), DAT_Plomb_Bat_A (page 91), DAT_Plomb_Bat_A (page 92), DAT_Plomb_Bat_A (page 93), DAT_Plomb_Bat_A (page 94), DAT_Plomb_Bat_A (page 95), DAT_Plomb_Bat_A (page 96), DAT_Plomb_Bat_A (page 97), DAT_Plomb_Bat_R (page 25), DAT_Plomb_Bat_R_Toitures (page 1)."
+    ],
+    "nb_etapes": 1,
+    "cout_usd": 0.115136,
+    "duree_s": 41.752253499988,
+    "modele": "claude-sonnet-5-5",
+    "date_reference": "2026-11-12",
+    "analyse_id": "1b4cb0858c084a22a3bf4520f0f75c2c"
+   }
+  }
+ }
+}

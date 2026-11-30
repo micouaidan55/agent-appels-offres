@@ -1,0 +1,61 @@
+{
+ "idweb": "26-108904",
+ "id": "26_108904",
+ "contractfolderid": null,
+ "objet": "Travaux de remplacement des accélérateurs du tunnel de Belle-Rive",
+ "filename": "26-108904",
+ "famille": "FNS",
+ "code_departement": [
+  "75",
+  "92"
+ ],
+ "code_departement_prestation": null,
+ "famille_libelle": "Marchés entre 90 k€ et seuils européens",
+ "dateparution": "2026-11-09",
+ "datefindiffusion": "2026-11-30",
+ "datelimitereponse": "2026-11-30T12:00:00+00:00",
+ "nomacheteur": "DRIEA IF",
+ "titulaire": null,
+ "perimetre": "FNSimple",
+ "type_procedure": "OUVERT",
+ "soustype_procedure": null,
+ "procedure_libelle": "Procédure Ouverte",
+ "procedure_categorise": "OUVERT/",
+ "nature": "APPEL_OFFRE",
+ "sousnature": null,
+ "nature_libelle": "Avis de marché",
+ "sousnature_libelle": null,
+ "nature_categorise": "appeloffre/standard",
+ "nature_categorise_libelle": "Avis de marché/",
+ "criteres": [
+  "sociaux",
+  "environnementaux"
+ ],
+ "marche_public_simplifie": null,
+ "marche_public_simplifie_label": null,
+ "etat": "INITIAL",
+ "descripteur_code": [
+  "366"
+ ],
+ "dc": [
+  "366"
+ ],
+ "descripteur_libelle": [
+  "Voirie et réseaux divers"
+ ],
+ "type_marche": [
+  "TRAVAUX"
+ ],
+ "type_marche_facette": [
+  "Travaux"
+ ],
+ "type_avis": [
+  "5",
+  "1"
+ ],
+ "annonce_lie": null,
+ "annonces_anterieures": null,
+ "source_schema": "3.2.5",
+ "donnees": "{\"FNSimple\": {\"organisme\": {\"nomOfficiel\": \"DRIEA IF\", \"typeIdentificationNational\": {\"siret\": \"\"}, \"codeIdentificationNational\": \"13002932500011\", \"ville\": \"PARIS\", \"cp\": \"75015\", \"grpCommandes\": {\"non\": \"\"}}, \"initial\": {\"communication\": {\"urlDocConsul\": \"https://www.marches-publics.gouv.fr/entreprise/consultation/3100292?orgAcronyme=d4t\", \"identifiantInterne\": \"DRIEAT-DIRIF-STT-MAPA-26-090\", \"docSecurite\": {\"oui\": \"\"}, \"urlSecurite\": {\"non\": \"\"}, \"nomContact\": \"DCPPA\", \"adresseMailContact\": \"[e-mail masqué]\"}, \"procedure\": {\"procedureAdapteeO\": \"\", \"capaciteTech\": \"Les conditions de participation sont définies dans le Règlement de la consultation\", \"techAchat\": {\"autres\": \"\"}, \"dateReceptionOffres\": \"2026-11-30T12:00:00\", \"presOffres\": {\"interdite\": \"\"}, \"nbCandidatReduit\": {\"non\": \"\"}, \"attributionSansNegociation\": {\"oui\": {\"@ns2:type\": \"ns4:boolean\", \"#text\": \"true\"}}, \"variantes\": {\"non\": {\"@ns2:type\": \"ns4:boolean\", \"#text\": \"true\"}}}, \"natureMarche\": {\"intitule\": \"Travaux de remplacement des accélérateurs du tunnel de Belle-Rive\", \"codeCPV\": {\"objetPrincipal\": {\"classPrincipale\": \"45331210\"}}, \"natureMarche\": {\"travaux\": \"\"}, \"description\": \"Dans le cadre de la modernisation des équipements des tunnels du réseau routier national non concédé d’Île-de-France, la Direction des Routes d’Île-de-France (DIRIF) engage le remplacement des accélérateurs du tunnel de Belle-Rive, situé dans le département des Hauts-de-Seine, sur l’A86 au niveau de la commune de Rueil-Malmaison. L’opération concerne les accélérateurs existants et les équipements associés nécessaires à leur remplacement. Les travaux visent à rétablir les performances attendues des installations de ventilation et à assurer leur exploitation et leur maintenance dans les conditions définies au CCTP.\", \"lieuExecution\": \"Les travaux sont localisés sur l’autoroute A86, dans le tunnel de Belle-Rive et à ses abords.L’ouvrage se situe sur le territoire de la commune de Rueil-Malmaison, dans le département des Hauts-de-Seine\", \"valeurEstimee\": {\"@devise\": \"EUR\", \"fourchette\": {\"valeurBasse\": \"1\", \"valeurHaute\": \"5404000\"}}, \"tranches\": {\"non\": {\"@ns2:type\": \"ns4:boolean\", \"#text\": \"true\"}}, \"reservationMarche\": {\"non\": \"\"}, \"lotsMarche\": {\"non\": {\"@ns2:type\": \"ns4:boolean\", \"#text\": \"true\"}}}, \"informComplementaire\": {\"non\": \"\"}}}}",
+ "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-108904"
+}

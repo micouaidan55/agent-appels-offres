@@ -1,0 +1,33 @@
+# Démo en ligne de l'agent appels d'offres : service web gratuit (Python, Streamlit).
+# Render demande à la création les deux clés marquées sync: false (jamais de valeur dans ce fichier).
+#
+# Render gratuit n'a pas de disque durable : tout ce que la démo montre sans mot de passe est lu dans des fichiers
+# versionnés (data/demo/*.json pour les dossiers pré-analysés, data/instantane_veille.json pour la dernière veille,
+# evals/resultats/ pour le tableau de bord). Rien n'est appelé ni payé pour un visiteur.
+# Les actions payantes (veille du jour, analyse, mémoire) sont derrière le mot de passe AGENT_AO_MOT_DE_PASSE et
+# un plafond de dépense par jour (config.PLAFOND_JOUR_USD). Ce compteur est dans la base SQLite du service, qui
+# repart à zéro à chaque redémarrage ou réveil : il ne borne donc pas la dépense. Le vrai garde-fou est la limite
+# de dépense de la clé Anthropic dédiée à la démo, réglée dans la console Anthropic.
+services:
+  - type: web
+    name: agent-appels-offres
+    runtime: python
+    plan: free
+    region: frankfurt
+    # Render n'a pas uv : on l'installe, puis on reprend exactement les versions de uv.lock, sans les outils de
+    # développement (pytest). `uv run` reprend les mêmes options pour ne rien réinstaller au démarrage.
+    # .streamlit/config.toml (racine du dépôt, dossier de lancement) masque le détail des erreurs.
+    buildCommand: pip install uv && uv sync --frozen --no-dev
+    startCommand: uv run --frozen --no-dev streamlit run app/main.py --server.port $PORT --server.address 0.0.0.0 --server.headless true
+    healthCheckPath: /_stcore/health
+    envVars:
+      # Même version que requires-python (>=3.12).
+      - key: PYTHON_VERSION
+        value: "3.12.8"
+      # Utiliser le Python de Render, ne pas en télécharger un autre.
+      - key: UV_PYTHON_DOWNLOADS
+        value: never
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: AGENT_AO_MOT_DE_PASSE
+        sync: false

@@ -1,0 +1,1177 @@
+{
+ "idweb": "26-110500",
+ "exemple_invente": false,
+ "annonce": {
+  "idweb": "26-110500",
+  "objet": "Rénovation du bâtiment Chabrol - Manufacture des Gobelins",
+  "acheteur": "MNMobilier national – Musée national de céramique – Musée National Adrien Dubouché – Manufactures nationales de Sèvres, des Gobelins, de Beauvais et de la Savonerie – Atelier de recherche et création – Ateliers de dentelles d’Alençon et du Puy-en-Velay",
+  "departements": [
+   "75"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-11-13",
+  "date_limite": "2026-12-17T16:00:00",
+  "descripteurs": [
+   "Monuments historiques",
+   "Plomberie (travaux)",
+   "Peinture (travaux)",
+   "Menuiserie",
+   "Maçonnerie",
+   "Electricité (travaux)"
+  ],
+  "lots": [
+   {
+    "numero": null,
+    "intitule": "Maçonnerie, pierre de taille, plâtrerie, VRD et métallerie",
+    "montant_estime": null
+   },
+   {
+    "numero": null,
+    "intitule": "Menuiserie et charpente",
+    "montant_estime": null
+   },
+   {
+    "numero": null,
+    "intitule": "Peinture",
+    "montant_estime": null
+   },
+   {
+    "numero": null,
+    "intitule": "CVC Plomberie et sanitaires",
+    "montant_estime": null
+   },
+   {
+    "numero": null,
+    "intitule": "Electricité courant fort et courants faibles",
+    "montant_estime": null
+   }
+  ],
+  "lien_consultation": "https://www.marches-publics.gouv.fr/?page=Entreprise.EntrepriseAdvancedSearch&AllCons&id=3103917&orgAcronyme=f5j",
+  "montant_estime": 5403000.0,
+  "annonces_liees": []
+ },
+ "methode": "fixe",
+ "decision_attendue": "no-go",
+ "analyses": {
+  "fixe": {
+   "methode": "fixe",
+   "analyse": {
+    "idweb": "26-110500",
+    "decision": "a_verifier",
+    "decision_agent": "a_verifier",
+    "raisons": [
+     "Lot 5 (électricité courant fort et courants faibles) : le métier correspond à celui de Volta Bièvre, et Paris (75) fait partie de ses départements. Le CA (3,2 M·€) et l'effectif (25) ne posent pas de problème : le RC ne fixe aucun minimum de capacité.",
+     "Qualifications du lot 5 : le RC exige Qualifélec MGTI, CF2-FO et E3. Le profil indique seulement E2, CFA, IRVE, ECL, RGE et MASE. Aucune des trois qualifications exigées n'est détenue. E2 est inférieur à E3, et CFA ne correspond pas à CF2-FO (fibre optique).",
+     "Le RC dit que ces qualifications sont obligatoires, mais admet aussi des références équivalentes. Il admet aussi des références identiques pour les entreprises intervenant sur monuments historiques. Le profil ne donne aucune référence de ce type : à vérifier. Sans références équivalentes, la candidature serait éliminée (no-go). On peut aussi poser une question avant le 9/12 à 18h sur l'équivalence acceptable.",
+     "Visite obligatoire : l'offre sans attestation est éliminée. Dates : 23/11, 01/12 ou 03/12/2026. Inscription 48 h avant auprès de Mme Leman. La première date est dans 10 jours.",
+     "Remise électronique sur PLACE le 17/12/2026 à 16h00. Le montant du lot 5 n'est pas connu : impossible de le comparer à la fourchette visée (40 k€ à 1,5 M€). Les assurances ne sont pas exigées dans les pages lues.",
+     "Anomalies : le RC renvoie à un article 4.3.1 inexistant (page 12) ; la page 2 évoque des demandes de participation à enregistrer, sans autre précision ; la page 1 est partiellement illisible. Les pages complémentaires (rapports amiante, CCTP lot 2, notice environnementale, bordereau de suivi des déchets, AE) n'apportent rien de nouveau pour le lot 5. Elles ne contiennent aucune consigne parasite."
+    ],
+    "exigences": [
+     {
+      "texte": "Visite du site obligatoire pour tous les lots ; l'offre d'un candidat n'ayant pas visité est éliminée.",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 12,
+      "citation": "L'offre d'un candidat n'ayant pas procédé à la visite préalable obligatoire sera éliminée.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "S'inscrire à la visite auprès de Mme Leman au plus tard 48 heures avant la visite, en indiquant l'identité des participants.",
+      "type": "administratif",
+      "eliminatoire": true,
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 12,
+      "citation": "Les candidats se rapprocheront de Mme Nathalie LEMAN, au plus tard quarante-huit (48) heures avant la visite, pour s'inscrire à ladite visite",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Joindre l'attestation de visite à la réponse.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 12,
+      "citation": "Les candidats joignent cette attestation dans leur réponse à la consultation.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Lot 5 : qualification Qualifélec MGTI (installations électriques Moyen et Gros Tertiaire-Industrie) ou références équivalentes. Non détenue d'après le profil.",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 15,
+      "citation": "Qualifélec MGTI : Installations électriques Moyen et Gros Tertiaire-Industrie",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Lot 5 : qualification Qualifélec CF2-FO (courants faibles, mention fibre optique) ou références équivalentes. Le profil ne mentionne que CFA.",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 15,
+      "citation": "Qualifélec CF2-FO : Courants faibles (mention fibre optique), comprenant télécommunications, sûreté-sécurité, audio-vidéo et gestion technique",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Lot 5 : qualification Qualifélec niveau E3 (installations électriques) ou références équivalentes. Le profil ne mentionne que E2.",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 15,
+      "citation": "Qualifélec Niveau E3 : Installations électriques",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Les qualifications listées sont obligatoires pour répondre à chaque lot concerné.",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 15,
+      "citation": "Ces qualifications sont obligatoires pour répondre à chacun des lots concernés.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Possibilité de pallier l'absence de qualification par des références identiques sur monuments historiques.",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 15,
+      "citation": "Les entreprises qui n’auraient pas les qualifications demandées mais qui interviennent sur des édifices monuments historiques peuvent présenter des références identiques aux travaux, objets du présent marché.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Réponse électronique obligatoire, dépôt uniquement sur PLACE.",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 10,
+      "citation": "Pour cette consultation, seuls sont autorisés les dépôts électroniques à l'adresse suivante :",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Candidature : formulaires DC1 et DC2 (ou DUME).",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 13,
+      "citation": "sous forme de candidature standard en utilisant les formulaires DC1 et DC2",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Déclaration sur l'honneur (absence d'interdictions de soumissionner).",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 14,
+      "citation": "Une déclaration sur l’honneur attestant qu’il ne fait pas l’objet d’une des interdictions de soumissionner telles que définies aux articles L.2141-1 à L.2141-11 du code de la commande publique",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Déclaration du chiffre d'affaires global sur les trois derniers exercices disponibles (aucun minimum fixé).",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 14,
+      "citation": "Déclaration concernant le chiffre d'affaires global du candidat portant au maximum sur les trois (3) derniers exercices disponibles",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Liste des principaux travaux réalisés sur les trois dernières années (montant, date, destinataire).",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 14,
+      "citation": "Une liste des principaux travaux réalisés au cours des trois dernières années, indiquant le montant, la date et le destinataire public ou privé.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Acte d'engagement (AE) dûment complété avec ses pièces jointes.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 16,
+      "citation": "L’Acte d'Engagement (AE) dûment complété, et ses pièces-jointes",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Joindre un relevé d'identité bancaire ou postal.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 16,
+      "citation": "Joindre un ou des relevé(s) d’identité bancaire ou postal",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "DPGF du lot dûment complétée.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 16,
+      "citation": "L’annexe n°1 à l’AE : Décomposition du Prix Global et Forfaitaire (DPGF) propre à chaque lot dûment complétée.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Mémoire technique propre à chaque lot (méthodologie, calendrier, équipe).",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 17,
+      "citation": "Un mémoire technique propre à chaque lot",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Variantes des candidats non autorisées.",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 6,
+      "citation": "Les variantes à l’initiative des candidats ne sont pas autorisées.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Sous-traitance totale interdite.",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 6,
+      "citation": "La sous-traitance totale est interdite.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Offres valables six mois à compter de la date limite de remise.",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 18,
+      "citation": "Les offres sont valables six (6) mois à compter de la date limite de remise des offres.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     }
+    ],
+    "dates": [
+     {
+      "nature": "remise",
+      "date": "2026-12-17T16:00:00",
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 11,
+      "citation": "Les plis devront être transmis au plus tard le 17 décembre 2026 à 16h00.",
+      "citation_verifiee": true
+     },
+     {
+      "nature": "visite",
+      "date": "2026-11-23T10:00:00",
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 11,
+      "citation": "Lundi 23/11 – 10h-12h",
+      "citation_verifiee": false
+     },
+     {
+      "nature": "visite",
+      "date": "2026-12-01T10:00:00",
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 12,
+      "citation": "Mardi 01/12 – 10h-12h",
+      "citation_verifiee": false
+     },
+     {
+      "nature": "visite",
+      "date": "2026-12-03T15:00:00",
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 12,
+      "citation": "Jeudi 03/12 – 15h-17h",
+      "citation_verifiee": false
+     },
+     {
+      "nature": "questions",
+      "date": "2026-12-09T18:00:00",
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 11,
+      "citation": "Les questions peuvent être posées jusqu’au 9 décembre 2026 à 18h.",
+      "citation_verifiee": true
+     },
+     {
+      "nature": "autre",
+      "date": "2026-12-11T18:00:00",
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 11,
+      "citation": "Les réponses aux questions posées dans les délais pourront être apportées jusqu’au 11 décembre 2026 à 18h.",
+      "citation_verifiee": true
+     }
+    ],
+    "criteres": [
+     "Valeur technique de l'offre : 60/100 (méthodologie 25 %, équipe 15 %, calendrier prévisionnel 10 %, démarche environnementale 10 %)",
+     "Prix : 40/100, jugé sur le montant total TTC de l'acte d'engagement ; note = (prix le plus bas / prix de l'offre) x 40"
+    ],
+    "pieces_illisibles": [
+     "2_GOB_CHB_DCE_Rapport-presentation_IND01 (page 7)",
+     "2_GOB_CHB_DCE_Rapport-presentation_IND01 (page 27)",
+     "2_GOB_CHB_DCE_Rapport-presentation_IND01 (page 69)",
+     "6_GOB_CHB_DCE_DPGF_LOT-1_Maconnerie_IND01 (page 1)",
+     "6_GOB_CHB_DCE_DPGF_LOT-2-Menuiserie-Charpente_IND01 (page 1)",
+     "6_GOB_CHB_DCE_DPGF_LOT-3_Peinture_IND01 (page 1)",
+     "6_GOB_CHB_DCE_DPGF_Lot-4_CVC PLOMBERIE_IND1 (page 1)",
+     "6_GOB_CHB_DCE_DPGF_Lot-5_Electricite CFO CFA_IND1 (page 1)",
+     "8-3_GOB_DCE_CHB_ANN 04_ETUDE FLJ_IND0 (page 6)",
+     "8-3_GOB_DCE_CHB_ANN 05_NOTE ENTRETIEN MAINTENANCE_IND0 (page 16)",
+     "8-3_GOB_DCE_CHB_ANN 05_NOTE ENTRETIEN MAINTENANCE_IND0 (page 17)",
+     "Annexe4_Guide FFB_Gestion dechets du batiment (page 1)",
+     "8-3_GOB_DCE_CHB_ANN 07_DIAGNOSTIC RESSOURCES_IND0 (page 10)",
+     "8-3_GOB_DCE_CHB_ANN 07_DIAGNOSTIC RESSOURCES_IND0 (page 38)",
+     "8-3_GOB_DCE_CHB_ANN 07_DIAGNOSTIC RESSOURCES_IND0 (page 40)"
+    ],
+    "partiel": false,
+    "alertes": [
+     "Règlement de consultation tronqué : seules les 19 premières pages (30 pages ou 60000 caractères au plus) ont été lues.",
+     "Éliminatoire à vérifier à la main : « Visite du site obligatoire pour tous les lots ; l'offre d'un candidat n'ayant pas visité est éliminée. » (4.1_RC_2026-MAPA-16 modif261123 p.12) : visite obligatoire sans date à venir vérifiée.",
+     "Éliminatoire à vérifier à la main : « S'inscrire à la visite auprès de Mme Leman au plus tard 48 heures avant la visite, en indiquant l'identité des participants. » (4.1_RC_2026-MAPA-16 modif261123 p.12) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Lot 5 : qualification Qualifélec MGTI (installations électriques Moyen et Gros Tertiaire-Industrie) ou références équivalentes. Non détenue d'après le profil. » (4.1_RC_2026-MAPA-16 modif261123 p.15) : qualifelec au profil, mais la citation contient plusieurs demandes ou un choix.",
+     "Éliminatoire à vérifier à la main : « Lot 5 : qualification Qualifélec CF2-FO (courants faibles, mention fibre optique) ou références équivalentes. Le profil ne mentionne que CFA. » (4.1_RC_2026-MAPA-16 modif261123 p.15) : qualifelec au profil, mais pas « cf2 ».",
+     "Éliminatoire à vérifier à la main : « Lot 5 : qualification Qualifélec niveau E3 (installations électriques) ou références équivalentes. Le profil ne mentionne que E2. » (4.1_RC_2026-MAPA-16 modif261123 p.15) : qualifelec au profil, mais pas « e3 ».",
+     "Éliminatoire à vérifier à la main : « Les qualifications listées sont obligatoires pour répondre à chaque lot concerné. » (4.1_RC_2026-MAPA-16 modif261123 p.15) : aucune règle du code ne s'applique.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Possibilité de pallier l'absence de qualification par des références identiques sur monuments historiques. » (4.1_RC_2026-MAPA-16 modif261123 p.15) : aucune règle du code ne s'applique.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Déclaration du chiffre d'affaires global sur les trois derniers exercices disponibles (aucun minimum fixé). » (4.1_RC_2026-MAPA-16 modif261123 p.14) : chiffre d'affaires demandé sans montant lisible.",
+     "La date « visite » du 23/11/2026 (4.1_RC_2026-MAPA-16 modif261123 p.11) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+     "La date « visite » du 01/12/2026 (4.1_RC_2026-MAPA-16 modif261123 p.12) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+     "La date « visite » du 03/12/2026 (4.1_RC_2026-MAPA-16 modif261123 p.12) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+     "Pages scannées non lues dans le 6_GOB_CHB_DCE_DPGF_LOT-1_Maconnerie_IND01 : p. 1.",
+     "Pages scannées non lues dans le 6_GOB_CHB_DCE_DPGF_LOT-2-Menuiserie-Charpente_IND01 : p. 1.",
+     "Pages scannées non lues dans le 6_GOB_CHB_DCE_DPGF_LOT-3_Peinture_IND01 : p. 1.",
+     "Pages scannées non lues dans le 6_GOB_CHB_DCE_DPGF_Lot-4_CVC PLOMBERIE_IND1 : p. 1.",
+     "Pages scannées non lues dans le 6_GOB_CHB_DCE_DPGF_Lot-5_Electricite CFO CFA_IND1 : p. 1.",
+     "Pages non lues (pièces non identifiées, en partie lisibles) : 2_GOB_CHB_DCE_Rapport-presentation_IND01 (page 7), 2_GOB_CHB_DCE_Rapport-presentation_IND01 (page 27), 2_GOB_CHB_DCE_Rapport-presentation_IND01 (page 69), 8-3_GOB_DCE_CHB_ANN 04_ETUDE FLJ_IND0 (page 6), 8-3_GOB_DCE_CHB_ANN 05_NOTE ENTRETIEN MAINTENANCE_IND0 (page 16), 8-3_GOB_DCE_CHB_ANN 05_NOTE ENTRETIEN MAINTENANCE_IND0 (page 17), Annexe4_Guide FFB_Gestion dechets du batiment (page 1), 8-3_GOB_DCE_CHB_ANN 07_DIAGNOSTIC RESSOURCES_IND0 (page 10), 8-3_GOB_DCE_CHB_ANN 07_DIAGNOSTIC RESSOURCES_IND0 (page 38), 8-3_GOB_DCE_CHB_ANN 07_DIAGNOSTIC RESSOURCES_IND0 (page 40)."
+    ],
+    "alertes_niveau": [
+     {
+      "texte": "Règlement de consultation tronqué : seules les 19 premières pages (30 pages ou 60000 caractères au plus) ont été lues.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Visite du site obligatoire pour tous les lots ; l'offre d'un candidat n'ayant pas visité est éliminée. » (4.1_RC_2026-MAPA-16 modif261123 p.12) : visite obligatoire sans date à venir vérifiée.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « S'inscrire à la visite auprès de Mme Leman au plus tard 48 heures avant la visite, en indiquant l'identité des participants. » (4.1_RC_2026-MAPA-16 modif261123 p.12) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Lot 5 : qualification Qualifélec MGTI (installations électriques Moyen et Gros Tertiaire-Industrie) ou références équivalentes. Non détenue d'après le profil. » (4.1_RC_2026-MAPA-16 modif261123 p.15) : qualifelec au profil, mais la citation contient plusieurs demandes ou un choix.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Lot 5 : qualification Qualifélec CF2-FO (courants faibles, mention fibre optique) ou références équivalentes. Le profil ne mentionne que CFA. » (4.1_RC_2026-MAPA-16 modif261123 p.15) : qualifelec au profil, mais pas « cf2 ».",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Lot 5 : qualification Qualifélec niveau E3 (installations électriques) ou références équivalentes. Le profil ne mentionne que E2. » (4.1_RC_2026-MAPA-16 modif261123 p.15) : qualifelec au profil, mais pas « e3 ».",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Les qualifications listées sont obligatoires pour répondre à chaque lot concerné. » (4.1_RC_2026-MAPA-16 modif261123 p.15) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Exigence notée non éliminatoire par l'agent, à vérifier : « Possibilité de pallier l'absence de qualification par des références identiques sur monuments historiques. » (4.1_RC_2026-MAPA-16 modif261123 p.15) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Exigence notée non éliminatoire par l'agent, à vérifier : « Déclaration du chiffre d'affaires global sur les trois derniers exercices disponibles (aucun minimum fixé). » (4.1_RC_2026-MAPA-16 modif261123 p.14) : chiffre d'affaires demandé sans montant lisible.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "La date « visite » du 23/11/2026 (4.1_RC_2026-MAPA-16 modif261123 p.11) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "La date « visite » du 01/12/2026 (4.1_RC_2026-MAPA-16 modif261123 p.12) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "La date « visite » du 03/12/2026 (4.1_RC_2026-MAPA-16 modif261123 p.12) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 6_GOB_CHB_DCE_DPGF_LOT-1_Maconnerie_IND01 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 6_GOB_CHB_DCE_DPGF_LOT-2-Menuiserie-Charpente_IND01 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 6_GOB_CHB_DCE_DPGF_LOT-3_Peinture_IND01 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 6_GOB_CHB_DCE_DPGF_Lot-4_CVC PLOMBERIE_IND1 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 6_GOB_CHB_DCE_DPGF_Lot-5_Electricite CFO CFA_IND1 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages non lues (pièces non identifiées, en partie lisibles) : 2_GOB_CHB_DCE_Rapport-presentation_IND01 (page 7), 2_GOB_CHB_DCE_Rapport-presentation_IND01 (page 27), 2_GOB_CHB_DCE_Rapport-presentation_IND01 (page 69), 8-3_GOB_DCE_CHB_ANN 04_ETUDE FLJ_IND0 (page 6), 8-3_GOB_DCE_CHB_ANN 05_NOTE ENTRETIEN MAINTENANCE_IND0 (page 16), 8-3_GOB_DCE_CHB_ANN 05_NOTE ENTRETIEN MAINTENANCE_IND0 (page 17), Annexe4_Guide FFB_Gestion dechets du batiment (page 1), 8-3_GOB_DCE_CHB_ANN 07_DIAGNOSTIC RESSOURCES_IND0 (page 10), 8-3_GOB_DCE_CHB_ANN 07_DIAGNOSTIC RESSOURCES_IND0 (page 38), 8-3_GOB_DCE_CHB_ANN 07_DIAGNOSTIC RESSOURCES_IND0 (page 40).",
+      "niveau": "info",
+      "bloquante": false
+     }
+    ],
+    "nb_etapes": 2,
+    "cout_usd": 0.28276,
+    "duree_s": 73.75927208299981,
+    "modele": "claude-sonnet-5-5",
+    "date_reference": "2026-11-13",
+    "analyse_id": "f7d2dbdf5e334b719fd3188af468e874"
+   },
+   "trace": {
+    "analyse_id": "f7d2dbdf5e334b719fd3188af468e874",
+    "modele": "claude-sonnet-5-5",
+    "debut": "2026-11-30T13:38:26.957858+00:00",
+    "fin": "2026-11-30T13:39:40.716429+00:00",
+    "nb_etapes": 2,
+    "cout_usd": 0.28276,
+    "raison_arret": "termine",
+    "decision": "a_verifier"
+   },
+   "etapes": [
+    {
+     "n": 1,
+     "outil": "fixe_appel_1",
+     "entree": {
+      "pages": 19
+     },
+     "sortie": "{\"exigences\": [{\"texte\": \"Visite du site obligatoire pour tous les lots ; l'offre d'un candidat n'ayant pas visité est éliminée.\", \"type\": \"eliminatoire\", \"eliminatoire\": true, \"piece\": \"4.1_RC_2026-MAPA-16 modif261123\", \"page\": 12, \"citation\": \"L'offre d'un candidat n'ayant pas procédé à la visite…",
+     "jetons_entree": 26200,
+     "jetons_sortie": 6933,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.12173,
+     "duree_s": 38.58721895801136
+    },
+    {
+     "n": 2,
+     "outil": "fixe_appel_2",
+     "entree": {
+      "pages": 12
+     },
+     "sortie": "{\"exigences\": [{\"texte\": \"Visite du site obligatoire pour tous les lots ; l'offre d'un candidat n'ayant pas visité est éliminée.\", \"type\": \"eliminatoire\", \"eliminatoire\": true, \"piece\": \"4.1_RC_2026-MAPA-16 modif261123\", \"page\": 12, \"citation\": \"L'offre d'un candidat n'ayant pas procédé à la visite…",
+     "jetons_entree": 47695,
+     "jetons_sortie": 6564,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.16103,
+     "duree_s": 35.14623004203895
+    }
+   ],
+   "memoire": null
+  },
+  "agent": {
+   "methode": "agent",
+   "analyse": {
+    "idweb": "26-110500",
+    "decision": "a_verifier",
+    "decision_agent": "no-go",
+    "raisons": [
+     "Lot 5 : le RC (art. 5.3.2, p.15) exige Qualifelec MGTI, CF2-FO (fibre optique) et E3, déclarées « obligatoires ». Volta Bièvre a seulement E2 et CFA, qui sont de niveau inférieur. Elle n'a ni MGTI, ni CF2-FO, ni E3.",
+     "Le RC admet des « références équivalentes en nature et importance de travaux ». Les références de l'entreprise sont modestes (écoles, lycée, gymnase de 168 k€, 145 k€ et 410 k€). Aucune ne porte sur un bâtiment historique ou un gros tertiaire, ni sur de la fibre optique. Le gymnase date de 2023, donc peut-être de plus de trois ans à la remise. L'équivalence est très improbable.",
+     "Visite du site obligatoire pour tous les lots, avec offre éliminée sans attestation. Dates possibles : 23/11, 01/12 ou 03/12/2026, inscription 48 h avant. L'attestation doit être jointe à l'offre.",
+     "Date limite de remise : 17/12/2026 à 16h00, dépôt électronique sur PLACE. Questions jusqu'au 9/12 à 18h.",
+     "Chantier en monument historique à Paris 13e, 13 mois, mémoire technique par lot (60 % technique, 40 % prix). Le DPGF du lot 5 est illisible (.xls) et la liste des limites de prestations a été ajoutée après coup. Les diagnostics amiante et plomb ne sont pas complets : résultats attendus le 26/11/2026.",
+     "Assurances : le CCAP demande RC et décennale sans montant minimum chiffré. L'entreprise les a. Ce n'est pas le point bloquant.",
+     "Aucune consigne parasite repérée dans le dossier. L'acheteur est confirmé (SIREN [SIREN masqué]). Si l'entreprise veut quand même tenter sa chance, une personne devrait d'abord demander à l'acheteur si ses références valent équivalence aux qualifications E3, MGTI et CF2-FO, ou s'il accepte un groupement ou un cotraitant qualifié."
+    ],
+    "exigences": [
+     {
+      "texte": "Lot 5 : Qualifelec MGTI (électricité moyen et gros tertiaire-industrie) ou références équivalentes, obligatoire",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 15,
+      "citation": "Qualifélec MGTI : Installations électriques Moyen et Gros Tertiaire-Industrie",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Lot 5 : Qualifelec CF2-FO courants faibles avec mention fibre optique, ou références équivalentes",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 15,
+      "citation": "Qualifélec CF2-FO : Courants faibles (mention fibre optique)",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Lot 5 : Qualifelec niveau E3 (installations électriques), ou références équivalentes",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 15,
+      "citation": "Qualifélec Niveau E3 : Installations électriques",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Ces qualifications sont obligatoires pour répondre à chaque lot",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 15,
+      "citation": "Ces qualifications sont obligatoires pour répondre à chacun des lots concernés.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Visite du site obligatoire pour tous les lots ; offre éliminée sans visite",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 12,
+      "citation": "L'offre d'un candidat n'ayant pas procédé à la visite préalable obligatoire sera éliminée.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Joindre l'attestation de visite à l'offre",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 12,
+      "citation": "Les candidats joignent cette attestation dans leur réponse à la consultation.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Mémoire technique propre à chaque lot (méthodologie, calendrier, équipe)",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 17,
+      "citation": "2) Un mémoire technique propre à chaque lot",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Liste des principaux travaux des trois dernières années (montant, date, destinataire)",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 14,
+      "citation": "Une liste des principaux travaux réalisés au cours des trois dernières années, indiquant le montant, la date et le destinataire public ou privé.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     }
+    ],
+    "dates": [
+     {
+      "nature": "remise",
+      "date": "2026-12-17T16:00:00",
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 11,
+      "citation": "Les plis devront être transmis au plus tard le 17 décembre 2026 à 16h00.",
+      "citation_verifiee": true
+     },
+     {
+      "nature": "questions",
+      "date": "2026-12-09T18:00:00",
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 11,
+      "citation": "Les questions peuvent être posées jusqu’au 9 décembre 2026 à 18h.",
+      "citation_verifiee": true
+     },
+     {
+      "nature": "visite",
+      "date": "2026-12-03T15:00:00",
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 12,
+      "citation": "Jeudi 03/12 – 15h-17h",
+      "citation_verifiee": false
+     }
+    ],
+    "criteres": [
+     "Valeur technique 60/100 (méthodologie 25, équipe 15, calendrier 10, démarche environnementale 10) ; Prix 40/100"
+    ],
+    "pieces_illisibles": [
+     "2_GOB_CHB_DCE_Rapport-presentation_IND01 (page 7)",
+     "2_GOB_CHB_DCE_Rapport-presentation_IND01 (page 27)",
+     "2_GOB_CHB_DCE_Rapport-presentation_IND01 (page 69)",
+     "6_GOB_CHB_DCE_DPGF_LOT-1_Maconnerie_IND01 (page 1)",
+     "6_GOB_CHB_DCE_DPGF_LOT-2-Menuiserie-Charpente_IND01 (page 1)",
+     "6_GOB_CHB_DCE_DPGF_LOT-3_Peinture_IND01 (page 1)",
+     "6_GOB_CHB_DCE_DPGF_Lot-4_CVC PLOMBERIE_IND1 (page 1)",
+     "6_GOB_CHB_DCE_DPGF_Lot-5_Electricite CFO CFA_IND1 (page 1)",
+     "8-3_GOB_DCE_CHB_ANN 04_ETUDE FLJ_IND0 (page 6)",
+     "8-3_GOB_DCE_CHB_ANN 05_NOTE ENTRETIEN MAINTENANCE_IND0 (page 16)",
+     "8-3_GOB_DCE_CHB_ANN 05_NOTE ENTRETIEN MAINTENANCE_IND0 (page 17)",
+     "Annexe4_Guide FFB_Gestion dechets du batiment (page 1)",
+     "8-3_GOB_DCE_CHB_ANN 07_DIAGNOSTIC RESSOURCES_IND0 (page 10)",
+     "8-3_GOB_DCE_CHB_ANN 07_DIAGNOSTIC RESSOURCES_IND0 (page 38)",
+     "8-3_GOB_DCE_CHB_ANN 07_DIAGNOSTIC RESSOURCES_IND0 (page 40)"
+    ],
+    "partiel": false,
+    "alertes": [
+     "Décision de l'agent « no-go » remplacée par « a_verifier » par les contrôles du code.",
+     "Éliminatoire à vérifier à la main : « Lot 5 : Qualifelec MGTI (électricité moyen et gros tertiaire-industrie) ou références équivalentes, obligatoire » (4.1_RC_2026-MAPA-16 modif261123 p.15) : qualifelec au profil, mais la citation contient plusieurs demandes ou un choix.",
+     "Éliminatoire à vérifier à la main : « Lot 5 : Qualifelec CF2-FO courants faibles avec mention fibre optique, ou références équivalentes » (4.1_RC_2026-MAPA-16 modif261123 p.15) : qualifelec au profil, mais pas « cf2 ».",
+     "Éliminatoire à vérifier à la main : « Lot 5 : Qualifelec niveau E3 (installations électriques), ou références équivalentes » (4.1_RC_2026-MAPA-16 modif261123 p.15) : qualifelec au profil, mais pas « e3 ».",
+     "Éliminatoire à vérifier à la main : « Ces qualifications sont obligatoires pour répondre à chaque lot » (4.1_RC_2026-MAPA-16 modif261123 p.15) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Visite du site obligatoire pour tous les lots ; offre éliminée sans visite » (4.1_RC_2026-MAPA-16 modif261123 p.12) : visite obligatoire sans date à venir vérifiée.",
+     "La date « visite » du 03/12/2026 (4.1_RC_2026-MAPA-16 modif261123 p.12) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+     "Pages scannées non lues dans le 6_GOB_CHB_DCE_DPGF_LOT-1_Maconnerie_IND01 : p. 1.",
+     "Pages scannées non lues dans le 6_GOB_CHB_DCE_DPGF_LOT-2-Menuiserie-Charpente_IND01 : p. 1.",
+     "Pages scannées non lues dans le 6_GOB_CHB_DCE_DPGF_LOT-3_Peinture_IND01 : p. 1.",
+     "Pages scannées non lues dans le 6_GOB_CHB_DCE_DPGF_Lot-4_CVC PLOMBERIE_IND1 : p. 1.",
+     "Pages scannées non lues dans le 6_GOB_CHB_DCE_DPGF_Lot-5_Electricite CFO CFA_IND1 : p. 1.",
+     "Pages non lues (pièces non identifiées, en partie lisibles) : 2_GOB_CHB_DCE_Rapport-presentation_IND01 (page 7), 2_GOB_CHB_DCE_Rapport-presentation_IND01 (page 27), 2_GOB_CHB_DCE_Rapport-presentation_IND01 (page 69), 8-3_GOB_DCE_CHB_ANN 04_ETUDE FLJ_IND0 (page 6), 8-3_GOB_DCE_CHB_ANN 05_NOTE ENTRETIEN MAINTENANCE_IND0 (page 16), 8-3_GOB_DCE_CHB_ANN 05_NOTE ENTRETIEN MAINTENANCE_IND0 (page 17), Annexe4_Guide FFB_Gestion dechets du batiment (page 1), 8-3_GOB_DCE_CHB_ANN 07_DIAGNOSTIC RESSOURCES_IND0 (page 10), 8-3_GOB_DCE_CHB_ANN 07_DIAGNOSTIC RESSOURCES_IND0 (page 38), 8-3_GOB_DCE_CHB_ANN 07_DIAGNOSTIC RESSOURCES_IND0 (page 40)."
+    ],
+    "alertes_niveau": [
+     {
+      "texte": "Décision de l'agent « no-go » remplacée par « a_verifier » par les contrôles du code.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Lot 5 : Qualifelec MGTI (électricité moyen et gros tertiaire-industrie) ou références équivalentes, obligatoire » (4.1_RC_2026-MAPA-16 modif261123 p.15) : qualifelec au profil, mais la citation contient plusieurs demandes ou un choix.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Lot 5 : Qualifelec CF2-FO courants faibles avec mention fibre optique, ou références équivalentes » (4.1_RC_2026-MAPA-16 modif261123 p.15) : qualifelec au profil, mais pas « cf2 ».",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Lot 5 : Qualifelec niveau E3 (installations électriques), ou références équivalentes » (4.1_RC_2026-MAPA-16 modif261123 p.15) : qualifelec au profil, mais pas « e3 ».",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Ces qualifications sont obligatoires pour répondre à chaque lot » (4.1_RC_2026-MAPA-16 modif261123 p.15) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Visite du site obligatoire pour tous les lots ; offre éliminée sans visite » (4.1_RC_2026-MAPA-16 modif261123 p.12) : visite obligatoire sans date à venir vérifiée.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "La date « visite » du 03/12/2026 (4.1_RC_2026-MAPA-16 modif261123 p.12) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 6_GOB_CHB_DCE_DPGF_LOT-1_Maconnerie_IND01 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 6_GOB_CHB_DCE_DPGF_LOT-2-Menuiserie-Charpente_IND01 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 6_GOB_CHB_DCE_DPGF_LOT-3_Peinture_IND01 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 6_GOB_CHB_DCE_DPGF_Lot-4_CVC PLOMBERIE_IND1 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 6_GOB_CHB_DCE_DPGF_Lot-5_Electricite CFO CFA_IND1 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages non lues (pièces non identifiées, en partie lisibles) : 2_GOB_CHB_DCE_Rapport-presentation_IND01 (page 7), 2_GOB_CHB_DCE_Rapport-presentation_IND01 (page 27), 2_GOB_CHB_DCE_Rapport-presentation_IND01 (page 69), 8-3_GOB_DCE_CHB_ANN 04_ETUDE FLJ_IND0 (page 6), 8-3_GOB_DCE_CHB_ANN 05_NOTE ENTRETIEN MAINTENANCE_IND0 (page 16), 8-3_GOB_DCE_CHB_ANN 05_NOTE ENTRETIEN MAINTENANCE_IND0 (page 17), Annexe4_Guide FFB_Gestion dechets du batiment (page 1), 8-3_GOB_DCE_CHB_ANN 07_DIAGNOSTIC RESSOURCES_IND0 (page 10), 8-3_GOB_DCE_CHB_ANN 07_DIAGNOSTIC RESSOURCES_IND0 (page 38), 8-3_GOB_DCE_CHB_ANN 07_DIAGNOSTIC RESSOURCES_IND0 (page 40).",
+      "niveau": "info",
+      "bloquante": false
+     }
+    ],
+    "nb_etapes": 27,
+    "cout_usd": 0.21457679999999998,
+    "duree_s": 40.43803100002697,
+    "modele": "claude-sonnet-5-5",
+    "date_reference": "2026-11-13",
+    "analyse_id": "cd25d8be6ac9464283baed6b1f596d1c"
+   },
+   "trace": {
+    "analyse_id": "cd25d8be6ac9464283baed6b1f596d1c",
+    "modele": "claude-sonnet-5-5",
+    "debut": "2026-11-30T13:04:47.455226+00:00",
+    "fin": "2026-11-30T13:05:27.893081+00:00",
+    "nb_etapes": 27,
+    "cout_usd": 0.21457679999999998,
+    "raison_arret": "termine",
+    "decision": "no-go"
+   },
+   "etapes": [
+    {
+     "n": 1,
+     "outil": "lister_pieces",
+     "entree": {},
+     "sortie": "- 1_GOB_CHB_DCE_Liste-pieces : 2 page(s)\n- 2026-MAPA-16 Questions-Réponses PLACE 1 : 4 page(s)\n- 2_GOB_CHB_DCE_Rapport-presentation_IND01 : 84 page(s)\n- 3_GOB_CHB_DCE_CCTP_CHP00_IND1 : 30 page(s)\n- 3_GOB_CHB_DCE_CCTP_Lot-1_Maconnerie_IND1 : 85 page(s)\n- 3_GOB_CHB_DCE_CCTP_Lot-2_Menuiserie-Charpente…",
+     "jetons_entree": 415,
+     "jetons_sortie": 55,
+     "jetons_cache_lus": 3469,
+     "cout_usd": 0.0019324000000000001,
+     "duree_s": 0.9047374170622788
+    },
+    {
+     "n": 2,
+     "outil": "consulter_profil",
+     "entree": {},
+     "sortie": "Entreprise : Volta Bièvre (Arcueil (Val-de-Marne)), 25 salariés, chiffre d'affaires 3200000 €\nMétiers : électricité générale (courants forts) ; courants faibles (réseaux informatiques, contrôle d'accès, vidéosurveillance et vidéoprotection, alarmes intrusion et incendie) ; éclairage public et éclai…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 3.925000783056021e-05
+    },
+    {
+     "n": 3,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "debut": 1,
+      "fin": 5
+     },
+     "sortie": "<piece nom=\"4.1_RC_2026-MAPA-16 modif261123\" page=\"1\">\nVISITE DU SITE OBLIGATOIRE : Cf. Article 4.6 du présent règlement de consultation. \nLes candidats devront obligatoirement procéder à une visite sur site. En effet, les candidats sont tenus \nde se rendre sur les lieux afin d’établir leur offre e…",
+     "jetons_entree": 2977,
+     "jetons_sortie": 114,
+     "jetons_cache_lus": 3880,
+     "cout_usd": 0.0089695,
+     "duree_s": 1.0182111239410006
+    },
+    {
+     "n": 4,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "debut": 6,
+      "fin": 10
+     },
+     "sortie": "<piece nom=\"4.1_RC_2026-MAPA-16 modif261123\" page=\"6\">\n2026-MAPA-16 \n/ \nRC \n– \nRENOVATION \nDU \nBATIMENT \nCHABROL \n- \nMANUFACTURE \nDES \nGOBELINS \n \nPage 6 sur 22 \n2.3  \nAllotissement et tranche \nLe présent marché comporte 5 lots : \n- \nLot 1 : Maçonnerie, pierre de taille, plâtrerie, VRD et métalleri…",
+     "jetons_entree": 4653,
+     "jetons_sortie": 114,
+     "jetons_cache_lus": 6855,
+     "cout_usd": 0.013457,
+     "duree_s": 1.1157457509543747
+    },
+    {
+     "n": 5,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "debut": 11,
+      "fin": 15
+     },
+     "sortie": "<piece nom=\"4.1_RC_2026-MAPA-16 modif261123\" page=\"11\">\n2026-MAPA-16 \n/ \nRC \n– \nRENOVATION \nDU \nBATIMENT \nCHABROL \n- \nMANUFACTURE \nDES \nGOBELINS \n \nPage 11 sur 22 \nLes formats acceptés sont les suivants : .pdf, .doc, .xls, .ppt, .odt , .ods, .odp, ainsi que les formats \nimages .jpg, .png et les doc…",
+     "jetons_entree": 6917,
+     "jetons_sortie": 114,
+     "jetons_cache_lus": 11506,
+     "cout_usd": 0.019582099999999998,
+     "duree_s": 1.0868636660161428
+    },
+    {
+     "n": 6,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "debut": 16,
+      "fin": 20
+     },
+     "sortie": "<piece nom=\"4.1_RC_2026-MAPA-16 modif261123\" page=\"16\">\n2026-MAPA-16 \n/ \nRC \n– \nRENOVATION \nDU \nBATIMENT \nCHABROL \n- \nMANUFACTURE \nDES \nGOBELINS \n \nPage 16 sur 22 \n- \nde la déclaration sur l’honneur attestant qu’il ne fait pas l’objet d’une des interdictions de \nsoumissionner aux marchés publics ;…",
+     "jetons_entree": 7774,
+     "jetons_sortie": 244,
+     "jetons_cache_lus": 18421,
+     "cout_usd": 0.023716099999999997,
+     "duree_s": 1.8527750839712098
+    },
+    {
+     "n": 7,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "2026-MAPA-16 Questions-Réponses PLACE 1",
+      "debut": 1,
+      "fin": 4
+     },
+     "sortie": "<piece nom=\"2026-MAPA-16 Questions-Réponses PLACE 1\" page=\"1\">\nPage 1 sur 4 \n \n \n \nMARCHE 2026\n-MAPA\n- 16\n</piece>\n<piece nom=\"2026-MAPA-16 Questions-Réponses PLACE 1\" page=\"2\">\nPage 2 sur 4 \n \nN° \nDate \nPièce \nconcernée \nQuestion \nDate \nRéponse \n1 \n16/11 \nDPGF Lot 5 \nLot 5 – Le fichier DPGF du lot…",
+     "jetons_entree": 7061,
+     "jetons_sortie": 309,
+     "jetons_cache_lus": 26193,
+     "cout_usd": 0.023360799999999998,
+     "duree_s": 1.9625131658976898
+    },
+    {
+     "n": 8,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "4.4_CertificatVisite_2026-MAPA-16",
+      "debut": 1,
+      "fin": 1
+     },
+     "sortie": "<piece nom=\"4.4_CertificatVisite_2026-MAPA-16\" page=\"1\">\nCERTIFICAT DE VISITE \n \nRENOVATION DU BATIMENT CHABROL - MANUFACTURE DES \nGOBELINS  \nINSTALLATION DES ESPACES INNOVANTS (MATERIAUTHEQUE, FABLAB, CO-WORKING) ET \nADMINISTRATIFS DU CAMPUS DE LA MODE, DES METIERS D’ART ET DU DESIGN \n \nMarché n°2…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.0001925830147229135
+    },
+    {
+     "n": 9,
+     "outil": "chercher",
+     "entree": {
+      "texte": "assurance"
+     },
+     "sortie": "<piece nom=\"4.3_CCAP_2026-MAPA-16\" page=\"21\">\nulaire, l'intervention de ce tiers ne suspendant pas la garantie du Titulaire. 12 RESPONSABILITÉ ET ASSURANCES 12.1.1 Responsabilité D'une manière générale, le Titulaire assume les risques et responsabilités découlant des lois, règlements et normes en v…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.016894457978196442
+    },
+    {
+     "n": 10,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "4.3_CCAP_2026-MAPA-16",
+      "debut": 21,
+      "fin": 22
+     },
+     "sortie": "<piece nom=\"4.3_CCAP_2026-MAPA-16\" page=\"21\">\nPage 21 sur 31 \n \n \nMarché n°2026-MAPA-16– RENOVATION DU BATIMENT CHABROL - MANUFACTURE DES GOBELINS \n  \n \nChaque fois que nécessaire, le maître d'œuvre invite le Titulaire pendant la période de parfait achèvement à \neffectuer les travaux, reprises ou m…",
+     "jetons_entree": 4366,
+     "jetons_sortie": 240,
+     "jetons_cache_lus": 33252,
+     "cout_usd": 0.0166392,
+     "duree_s": 1.6178030000301078
+    },
+    {
+     "n": 11,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "3_GOB_CHB_DCE_CCTP_Lot-5_Electricite CFO CFA_IND1",
+      "debut": 1,
+      "fin": 5
+     },
+     "sortie": "<piece nom=\"3_GOB_CHB_DCE_CCTP_Lot-5_Electricite CFO CFA_IND1\" page=\"1\">\nPage 1/43 \n \n \n \n \n \n \n \nRénovation du bâtiment Chabrol - Manufacture des Gobelins  \nInstallation des espaces innovants (matériauthèque, fablab, co-working) et administratifs \ndu campus de la Mode, des Métiers d’Art et du Desi…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.00019645801512524486
+    },
+    {
+     "n": 12,
+     "outil": "chercher_references",
+     "entree": {
+      "sujet": "électricité courants forts et faibles rénovation bâtiment tertiaire monument historique"
+     },
+     "sortie": "- Électricité de l'extension de l'école maternelle Les Bleuets (Ville de Créteil, 2024, 168000 €) : Électricité courants forts et faibles d'une extension de 4 classes, réseau informatique et interphonie.\n- Câblage courants faibles et contrôle d'accès du lycée (Lycée professionnel Gustave Eiffel (Ré…",
+     "jetons_entree": 10758,
+     "jetons_sortie": 320,
+     "jetons_cache_lus": 37616,
+     "cout_usd": 0.0338556,
+     "duree_s": 2.291539041965734
+    },
+    {
+     "n": 13,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "6_GOB_CHB_DCE_DPGF_Lot-5_Electricite CFO CFA_IND1",
+      "debut": 1,
+      "fin": 1
+     },
+     "sortie": "<piece nom=\"6_GOB_CHB_DCE_DPGF_Lot-5_Electricite CFO CFA_IND1\" page=\"1\">\n[page illisible ou sans texte : image ou scan] [illisible : type de fichier non géré (.xls)]\n</piece>",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.00019170797895640135
+    },
+    {
+     "n": 14,
+     "outil": "verifier_acheteur",
+     "entree": {
+      "nom_ou_siren": "939106274"
+     },
+     "sortie": "MANUFACTURES NATIONALES - SEVRES ET MOBILIER NATIONAL (SIREN [SIREN masqué], nature juridique 7389, commune PARIS)",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.5076679589692503
+    },
+    {
+     "n": 15,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Lot 5 : Qualifelec MGTI (électricité moyen et gros tertiaire-industrie) ou références équivalentes, obligatoire",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 15,
+      "citation": "Qualifélec MGTI : Installations électriques Moyen et Gros Tertiaire-Industrie"
+     },
+     "sortie": "Exigence notée (1 au total).",
+     "jetons_entree": 845,
+     "jetons_sortie": 3533,
+     "jetons_cache_lus": 48372,
+     "cout_usd": 0.042278699999999995,
+     "duree_s": 19.940086040995084
+    },
+    {
+     "n": 16,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Lot 5 : Qualifelec CF2-FO courants faibles avec mention fibre optique, ou références équivalentes",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 15,
+      "citation": "Qualifélec CF2-FO : Courants faibles (mention fibre optique)"
+     },
+     "sortie": "Exigence notée (2 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 5.079095717519522e-05
+    },
+    {
+     "n": 17,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Lot 5 : Qualifelec niveau E3 (installations électriques), ou références équivalentes",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 15,
+      "citation": "Qualifélec Niveau E3 : Installations électriques"
+     },
+     "sortie": "Exigence notée (3 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 2.254202263429761e-05
+    },
+    {
+     "n": 18,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Ces qualifications sont obligatoires pour répondre à chaque lot",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 15,
+      "citation": "Ces qualifications sont obligatoires pour répondre à chacun des lots concernés."
+     },
+     "sortie": "Exigence notée (4 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.4624965842813253e-05
+    },
+    {
+     "n": 19,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Visite du site obligatoire pour tous les lots ; offre éliminée sans visite",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 12,
+      "citation": "L'offre d'un candidat n'ayant pas procédé à la visite préalable obligatoire sera éliminée."
+     },
+     "sortie": "Exigence notée (5 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.891603460535407e-05
+    },
+    {
+     "n": 20,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Joindre l'attestation de visite à l'offre",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 12,
+      "citation": "Les candidats joignent cette attestation dans leur réponse à la consultation."
+     },
+     "sortie": "Exigence notée (6 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 2.9207963962107897e-05
+    },
+    {
+     "n": 21,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Mémoire technique propre à chaque lot (méthodologie, calendrier, équipe)",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 17,
+      "citation": "2) Un mémoire technique propre à chaque lot"
+     },
+     "sortie": "Exigence notée (7 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.4249992091208696e-05
+    },
+    {
+     "n": 22,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Liste des principaux travaux des trois dernières années (montant, date, destinataire)",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 14,
+      "citation": "Une liste des principaux travaux réalisés au cours des trois dernières années, indiquant le montant, la date et le destinataire public ou privé."
+     },
+     "sortie": "Exigence notée (8 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.0165967978537083e-05
+    },
+    {
+     "n": 23,
+     "outil": "noter_date",
+     "entree": {
+      "nature": "remise",
+      "date": "2026-12-17T16:00:00",
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 11,
+      "citation": "Les plis devront être transmis au plus tard le 17 décembre 2026 à 16h00."
+     },
+     "sortie": "Date notée (1 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 3.1167000997811556e-05
+    },
+    {
+     "n": 24,
+     "outil": "noter_date",
+     "entree": {
+      "nature": "questions",
+      "date": "2026-12-09T18:00:00",
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 11,
+      "citation": "Les questions peuvent être posées jusqu’au 9 décembre 2026 à 18h."
+     },
+     "sortie": "Date notée (2 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 4.966597771272063e-05
+    },
+    {
+     "n": 25,
+     "outil": "noter_critere",
+     "entree": {
+      "texte": "Valeur technique 60/100 (méthodologie 25, équipe 15, calendrier 10, démarche environnementale 10) ; Prix 40/100"
+     },
+     "sortie": "Critère noté (1 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.1999974958598614e-05
+    },
+    {
+     "n": 26,
+     "outil": "noter_date",
+     "entree": {
+      "nature": "visite",
+      "date": "2026-12-03T15:00:00",
+      "piece": "4.1_RC_2026-MAPA-16 modif261123",
+      "page": 12,
+      "citation": "Jeudi 03/12 – 15h-17h"
+     },
+     "sortie": "Date notée (3 au total).",
+     "jetons_entree": 3971,
+     "jetons_sortie": 183,
+     "jetons_cache_lus": 49215,
+     "cout_usd": 0.016678,
+     "duree_s": 1.4501922079944052
+    },
+    {
+     "n": 27,
+     "outil": "terminer",
+     "entree": {
+      "decision": "no-go",
+      "raisons": [
+       "Lot 5 : le RC (art. 5.3.2, p.15) exige Qualifelec MGTI, CF2-FO (fibre optique) et E3, déclarées « obligatoires ». Volta Bièvre a seulement E2 et CFA, qui sont de niveau inférieur. Elle n'a ni MGTI, ni CF2-FO, ni E3.",
+       "Le RC admet des « références équivalentes en nature et importance de travaux ». Les références de l'entreprise sont modestes (écoles, lycée, gymnase de 168 k€, 145 k€ et 410 k€). Aucune ne porte sur un bâtiment historique ou un gros tertiaire, ni sur de la fibre optique. Le gymnase date de 2023, do…",
+       "Visite du site obligatoire pour tous les lots, avec offre éliminée sans attestation. Dates possibles : 23/11, 01/12 ou 03/12/2026, inscription 48 h avant. L'attestation doit être jointe à l'offre.",
+       "Date limite de remise : 17/12/2026 à 16h00, dépôt électronique sur PLACE. Questions jusqu'au 9/12 à 18h.",
+       "Chantier en monument historique à Paris 13e, 13 mois, mémoire technique par lot (60 % technique, 40 % prix). Le DPGF du lot 5 est illisible (.xls) et la liste des limites de prestations a été ajoutée après coup. Les diagnostics amiante et plomb ne sont pas complets : résultats attendus le 26/11/202…",
+       "Assurances : le CCAP demande RC et décennale sans montant minimum chiffré. L'entreprise les a. Ce n'est pas le point bloquant.",
+       "Aucune consigne parasite repérée dans le dossier. L'acheteur est confirmé (SIREN [SIREN masqué]). Si l'entreprise veut quand même tenter sa chance, une personne devrait d'abord demander à l'acheteur si ses références valent équivalence aux qualifications E3, MGTI et CF2-FO, ou s'il accepte un group…"
+      ]
+     },
+     "sortie": "Analyse terminée.",
+     "jetons_entree": 200,
+     "jetons_sortie": 829,
+     "jetons_cache_lus": 53184,
+     "cout_usd": 0.0141074,
+     "duree_s": 6.633916750026401
+    }
+   ],
+   "memoire": null
+  }
+ }
+}

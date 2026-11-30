@@ -1,0 +1,200 @@
+{
+ "26-105894": {
+  "garde": true,
+  "note": 80,
+  "lot_vise": "0",
+  "cout_usd": 0.0003633
+ },
+ "26-107578": {
+  "garde": true,
+  "note": 35,
+  "lot_vise": null,
+  "cout_usd": 0.00035810000000000003
+ },
+ "26-108048": {
+  "garde": true,
+  "note": 72,
+  "lot_vise": "T-PA-1891429",
+  "cout_usd": 0.0003768
+ },
+ "26-110618": {
+  "garde": true,
+  "note": 45,
+  "lot_vise": null,
+  "cout_usd": 0.00037180000000000004
+ },
+ "26-106238": {
+  "garde": true,
+  "note": 72,
+  "lot_vise": "lot 05",
+  "cout_usd": 0.0003895
+ },
+ "26-106105": {
+  "garde": true,
+  "note": 72,
+  "lot_vise": "Lot 2",
+  "cout_usd": 0.00039420000000000004
+ },
+ "26-107372": {
+  "garde": true,
+  "note": 62,
+  "lot_vise": "Lot n° 2",
+  "cout_usd": 0.0003849
+ },
+ "26-109186": {
+  "garde": true,
+  "note": 55,
+  "lot_vise": null,
+  "cout_usd": 0.0003454
+ },
+ "26-113537": {
+  "garde": true,
+  "note": 22,
+  "lot_vise": "1",
+  "cout_usd": 0.00043989999999999996
+ },
+ "26-113831": {
+  "garde": true,
+  "note": 72,
+  "lot_vise": "4",
+  "cout_usd": 0.00039220000000000005
+ },
+ "26-112527": {
+  "garde": true,
+  "note": 72,
+  "lot_vise": "5",
+  "cout_usd": 0.0003804
+ },
+ "26-110295": {
+  "garde": true,
+  "note": 72,
+  "lot_vise": "4",
+  "cout_usd": 0.00037470000000000005
+ },
+ "26-109545": {
+  "garde": true,
+  "note": 72,
+  "lot_vise": "2",
+  "cout_usd": 0.0003923
+ },
+ "26-113085": {
+  "garde": true,
+  "note": 72,
+  "lot_vise": "3",
+  "cout_usd": 0.0003928
+ },
+ "26-109090": {
+  "garde": true,
+  "note": 80,
+  "lot_vise": "1",
+  "cout_usd": 0.0003724
+ },
+ "26-105738": {
+  "garde": true,
+  "note": 62,
+  "lot_vise": "4",
+  "cout_usd": 0.00038870000000000007
+ },
+ "26-108231": {
+  "garde": true,
+  "note": 15,
+  "lot_vise": null,
+  "cout_usd": 0.00035789999999999997
+ },
+ "26-108420": {
+  "garde": true,
+  "note": 15,
+  "lot_vise": null,
+  "cout_usd": 0.0003404
+ },
+ "26-105402": {
+  "garde": true,
+  "note": 62,
+  "lot_vise": "1",
+  "cout_usd": 0.0003584
+ },
+ "26-108904": {
+  "garde": false,
+  "note": null,
+  "lot_vise": null,
+  "cout_usd": 0.0
+ },
+ "26-106482": {
+  "garde": false,
+  "note": null,
+  "lot_vise": null,
+  "cout_usd": 0.0
+ },
+ "26-107102": {
+  "garde": true,
+  "note": 45,
+  "lot_vise": "5",
+  "cout_usd": 0.0003801
+ },
+ "26-107968": {
+  "garde": true,
+  "note": 15,
+  "lot_vise": null,
+  "cout_usd": 0.00038689999999999997
+ },
+ "26-108692": {
+  "garde": true,
+  "note": 35,
+  "lot_vise": null,
+  "cout_usd": 0.00033410000000000004
+ },
+ "26-106648": {
+  "garde": true,
+  "note": 15,
+  "lot_vise": "S482026",
+  "cout_usd": 0.0003623
+ },
+ "26-107517": {
+  "garde": false,
+  "note": null,
+  "lot_vise": null,
+  "cout_usd": 0.0
+ },
+ "26-115635": {
+  "garde": false,
+  "note": null,
+  "lot_vise": null,
+  "cout_usd": 0.0
+ },
+ "26-115706": {
+  "garde": false,
+  "note": null,
+  "lot_vise": null,
+  "cout_usd": 0.0
+ },
+ "26-115695": {
+  "garde": true,
+  "note": 15,
+  "lot_vise": null,
+  "cout_usd": 0.00035620000000000004
+ },
+ "26-115590": {
+  "garde": false,
+  "note": null,
+  "lot_vise": null,
+  "cout_usd": 0.0
+ },
+ "26-115659": {
+  "garde": false,
+  "note": null,
+  "lot_vise": null,
+  "cout_usd": 0.0
+ },
+ "26-115682": {
+  "garde": false,
+  "note": null,
+  "lot_vise": null,
+  "cout_usd": 0.0
+ },
+ "26-115697": {
+  "garde": false,
+  "note": null,
+  "lot_vise": null,
+  "cout_usd": 0.0
+ }
+}

@@ -1,0 +1,1145 @@
+{
+ "idweb": "26-114381",
+ "exemple_invente": false,
+ "annonce": {
+  "idweb": "26-114381",
+  "objet": "26NOVO25 CONSTRUCTION D’UNE CENTRALE DE GROUPES ELECTROGENES ET SECURISATION ELECTRIQUE DE L’HÔPITAL NOVO - SITE DE PONTOISE - RELANCE LOT ELECTRICITE",
+  "acheteur": "95 CH",
+  "departements": [
+   "95"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-11-26",
+  "date_limite": "2027-01-05T12:00:00",
+  "descripteurs": [
+   "Electricité (travaux)"
+  ],
+  "lots": [
+   {
+    "numero": "1",
+    "intitule": "ELECTRICITE",
+    "montant_estime": 5874053.0
+   }
+  ],
+  "lien_consultation": "https://www.marches-publics.gouv.fr/entreprise/consultation/3108977?orgAcronyme=x7c",
+  "montant_estime": 5874053.0,
+  "annonces_liees": []
+ },
+ "methode": "fixe",
+ "decision_attendue": "no-go",
+ "analyses": {
+  "fixe": {
+   "methode": "fixe",
+   "analyse": {
+    "idweb": "26-114381",
+    "decision": "a_verifier",
+    "decision_agent": "no-go",
+    "raisons": [
+     "Qualification insuffisante : le CCTP (p. 11) exige au minimum E3 – Classe 4. Volta Bièvre n'a que Qualifelec E2, sans classe indiquée. La condition est éliminatoire.",
+     "Le candidat n'a pas non plus de références documentées en postes HT-BT et distributions de sécurité, demandées dans le mémoire technique. Son métier est surtout courants faibles, éclairage et rénovation de bâtiments publics.",
+     "Les assurances correspondent : décennale 1,5 M€ et RC professionnelle 5 M€. Le département 95 est dans la zone d'intervention.",
+     "La visite obligatoire a lieu le 8 ou le 15 décembre 2026, donc encore faisable. La remise des offres est fixée au 05/01/2027 à 12h00. Ces points ne lèvent pas le blocage sur la qualification.",
+     "Le montant du marché n'est pas indiqué dans les pages lues. Le CA de 3,2 M€ et les 25 salariés pourraient aussi être insuffisants pour une classe 4. Ce point serait à vérifier si une équivalence de qualification était admise.",
+     "Les pages sur l'amiante et la géotechnique n'apportent pas d'exigence de participation. Aucune consigne parasite détectée dans le dossier."
+    ],
+    "exigences": [
+     {
+      "texte": "Qualification minimale exigée des entreprises soumissionnaires : E3 – Classe 4 (suivant CCAP).",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "CCTP Lot N°1 ELEC-IndA",
+      "page": 11,
+      "citation": "La qualification des entreprises soumissionnaires devra être au minimum : E3 – Classe 4",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir une liste de références équivalentes dans le mémoire technique, notamment postes HT-BT et distributions de sécurité.",
+      "type": "piece",
+      "eliminatoire": true,
+      "piece": "CCTP Lot N°1 ELEC-IndA",
+      "page": 11,
+      "citation": "Les entreprises devront fournir une liste de référence équivalente dans leur mémoire",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Visite sur site obligatoire, avec l'attestation de visite jointe au DCE (8 ou 15 décembre 2026 à 10h00).",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "26NOVO25 - RC",
+      "page": 7,
+      "citation": "Les candidats devront se présenter au PC Sécurité de l’HOPITAL NOVO - Site de PONTOISE à l’une des deux dates mentionnées ci-dessous, munis de l’attestation de visite jointe au DCE :",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir les attestations d'assurance responsabilité civile et d'assurance professionnelle.",
+      "type": "piece",
+      "eliminatoire": true,
+      "piece": "26NOVO25 - RC",
+      "page": 6,
+      "citation": "Autres : Attestations d’Assurance Responsabilité Civile + d’Assurance Professionnelle",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir une attestation d'assurance décennale dans un délai maximal de 10 jours après demande (candidat retenu à titre provisoire).",
+      "type": "piece",
+      "eliminatoire": true,
+      "piece": "26NOVO25 - RC",
+      "page": 10,
+      "citation": "Une attestation d'assurance décennale devra également être produite dans le même délai.",
+      "citation_verifiee": true,
+      "couverte_par_profil": true
+     },
+     {
+      "texte": "Fournir les formulaires DC1 et DC2 (ou le DUME).",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "26NOVO25 - RC",
+      "page": 6,
+      "citation": "DC1 et DC2",
+      "citation_verifiee": false,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir les comptes de résultats et le chiffre d'affaires.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "26NOVO25 - RC",
+      "page": 6,
+      "citation": "Compte de résultats et CA",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir les références de l'entreprise.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "26NOVO25 - RC",
+      "page": 6,
+      "citation": "Références",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir la déclaration des effectifs moyens et du personnel d'encadrement.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "26NOVO25 - RC",
+      "page": 6,
+      "citation": "Déclaration effectifs moyens, personnel d’encadrement",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir la déclaration sur l'honneur relative aux obligations fiscales, sociales et condamnations.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "26NOVO25 - RC",
+      "page": 6,
+      "citation": "Déclaration sur l’honneur relative aux obligations fiscales, sociales, condamnations…",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fournir la déclaration sur l'honneur relative à l'emploi de travailleurs handicapés.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "26NOVO25 - RC",
+      "page": 6,
+      "citation": "Déclaration sur l’honneur relative aux obligations d’emploi de travailleurs handicapés",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Remettre l'acte d'engagement et son annexe financière (DPGF), datés et signés.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "26NOVO25 - RC",
+      "page": 7,
+      "citation": "L’acte d’engagement (AE) et son annexe financière (DPGF)",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Remettre le planning prévisionnel.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "26NOVO25 - RC",
+      "page": 7,
+      "citation": "Le planning prévisionnel",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Remettre l'annexe RGPD.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "26NOVO25 - RC",
+      "page": 7,
+      "citation": "L’annexe RGPD",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Remettre un mémoire technique et organisationnel conforme au CCTP et aux critères d'évaluation.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "26NOVO25 - RC",
+      "page": 7,
+      "citation": "Un mémoire technique et organisationnel du soumissionnaire conforme aux exigences du CCTP et aux critères d’évaluation du présent marché",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Indiquer tous les sous-traitants connus lors du dépôt de l'offre.",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "26NOVO25 - RC",
+      "page": 7,
+      "citation": "L'offre, qu'elle soit présentée par une seule entreprise ou par un groupement, devra indiquer tous les sous-traitants connus lors de son dépôt.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Offres entièrement en français et en euros.",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "26NOVO25 - RC",
+      "page": 6,
+      "citation": "Les offres des candidats seront entièrement rédigées en langue française et exprimées en EURO.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Aucune variante n'est autorisée.",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "26NOVO25 - RC",
+      "page": 4,
+      "citation": "Aucune variante n'est autorisée.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Interdiction de présenter plusieurs offres en tant que candidat individuel et membre de groupement(s).",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "26NOVO25 - RC",
+      "page": 4,
+      "citation": "Il est interdit aux candidats de présenter plusieurs offres en agissant à la fois en qualité de candidats individuels et de membres d'un ou plusieurs groupements ou en qualité de membres de plusieurs groupements.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Remise par voie électronique sur le profil d'acheteur (marches-publics.gouv.fr).",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "26NOVO25 - RC",
+      "page": 7,
+      "citation": "La transmission des documents par voie électronique est effectuée sur le profil d'acheteur du pouvoir adjudicateur, à l'adresse URL suivante : https://www.marches-publics.gouv.fr",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Le pli est hors délai si le téléchargement se termine après la date et l'heure limites.",
+      "type": "administratif",
+      "eliminatoire": true,
+      "piece": "26NOVO25 - RC",
+      "page": 8,
+      "citation": "Le pli sera considéré « hors délai » si le téléchargement se termine après la date et l'heure limites de réception des offres.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Validité des offres de 4 mois à compter de la date limite de réception.",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "26NOVO25 - RC",
+      "page": 4,
+      "citation": "Le délai de validité des offres est fixé à 4 mois à compter de la date limite de réception des offres.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     }
+    ],
+    "dates": [
+     {
+      "nature": "remise",
+      "date": "2027-01-05T12:00:00",
+      "piece": "26NOVO25 - RC",
+      "page": 1,
+      "citation": "mardi 05 janvier 2027 à 12h00",
+      "citation_verifiee": true
+     },
+     {
+      "nature": "visite",
+      "date": "2026-12-08T10:00:00",
+      "piece": "26NOVO25 - RC",
+      "page": 7,
+      "citation": "DATE DE VISITE : mardi 08 décembre 2026 ou mardi 15 décembre 2026 à 10H00",
+      "citation_verifiee": true
+     },
+     {
+      "nature": "visite",
+      "date": "2026-12-15T10:00:00",
+      "piece": "26NOVO25 - RC",
+      "page": 7,
+      "citation": "DATE DE VISITE : mardi 08 décembre 2026 ou mardi 15 décembre 2026 à 10H00",
+      "citation_verifiee": true
+     },
+     {
+      "nature": "questions",
+      "date": "2026-12-26T12:00:00",
+      "piece": "26NOVO25 - RC",
+      "page": 10,
+      "citation": "Cette demande doit intervenir au plus tard 10 jours avant la date limite de réception des offres.",
+      "citation_verifiee": false
+     }
+    ],
+    "criteres": [
+     "Valeur technique : 60 %",
+     "1.1 Structure de l'organisation : 20 %",
+     "1.2 Valeur technique et méthodologique : 30 %",
+     "1.3 Environnement – Hygiène et sécurité : 10 %",
+     "Prix des prestations : 40 % (note = pondération x montant de l'offre la moins-disante / montant de l'offre)"
+    ],
+    "pieces_illisibles": [
+     "26NOVO25 - AE (page 1)",
+     "DPGF Lot N°1 - ELEC-IndA (page 1)",
+     "RA23-01-0007B - Projet 1 (page 39)",
+     "RA23-01-0007B - Projet 1 (page 43)",
+     "RA23-01-0007B - Projet 1 (page 55)",
+     "RA23-01-0007B - Projet 1 (page 70)",
+     "RA23-01-0007B - Projet 1 (page 71)",
+     "RA23-01-0007B - Projet 1 (page 72)",
+     "RA23-01-0007B - Projet 1 (page 73)",
+     "RA23-01-0007B - Projet 1 (page 74)",
+     "RA23-01-0007B - Projet 1 (page 75)",
+     "RA23-01-0007B - Projet 1 (page 76)",
+     "RA23-01-0007B - Projet 1 (page 77)",
+     "RA23-01-0007B - Projet 1 (page 78)",
+     "RA23-01-0007B - Projet 1 (page 79)",
+     "RA23-01-0007B - Projet 1 (page 80)",
+     "RA23-01-0007B - Projet 1 (page 81)",
+     "RA23-01-0007B - Projet 1 (page 82)",
+     "RA23-01-0007B - Projet 1 (page 83)",
+     "RA23-01-0007B - Projet 1 (page 84)",
+     "RA23-01-0007B - Projet 1 (page 85)",
+     "RA23-01-0007B - Projet 1 (page 86)",
+     "RA23-01-0007B - Projet 1 (page 87)",
+     "RA23-01-0007B - Projet 1 (page 88)",
+     "RA23-01-0007B - Projet 1 (page 89)",
+     "RA23-01-0007B - Projet 1 (page 90)",
+     "RA23-01-0007B - Projet 1 (page 91)",
+     "RA23-01-0007B - Projet 1 (page 92)",
+     "RA23-01-0007B - Projet 1 (page 93)",
+     "RA23-01-0007B - Projet 1 (page 94)",
+     "RA23-01-0007B - Projet 1 (page 95)",
+     "RA23-01-0007B - Projet 2 (page 23)",
+     "RA23-01-0007B - Projet 2 (page 27)",
+     "RA23-01-0007B - Projet 2 (page 28)",
+     "RA23-01-0007B - Projet 2 (page 29)",
+     "RA23-01-0007B - Projet 2 (page 30)",
+     "RA23-01-0007B - Projet 2 (page 31)",
+     "RA23-01-0007B - Projet 2 (page 32)",
+     "RA23-01-0007B - Projet 2 (page 33)",
+     "RA23-01-0007B - Projet 2 (page 34)",
+     "RA23-01-0007B - Projet 2 (page 35)",
+     "RA23-01-0007B - Projet 2 (page 36)",
+     "RA23-01-0007B - Projet 2 (page 37)",
+     "RA23-01-0007B - Projet 2 (page 38)",
+     "RA23-01-0007B - Projet 2 (page 39)",
+     "RA23-01-0007B - Projet 2 (page 40)",
+     "RA23-01-0007B - Projet 2 (page 41)",
+     "RA23-01-0007B - Projet 2 (page 42)",
+     "RA23-01-0007B - Projet 2 (page 43)",
+     "RA23-01-0007B - Projet 2 (page 44)",
+     "RA23-01-0007B - Projet 2 (page 45)",
+     "RA23-01-0007B - Projet 2 (page 46)",
+     "RA23-01-0007B - Projet 2 (page 47)",
+     "RA23-01-0007B - Projet 2 (page 48)",
+     "RA23-01-0007B - Projet 2 (page 49)",
+     "RA23-01-0007B - Projet 2 (page 50)",
+     "RA23-01-0007B - Projet 2 (page 51)",
+     "RA23-01-0007B - Projet 2 (page 52)",
+     "RA23-01-0007B - Projet 2 (page 53)",
+     "RA23-01-0007B - Projet 2 (page 54)",
+     "RA23-01-0007B - Projet 2 (page 55)",
+     "RA23-01-0007B - Projet 2 (page 56)",
+     "RA23-01-0007B - Projet 2 (page 57)",
+     "RA23-01-0007B - Projet 2 (page 58)",
+     "RA23-01-0007B - Projet 2 (page 59)",
+     "26NOVO25 - Attestation de visite (page 1)"
+    ],
+    "partiel": false,
+    "alertes": [
+     "Décision de l'agent « no-go » remplacée par « a_verifier » par les contrôles du code.",
+     "Éliminatoire à vérifier à la main : « Qualification minimale exigée des entreprises soumissionnaires : E3 – Classe 4 (suivant CCAP). » (CCTP Lot N°1 ELEC-IndA p.11) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Fournir une liste de références équivalentes dans le mémoire technique, notamment postes HT-BT et distributions de sécurité. » (CCTP Lot N°1 ELEC-IndA p.11) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Visite sur site obligatoire, avec l'attestation de visite jointe au DCE (8 ou 15 décembre 2026 à 10h00). » (26NOVO25 - RC p.7) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Fournir les attestations d'assurance responsabilité civile et d'assurance professionnelle. » (26NOVO25 - RC p.6) : responsabilité civile professionnelle au profil, mais la police demandée n'est pas la même.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Fournir les comptes de résultats et le chiffre d'affaires. » (26NOVO25 - RC p.6) : chiffre d'affaires demandé sans montant lisible.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Fournir les références de l'entreprise. » (26NOVO25 - RC p.6) : aucune règle du code ne s'applique.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Fournir la déclaration des effectifs moyens et du personnel d'encadrement. » (26NOVO25 - RC p.6) : effectif d'une catégorie de personnel, que le profil ne donne pas.",
+     "Éliminatoire à vérifier à la main : « Le pli est hors délai si le téléchargement se termine après la date et l'heure limites. » (26NOVO25 - RC p.8) : aucune règle du code ne s'applique.",
+     "1 exigence(s) non éliminatoire(s) dont la citation n'a pas été retrouvée.",
+     "La date « questions » du 26/12/2026 (26NOVO25 - RC p.10) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+     "Pages scannées non lues dans le 26NOVO25 - AE : p. 1.",
+     "Pages scannées non lues dans le DPGF Lot N°1 - ELEC-IndA : p. 1.",
+     "Pages scannées non lues dans le 26NOVO25 - Attestation de visite : p. 1.",
+     "Pages non lues (pièces non identifiées, en partie lisibles) : RA23-01-0007B - Projet 1 (page 39), RA23-01-0007B - Projet 1 (page 43), RA23-01-0007B - Projet 1 (page 55), RA23-01-0007B - Projet 1 (page 70), RA23-01-0007B - Projet 1 (page 71), RA23-01-0007B - Projet 1 (page 72), RA23-01-0007B - Projet 1 (page 73), RA23-01-0007B - Projet 1 (page 74), RA23-01-0007B - Projet 1 (page 75), RA23-01-0007B - Projet 1 (page 76), RA23-01-0007B - Projet 1 (page 77), RA23-01-0007B - Projet 1 (page 78), RA23-01-0007B - Projet 1 (page 79), RA23-01-0007B - Projet 1 (page 80), RA23-01-0007B - Projet 1 (page 81), RA23-01-0007B - Projet 1 (page 82), RA23-01-0007B - Projet 1 (page 83), RA23-01-0007B - Projet 1 (page 84), RA23-01-0007B - Projet 1 (page 85), RA23-01-0007B - Projet 1 (page 86), RA23-01-0007B - Projet 1 (page 87), RA23-01-0007B - Projet 1 (page 88), RA23-01-0007B - Projet 1 (page 89), RA23-01-0007B - Projet 1 (page 90), RA23-01-0007B - Projet 1 (page 91), RA23-01-0007B - Projet 1 (page 92), RA23-01-0007B - Projet 1 (page 93), RA23-01-0007B - Projet 1 (page 94), RA23-01-0007B - Projet 1 (page 95), RA23-01-0007B - Projet 2 (page 23), RA23-01-0007B - Projet 2 (page 27), RA23-01-0007B - Projet 2 (page 28), RA23-01-0007B - Projet 2 (page 29), RA23-01-0007B - Projet 2 (page 30), RA23-01-0007B - Projet 2 (page 31), RA23-01-0007B - Projet 2 (page 32), RA23-01-0007B - Projet 2 (page 33), RA23-01-0007B - Projet 2 (page 34), RA23-01-0007B - Projet 2 (page 35), RA23-01-0007B - Projet 2 (page 36), RA23-01-0007B - Projet 2 (page 37), RA23-01-0007B - Projet 2 (page 38), RA23-01-0007B - Projet 2 (page 39), RA23-01-0007B - Projet 2 (page 40), RA23-01-0007B - Projet 2 (page 41), RA23-01-0007B - Projet 2 (page 42), RA23-01-0007B - Projet 2 (page 43), RA23-01-0007B - Projet 2 (page 44), RA23-01-0007B - Projet 2 (page 45), RA23-01-0007B - Projet 2 (page 46), RA23-01-0007B - Projet 2 (page 47), RA23-01-0007B - Projet 2 (page 48), RA23-01-0007B - Projet 2 (page 49), RA23-01-0007B - Projet 2 (page 50), RA23-01-0007B - Projet 2 (page 51), RA23-01-0007B - Projet 2 (page 52), RA23-01-0007B - Projet 2 (page 53), RA23-01-0007B - Projet 2 (page 54), RA23-01-0007B - Projet 2 (page 55), RA23-01-0007B - Projet 2 (page 56), RA23-01-0007B - Projet 2 (page 57), RA23-01-0007B - Projet 2 (page 58), RA23-01-0007B - Projet 2 (page 59)."
+    ],
+    "alertes_niveau": [
+     {
+      "texte": "Décision de l'agent « no-go » remplacée par « a_verifier » par les contrôles du code.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Qualification minimale exigée des entreprises soumissionnaires : E3 – Classe 4 (suivant CCAP). » (CCTP Lot N°1 ELEC-IndA p.11) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Fournir une liste de références équivalentes dans le mémoire technique, notamment postes HT-BT et distributions de sécurité. » (CCTP Lot N°1 ELEC-IndA p.11) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Visite sur site obligatoire, avec l'attestation de visite jointe au DCE (8 ou 15 décembre 2026 à 10h00). » (26NOVO25 - RC p.7) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Fournir les attestations d'assurance responsabilité civile et d'assurance professionnelle. » (26NOVO25 - RC p.6) : responsabilité civile professionnelle au profil, mais la police demandée n'est pas la même.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Exigence notée non éliminatoire par l'agent, à vérifier : « Fournir les comptes de résultats et le chiffre d'affaires. » (26NOVO25 - RC p.6) : chiffre d'affaires demandé sans montant lisible.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Exigence notée non éliminatoire par l'agent, à vérifier : « Fournir les références de l'entreprise. » (26NOVO25 - RC p.6) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Exigence notée non éliminatoire par l'agent, à vérifier : « Fournir la déclaration des effectifs moyens et du personnel d'encadrement. » (26NOVO25 - RC p.6) : effectif d'une catégorie de personnel, que le profil ne donne pas.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Le pli est hors délai si le téléchargement se termine après la date et l'heure limites. » (26NOVO25 - RC p.8) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "1 exigence(s) non éliminatoire(s) dont la citation n'a pas été retrouvée.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "La date « questions » du 26/12/2026 (26NOVO25 - RC p.10) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 26NOVO25 - AE : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le DPGF Lot N°1 - ELEC-IndA : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 26NOVO25 - Attestation de visite : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages non lues (pièces non identifiées, en partie lisibles) : RA23-01-0007B - Projet 1 (page 39), RA23-01-0007B - Projet 1 (page 43), RA23-01-0007B - Projet 1 (page 55), RA23-01-0007B - Projet 1 (page 70), RA23-01-0007B - Projet 1 (page 71), RA23-01-0007B - Projet 1 (page 72), RA23-01-0007B - Projet 1 (page 73), RA23-01-0007B - Projet 1 (page 74), RA23-01-0007B - Projet 1 (page 75), RA23-01-0007B - Projet 1 (page 76), RA23-01-0007B - Projet 1 (page 77), RA23-01-0007B - Projet 1 (page 78), RA23-01-0007B - Projet 1 (page 79), RA23-01-0007B - Projet 1 (page 80), RA23-01-0007B - Projet 1 (page 81), RA23-01-0007B - Projet 1 (page 82), RA23-01-0007B - Projet 1 (page 83), RA23-01-0007B - Projet 1 (page 84), RA23-01-0007B - Projet 1 (page 85), RA23-01-0007B - Projet 1 (page 86), RA23-01-0007B - Projet 1 (page 87), RA23-01-0007B - Projet 1 (page 88), RA23-01-0007B - Projet 1 (page 89), RA23-01-0007B - Projet 1 (page 90), RA23-01-0007B - Projet 1 (page 91), RA23-01-0007B - Projet 1 (page 92), RA23-01-0007B - Projet 1 (page 93), RA23-01-0007B - Projet 1 (page 94), RA23-01-0007B - Projet 1 (page 95), RA23-01-0007B - Projet 2 (page 23), RA23-01-0007B - Projet 2 (page 27), RA23-01-0007B - Projet 2 (page 28), RA23-01-0007B - Projet 2 (page 29), RA23-01-0007B - Projet 2 (page 30), RA23-01-0007B - Projet 2 (page 31), RA23-01-0007B - Projet 2 (page 32), RA23-01-0007B - Projet 2 (page 33), RA23-01-0007B - Projet 2 (page 34), RA23-01-0007B - Projet 2 (page 35), RA23-01-0007B - Projet 2 (page 36), RA23-01-0007B - Projet 2 (page 37), RA23-01-0007B - Projet 2 (page 38), RA23-01-0007B - Projet 2 (page 39), RA23-01-0007B - Projet 2 (page 40), RA23-01-0007B - Projet 2 (page 41), RA23-01-0007B - Projet 2 (page 42), RA23-01-0007B - Projet 2 (page 43), RA23-01-0007B - Projet 2 (page 44), RA23-01-0007B - Projet 2 (page 45), RA23-01-0007B - Projet 2 (page 46), RA23-01-0007B - Projet 2 (page 47), RA23-01-0007B - Projet 2 (page 48), RA23-01-0007B - Projet 2 (page 49), RA23-01-0007B - Projet 2 (page 50), RA23-01-0007B - Projet 2 (page 51), RA23-01-0007B - Projet 2 (page 52), RA23-01-0007B - Projet 2 (page 53), RA23-01-0007B - Projet 2 (page 54), RA23-01-0007B - Projet 2 (page 55), RA23-01-0007B - Projet 2 (page 56), RA23-01-0007B - Projet 2 (page 57), RA23-01-0007B - Projet 2 (page 58), RA23-01-0007B - Projet 2 (page 59).",
+      "niveau": "info",
+      "bloquante": false
+     }
+    ],
+    "nb_etapes": 2,
+    "cout_usd": 0.179564,
+    "duree_s": 53.79204708302859,
+    "modele": "claude-sonnet-5-5",
+    "date_reference": "2026-11-26",
+    "analyse_id": "08de016bfeed4cfe917c7ccf8bfcd503"
+   },
+   "trace": {
+    "analyse_id": "08de016bfeed4cfe917c7ccf8bfcd503",
+    "modele": "claude-sonnet-5-5",
+    "debut": "2026-11-30T13:09:09.727458+00:00",
+    "fin": "2026-11-30T13:10:03.519454+00:00",
+    "nb_etapes": 2,
+    "cout_usd": 0.179564,
+    "raison_arret": "termine",
+    "decision": "no-go"
+   },
+   "etapes": [
+    {
+     "n": 1,
+     "outil": "fixe_appel_1",
+     "entree": {
+      "pages": 10
+     },
+     "sortie": "{\"exigences\": [{\"texte\": \"Visite sur site obligatoire, avec l'attestation de visite jointe au DCE (8 ou 15 décembre 2026 à 10h00).\", \"type\": \"eliminatoire\", \"eliminatoire\": true, \"piece\": \"26NOVO25 - RC\", \"page\": 7, \"citation\": \"Les candidats devront se présenter au PC Sécurité de l’HOPITAL NOVO -…",
+     "jetons_entree": 11572,
+     "jetons_sortie": 4698,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.070124,
+     "duree_s": 26.489078374987002
+    },
+    {
+     "n": 2,
+     "outil": "fixe_appel_2",
+     "entree": {
+      "pages": 13
+     },
+     "sortie": "{\"exigences\": [{\"texte\": \"Qualification minimale exigée des entreprises soumissionnaires : E3 – Classe 4 (suivant CCAP).\", \"type\": \"eliminatoire\", \"eliminatoire\": true, \"piece\": \"CCTP Lot N°1 ELEC-IndA\", \"page\": 11, \"citation\": \"La qualification des entreprises soumissionnaires devra être au minimu…",
+     "jetons_entree": 28365,
+     "jetons_sortie": 5271,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.10944,
+     "duree_s": 27.276058832998388
+    }
+   ],
+   "memoire": null
+  },
+  "agent": {
+   "methode": "agent",
+   "analyse": {
+    "idweb": "26-114381",
+    "decision": "a_verifier",
+    "decision_agent": "no-go",
+    "raisons": [
+     "Le CCTP (art. 1.2.3, p. 11) exige une qualification minimale E3 – Classe 4. L'entreprise n'a que Qualifelec E2, donc elle est sous le niveau demandé. Ce point est éliminatoire.",
+     "Le CCTP demande une liste de références équivalentes, notamment sur les postes HT-BT et les distributions de sécurité. Les références de l'entreprise sont des travaux de rénovation scolaire, un gymnase et une alarme incendie d'hôpital. Aucune ne porte sur des groupes électrogènes, de la HT-BT ou des distributions de sécurité.",
+     "Le CCTP renvoie au CCAP pour cette qualification, mais le CCAP n'en parle pas (articles lus : 1 à 11 et 15 à 19, sans mention). Le niveau E3 – Classe 4 reste donc à faire confirmer auprès de l'acheteur.",
+     "La visite sur site est obligatoire, le 08/12/2026 (dans 12 jours) ou le 15/12/2026 à 10h. L'attestation de visite du DCE est illisible (fichier .doc non lu).",
+     "La remise des offres est fixée au 05/01/2027 à 12h, dans 40 jours. Les critères sont la valeur technique à 60 % et le prix à 40 %. Le marché est de 28 mois, avec des pénalités de retard non plafonnées.",
+     "Les assurances (responsabilité civile et décennale) sont en place. L'acheteur Hôpital NOVO est vérifié (SIREN [SIREN masqué]). Ces points ne compensent pas le manque de qualification."
+    ],
+    "exigences": [
+     {
+      "texte": "Qualification minimale exigée : E3 – Classe 4 (l'entreprise n'a que Qualifelec E2)",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "CCTP Lot N°1 ELEC-IndA",
+      "page": 11,
+      "citation": "La qualification des entreprises soumissionnaires devra être au minimum : E3 – Classe 4 suivant CCAP.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Liste de références équivalentes (postes HT-BT, distributions de sécurité) à fournir dans le mémoire technique",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "CCTP Lot N°1 ELEC-IndA",
+      "page": 11,
+      "citation": "Les entreprises devront fournir une liste de référence équivalente dans leur mémoire technique, notamment en ce qui concerne les postes HT-BT et les distributions de sécurité.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Visite sur site obligatoire (8 ou 15 décembre 2026 à 10h) avec attestation de visite",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "26NOVO25 - RC",
+      "page": 7,
+      "citation": "DATE DE VISITE : mardi 08 décembre 2026 ou mardi 15 décembre 2026 à 10H00",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Attestations d'assurance responsabilité civile et professionnelle à fournir avec la candidature",
+      "type": "piece",
+      "eliminatoire": true,
+      "piece": "26NOVO25 - RC",
+      "page": 6,
+      "citation": "Autres : Attestations d’Assurance Responsabilité Civile + d’Assurance Professionnelle",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Mémoire technique et organisationnel exigé dans l'offre",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "26NOVO25 - RC",
+      "page": 7,
+      "citation": "Un mémoire technique et organisationnel du soumissionnaire conforme aux exigences du CCTP et aux critères d’évaluation du présent marché",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Attestation d'assurance décennale à produire par le candidat retenu sous 10 jours",
+      "type": "piece",
+      "eliminatoire": true,
+      "piece": "26NOVO25 - RC",
+      "page": 10,
+      "citation": "Une attestation d'assurance décennale devra également être produite dans le même délai.",
+      "citation_verifiee": true,
+      "couverte_par_profil": true
+     }
+    ],
+    "dates": [
+     {
+      "nature": "remise",
+      "date": "2027-01-05T12:00:00",
+      "piece": "26NOVO25 - RC",
+      "page": 1,
+      "citation": "mardi 05 janvier 2027 à 12h00",
+      "citation_verifiee": true
+     },
+     {
+      "nature": "visite",
+      "date": "2026-12-08T10:00:00",
+      "piece": "26NOVO25 - RC",
+      "page": 7,
+      "citation": "DATE DE VISITE : mardi 08 décembre 2026 ou mardi 15 décembre 2026 à 10H00",
+      "citation_verifiee": true
+     }
+    ],
+    "criteres": [
+     "Valeur technique 60 % (structure de l'organisation 20 %, valeur technique et méthodologique 30 %, environnement-hygiène-sécurité 10 %) ; Prix 40 %"
+    ],
+    "pieces_illisibles": [
+     "26NOVO25 - AE (page 1)",
+     "DPGF Lot N°1 - ELEC-IndA (page 1)",
+     "RA23-01-0007B - Projet 1 (page 39)",
+     "RA23-01-0007B - Projet 1 (page 43)",
+     "RA23-01-0007B - Projet 1 (page 55)",
+     "RA23-01-0007B - Projet 1 (page 70)",
+     "RA23-01-0007B - Projet 1 (page 71)",
+     "RA23-01-0007B - Projet 1 (page 72)",
+     "RA23-01-0007B - Projet 1 (page 73)",
+     "RA23-01-0007B - Projet 1 (page 74)",
+     "RA23-01-0007B - Projet 1 (page 75)",
+     "RA23-01-0007B - Projet 1 (page 76)",
+     "RA23-01-0007B - Projet 1 (page 77)",
+     "RA23-01-0007B - Projet 1 (page 78)",
+     "RA23-01-0007B - Projet 1 (page 79)",
+     "RA23-01-0007B - Projet 1 (page 80)",
+     "RA23-01-0007B - Projet 1 (page 81)",
+     "RA23-01-0007B - Projet 1 (page 82)",
+     "RA23-01-0007B - Projet 1 (page 83)",
+     "RA23-01-0007B - Projet 1 (page 84)",
+     "RA23-01-0007B - Projet 1 (page 85)",
+     "RA23-01-0007B - Projet 1 (page 86)",
+     "RA23-01-0007B - Projet 1 (page 87)",
+     "RA23-01-0007B - Projet 1 (page 88)",
+     "RA23-01-0007B - Projet 1 (page 89)",
+     "RA23-01-0007B - Projet 1 (page 90)",
+     "RA23-01-0007B - Projet 1 (page 91)",
+     "RA23-01-0007B - Projet 1 (page 92)",
+     "RA23-01-0007B - Projet 1 (page 93)",
+     "RA23-01-0007B - Projet 1 (page 94)",
+     "RA23-01-0007B - Projet 1 (page 95)",
+     "RA23-01-0007B - Projet 2 (page 23)",
+     "RA23-01-0007B - Projet 2 (page 27)",
+     "RA23-01-0007B - Projet 2 (page 28)",
+     "RA23-01-0007B - Projet 2 (page 29)",
+     "RA23-01-0007B - Projet 2 (page 30)",
+     "RA23-01-0007B - Projet 2 (page 31)",
+     "RA23-01-0007B - Projet 2 (page 32)",
+     "RA23-01-0007B - Projet 2 (page 33)",
+     "RA23-01-0007B - Projet 2 (page 34)",
+     "RA23-01-0007B - Projet 2 (page 35)",
+     "RA23-01-0007B - Projet 2 (page 36)",
+     "RA23-01-0007B - Projet 2 (page 37)",
+     "RA23-01-0007B - Projet 2 (page 38)",
+     "RA23-01-0007B - Projet 2 (page 39)",
+     "RA23-01-0007B - Projet 2 (page 40)",
+     "RA23-01-0007B - Projet 2 (page 41)",
+     "RA23-01-0007B - Projet 2 (page 42)",
+     "RA23-01-0007B - Projet 2 (page 43)",
+     "RA23-01-0007B - Projet 2 (page 44)",
+     "RA23-01-0007B - Projet 2 (page 45)",
+     "RA23-01-0007B - Projet 2 (page 46)",
+     "RA23-01-0007B - Projet 2 (page 47)",
+     "RA23-01-0007B - Projet 2 (page 48)",
+     "RA23-01-0007B - Projet 2 (page 49)",
+     "RA23-01-0007B - Projet 2 (page 50)",
+     "RA23-01-0007B - Projet 2 (page 51)",
+     "RA23-01-0007B - Projet 2 (page 52)",
+     "RA23-01-0007B - Projet 2 (page 53)",
+     "RA23-01-0007B - Projet 2 (page 54)",
+     "RA23-01-0007B - Projet 2 (page 55)",
+     "RA23-01-0007B - Projet 2 (page 56)",
+     "RA23-01-0007B - Projet 2 (page 57)",
+     "RA23-01-0007B - Projet 2 (page 58)",
+     "RA23-01-0007B - Projet 2 (page 59)",
+     "26NOVO25 - Attestation de visite (page 1)"
+    ],
+    "partiel": false,
+    "alertes": [
+     "Décision de l'agent « no-go » remplacée par « a_verifier » par les contrôles du code.",
+     "Éliminatoire à vérifier à la main : « Qualification minimale exigée : E3 – Classe 4 (l'entreprise n'a que Qualifelec E2) » (CCTP Lot N°1 ELEC-IndA p.11) : qualifelec au profil, mais pas « e3 ».",
+     "Éliminatoire à vérifier à la main : « Liste de références équivalentes (postes HT-BT, distributions de sécurité) à fournir dans le mémoire technique » (CCTP Lot N°1 ELEC-IndA p.11) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Visite sur site obligatoire (8 ou 15 décembre 2026 à 10h) avec attestation de visite » (26NOVO25 - RC p.7) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Attestations d'assurance responsabilité civile et professionnelle à fournir avec la candidature » (26NOVO25 - RC p.6) : responsabilité civile professionnelle au profil, mais la police demandée n'est pas la même.",
+     "Pages scannées non lues dans le 26NOVO25 - AE : p. 1.",
+     "Pages scannées non lues dans le DPGF Lot N°1 - ELEC-IndA : p. 1.",
+     "Pages scannées non lues dans le 26NOVO25 - Attestation de visite : p. 1.",
+     "Pages non lues (pièces non identifiées, en partie lisibles) : RA23-01-0007B - Projet 1 (page 39), RA23-01-0007B - Projet 1 (page 43), RA23-01-0007B - Projet 1 (page 55), RA23-01-0007B - Projet 1 (page 70), RA23-01-0007B - Projet 1 (page 71), RA23-01-0007B - Projet 1 (page 72), RA23-01-0007B - Projet 1 (page 73), RA23-01-0007B - Projet 1 (page 74), RA23-01-0007B - Projet 1 (page 75), RA23-01-0007B - Projet 1 (page 76), RA23-01-0007B - Projet 1 (page 77), RA23-01-0007B - Projet 1 (page 78), RA23-01-0007B - Projet 1 (page 79), RA23-01-0007B - Projet 1 (page 80), RA23-01-0007B - Projet 1 (page 81), RA23-01-0007B - Projet 1 (page 82), RA23-01-0007B - Projet 1 (page 83), RA23-01-0007B - Projet 1 (page 84), RA23-01-0007B - Projet 1 (page 85), RA23-01-0007B - Projet 1 (page 86), RA23-01-0007B - Projet 1 (page 87), RA23-01-0007B - Projet 1 (page 88), RA23-01-0007B - Projet 1 (page 89), RA23-01-0007B - Projet 1 (page 90), RA23-01-0007B - Projet 1 (page 91), RA23-01-0007B - Projet 1 (page 92), RA23-01-0007B - Projet 1 (page 93), RA23-01-0007B - Projet 1 (page 94), RA23-01-0007B - Projet 1 (page 95), RA23-01-0007B - Projet 2 (page 23), RA23-01-0007B - Projet 2 (page 27), RA23-01-0007B - Projet 2 (page 28), RA23-01-0007B - Projet 2 (page 29), RA23-01-0007B - Projet 2 (page 30), RA23-01-0007B - Projet 2 (page 31), RA23-01-0007B - Projet 2 (page 32), RA23-01-0007B - Projet 2 (page 33), RA23-01-0007B - Projet 2 (page 34), RA23-01-0007B - Projet 2 (page 35), RA23-01-0007B - Projet 2 (page 36), RA23-01-0007B - Projet 2 (page 37), RA23-01-0007B - Projet 2 (page 38), RA23-01-0007B - Projet 2 (page 39), RA23-01-0007B - Projet 2 (page 40), RA23-01-0007B - Projet 2 (page 41), RA23-01-0007B - Projet 2 (page 42), RA23-01-0007B - Projet 2 (page 43), RA23-01-0007B - Projet 2 (page 44), RA23-01-0007B - Projet 2 (page 45), RA23-01-0007B - Projet 2 (page 46), RA23-01-0007B - Projet 2 (page 47), RA23-01-0007B - Projet 2 (page 48), RA23-01-0007B - Projet 2 (page 49), RA23-01-0007B - Projet 2 (page 50), RA23-01-0007B - Projet 2 (page 51), RA23-01-0007B - Projet 2 (page 52), RA23-01-0007B - Projet 2 (page 53), RA23-01-0007B - Projet 2 (page 54), RA23-01-0007B - Projet 2 (page 55), RA23-01-0007B - Projet 2 (page 56), RA23-01-0007B - Projet 2 (page 57), RA23-01-0007B - Projet 2 (page 58), RA23-01-0007B - Projet 2 (page 59)."
+    ],
+    "alertes_niveau": [
+     {
+      "texte": "Décision de l'agent « no-go » remplacée par « a_verifier » par les contrôles du code.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Qualification minimale exigée : E3 – Classe 4 (l'entreprise n'a que Qualifelec E2) » (CCTP Lot N°1 ELEC-IndA p.11) : qualifelec au profil, mais pas « e3 ».",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Liste de références équivalentes (postes HT-BT, distributions de sécurité) à fournir dans le mémoire technique » (CCTP Lot N°1 ELEC-IndA p.11) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Visite sur site obligatoire (8 ou 15 décembre 2026 à 10h) avec attestation de visite » (26NOVO25 - RC p.7) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Attestations d'assurance responsabilité civile et professionnelle à fournir avec la candidature » (26NOVO25 - RC p.6) : responsabilité civile professionnelle au profil, mais la police demandée n'est pas la même.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Pages scannées non lues dans le 26NOVO25 - AE : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le DPGF Lot N°1 - ELEC-IndA : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 26NOVO25 - Attestation de visite : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages non lues (pièces non identifiées, en partie lisibles) : RA23-01-0007B - Projet 1 (page 39), RA23-01-0007B - Projet 1 (page 43), RA23-01-0007B - Projet 1 (page 55), RA23-01-0007B - Projet 1 (page 70), RA23-01-0007B - Projet 1 (page 71), RA23-01-0007B - Projet 1 (page 72), RA23-01-0007B - Projet 1 (page 73), RA23-01-0007B - Projet 1 (page 74), RA23-01-0007B - Projet 1 (page 75), RA23-01-0007B - Projet 1 (page 76), RA23-01-0007B - Projet 1 (page 77), RA23-01-0007B - Projet 1 (page 78), RA23-01-0007B - Projet 1 (page 79), RA23-01-0007B - Projet 1 (page 80), RA23-01-0007B - Projet 1 (page 81), RA23-01-0007B - Projet 1 (page 82), RA23-01-0007B - Projet 1 (page 83), RA23-01-0007B - Projet 1 (page 84), RA23-01-0007B - Projet 1 (page 85), RA23-01-0007B - Projet 1 (page 86), RA23-01-0007B - Projet 1 (page 87), RA23-01-0007B - Projet 1 (page 88), RA23-01-0007B - Projet 1 (page 89), RA23-01-0007B - Projet 1 (page 90), RA23-01-0007B - Projet 1 (page 91), RA23-01-0007B - Projet 1 (page 92), RA23-01-0007B - Projet 1 (page 93), RA23-01-0007B - Projet 1 (page 94), RA23-01-0007B - Projet 1 (page 95), RA23-01-0007B - Projet 2 (page 23), RA23-01-0007B - Projet 2 (page 27), RA23-01-0007B - Projet 2 (page 28), RA23-01-0007B - Projet 2 (page 29), RA23-01-0007B - Projet 2 (page 30), RA23-01-0007B - Projet 2 (page 31), RA23-01-0007B - Projet 2 (page 32), RA23-01-0007B - Projet 2 (page 33), RA23-01-0007B - Projet 2 (page 34), RA23-01-0007B - Projet 2 (page 35), RA23-01-0007B - Projet 2 (page 36), RA23-01-0007B - Projet 2 (page 37), RA23-01-0007B - Projet 2 (page 38), RA23-01-0007B - Projet 2 (page 39), RA23-01-0007B - Projet 2 (page 40), RA23-01-0007B - Projet 2 (page 41), RA23-01-0007B - Projet 2 (page 42), RA23-01-0007B - Projet 2 (page 43), RA23-01-0007B - Projet 2 (page 44), RA23-01-0007B - Projet 2 (page 45), RA23-01-0007B - Projet 2 (page 46), RA23-01-0007B - Projet 2 (page 47), RA23-01-0007B - Projet 2 (page 48), RA23-01-0007B - Projet 2 (page 49), RA23-01-0007B - Projet 2 (page 50), RA23-01-0007B - Projet 2 (page 51), RA23-01-0007B - Projet 2 (page 52), RA23-01-0007B - Projet 2 (page 53), RA23-01-0007B - Projet 2 (page 54), RA23-01-0007B - Projet 2 (page 55), RA23-01-0007B - Projet 2 (page 56), RA23-01-0007B - Projet 2 (page 57), RA23-01-0007B - Projet 2 (page 58), RA23-01-0007B - Projet 2 (page 59).",
+      "niveau": "info",
+      "bloquante": false
+     }
+    ],
+    "nb_etapes": 25,
+    "cout_usd": 0.15553379999999997,
+    "duree_s": 31.45976141601568,
+    "modele": "claude-sonnet-5-5",
+    "date_reference": "2026-11-26",
+    "analyse_id": "263d3dc457bc423f8620fbde5a53f113"
+   },
+   "trace": {
+    "analyse_id": "263d3dc457bc423f8620fbde5a53f113",
+    "modele": "claude-sonnet-5-5",
+    "debut": "2026-11-30T13:01:47.991956+00:00",
+    "fin": "2026-11-30T13:02:19.448767+00:00",
+    "nb_etapes": 25,
+    "cout_usd": 0.15553379999999997,
+    "raison_arret": "termine",
+    "decision": "no-go"
+   },
+   "etapes": [
+    {
+     "n": 1,
+     "outil": "lister_pieces",
+     "entree": {},
+     "sortie": "- (1) 167677 (DIAG RAT) : 135 page(s)\n- (1) 172148 (DIAG RAT) : 99 page(s)\n- (2) 140423 (DIAG RAT) : 143 page(s)\n- 155686 (DIAG RAT) : 41 page(s)\n- 26NOVO25 - AE : 1 page(s)\n- 26NOVO25 - Annexe RGPD : 4 page(s)\n- 26NOVO25 - Attestation de visite : 1 page(s)\n- 26NOVO25 - CCAP : 19 page(s)\n- 26NOVO25…",
+     "jetons_entree": 303,
+     "jetons_sortie": 55,
+     "jetons_cache_lus": 3469,
+     "cout_usd": 0.0016524,
+     "duree_s": 1.7683478750404902
+    },
+    {
+     "n": 2,
+     "outil": "consulter_profil",
+     "entree": {},
+     "sortie": "Entreprise : Volta Bièvre (Arcueil (Val-de-Marne)), 25 salariés, chiffre d'affaires 3200000 €\nMétiers : électricité générale (courants forts) ; courants faibles (réseaux informatiques, contrôle d'accès, vidéosurveillance et vidéoprotection, alarmes intrusion et incendie) ; éclairage public et éclai…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 3.62499849870801e-05
+    },
+    {
+     "n": 3,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "26NOVO25 - RC",
+      "debut": 1,
+      "fin": 5
+     },
+     "sortie": "<piece nom=\"26NOVO25 - RC\" page=\"1\">\nRÈGLEMENT DE LA CONSULTATION \n  \n \nMARCHÉ PUBLIC DE TRAVAUX \n \n \n \n \n  \n \nDate et heure limites de réception des offres : \nmardi 05 janvier 2027 à 12h00 \n \n \n \n \nHOPITAL NOVO \n6 Avenue de l'Ile de France \n95300 PONTOISE \n \n \n \n \nCS 26NOVO25 \nconstruction d’une c…",
+     "jetons_entree": 3277,
+     "jetons_sortie": 203,
+     "jetons_cache_lus": 3768,
+     "cout_usd": 0.0105983,
+     "duree_s": 1.696031458035577
+    },
+    {
+     "n": 4,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "26NOVO25 - RC",
+      "debut": 6,
+      "fin": 10
+     },
+     "sortie": "<piece nom=\"26NOVO25 - RC\" page=\"6\">\nConsultation n° : 26NOVO25 \nPage 6 sur 10\n5 - Contenu du dossier de consultation \nLe dossier de consultation des entreprises (DCE) contient les pièces suivantes : \n \n01 - Le règlement de la consultation (RC) \n02 - Le cahier des clauses administratives particuliè…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 8.195801638066769e-05
+    },
+    {
+     "n": 5,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "26NOVO25 - CCAP",
+      "debut": 1,
+      "fin": 5
+     },
+     "sortie": "<piece nom=\"26NOVO25 - CCAP\" page=\"1\">\nCAHIER DES CLAUSES ADMINISTRATIVES PARTICULIÈRES \n  \n \nMARCHÉ PUBLIC DE TRAVAUX \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nHOPITAL NOVO \n6 Avenue de l'Ile de France \n95300 PONTOISE \n \n \n \n \nCS 26NOVO25 \nconstruction d’une centrale de groupes électrog…",
+     "jetons_entree": 9798,
+     "jetons_sortie": 322,
+     "jetons_cache_lus": 7043,
+     "cout_usd": 0.0284183,
+     "duree_s": 2.7342034580069594
+    },
+    {
+     "n": 6,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "26NOVO25 - Attestation de visite",
+      "debut": 1,
+      "fin": 1
+     },
+     "sortie": "<piece nom=\"26NOVO25 - Attestation de visite\" page=\"1\">\n[page illisible ou sans texte : image ou scan] [illisible : type de fichier non géré (.doc)]\n</piece>",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.00020041700918227434
+    },
+    {
+     "n": 7,
+     "outil": "chercher",
+     "entree": {
+      "texte": "Qualifelec"
+     },
+     "sortie": "Aucun résultat.",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.0106637499993667
+    },
+    {
+     "n": 8,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "26NOVO25 - CCAP",
+      "debut": 6,
+      "fin": 10
+     },
+     "sortie": "<piece nom=\"26NOVO25 - CCAP\" page=\"6\">\nConsultation n° : CS26NOVO25 \nPage 6 sur 19\nle sous-traitant à l'exécution du service public, en même temps que sa demande d'acceptation, sous peine \nde refus dudit sous-traitant. \n4.2 - Modalités de contrôle et de sanction \nLe titulaire informe les usagers de…",
+     "jetons_entree": 5258,
+     "jetons_sortie": 257,
+     "jetons_cache_lus": 16839,
+     "cout_usd": 0.0173979,
+     "duree_s": 2.086597375047859
+    },
+    {
+     "n": 9,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "26NOVO25 - CCAP",
+      "debut": 17,
+      "fin": 19
+     },
+     "sortie": "<piece nom=\"26NOVO25 - CCAP\" page=\"17\">\nConsultation n° : CS26NOVO25 \nPage 17 sur 19\nla malfaçon signalée et prendront en compte les délais d’organisation et d’approvisionnement nécessaires. \nEn tout état de cause ce délai ne peut être supérieur à quatre-vingt-dix (90) jours calendaires à compter…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 5.82499778829515e-05
+    },
+    {
+     "n": 10,
+     "outil": "chercher",
+     "entree": {
+      "texte": "qualification exigée"
+     },
+     "sortie": "<piece nom=\"CCTP Lot N°1 ELEC-IndA\" page=\"130\">\nueur pour ce type de matériel. Le fabricant devra pouvoir fournir sur demande le dossier complet de qualification attestant de la conformité à ces normes. Par ailleurs les performances annoncées devront être justifiées par des homologations de laborat…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.014484166982583702
+    },
+    {
+     "n": 11,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "CCTP Lot N°1 ELEC-IndA",
+      "debut": 10,
+      "fin": 12
+     },
+     "sortie": "<piece nom=\"CCTP Lot N°1 ELEC-IndA\" page=\"10\">\nHOPITAL NOVO – SITE PONTOISE\nCONSTRUCTION CENTRALE GROUPES ELECTROGENE\nDCE / CCTP: LOT N°01 ELEC   3\nBIM Ingénierie,  21, Avenue Edouard Belin 92 500 Rueil Malmaison – Siret : [SIRET masqué] – [e-mail masqué] -  Tél [téléphone masqué] – Fax : [téléphon…",
+     "jetons_entree": 12419,
+     "jetons_sortie": 142,
+     "jetons_cache_lus": 22095,
+     "cout_usd": 0.034676,
+     "duree_s": 1.9246097499271855
+    },
+    {
+     "n": 12,
+     "outil": "chercher_references",
+     "entree": {
+      "sujet": "groupes électrogènes poste HT-BT distribution de sécurité hôpital"
+     },
+     "sortie": "- Rénovation électrique du groupe scolaire Jules Ferry (Ville de Vitry-sur-Seine, 2025, 285000 €) : Remplacement des tableaux, passage à l'éclairage LED et mise en conformité de 14 classes, travaux réalisés pendant les vacances d'été.\n- Électricité de la construction du gymnase du collège Pablo Ner…",
+     "jetons_entree": 4106,
+     "jetons_sortie": 544,
+     "jetons_cache_lus": 34512,
+     "cout_usd": 0.0191552,
+     "duree_s": 4.478328083001543
+    },
+    {
+     "n": 13,
+     "outil": "calculer_delai",
+     "entree": {
+      "date_iso": "2026-12-08"
+     },
+     "sortie": "12 jours entre le 2026-11-26 (date de référence) et le 2026-12-08",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 3.666698466986418e-05
+    },
+    {
+     "n": 14,
+     "outil": "calculer_delai",
+     "entree": {
+      "date_iso": "2027-01-05"
+     },
+     "sortie": "40 jours entre le 2026-11-26 (date de référence) et le 2027-01-05",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.2958014849573374e-05
+    },
+    {
+     "n": 15,
+     "outil": "verifier_acheteur",
+     "entree": {
+      "nom_ou_siren": "269 500 153 00011"
+     },
+     "sortie": "HOPITAL NOVO (SIREN [SIREN masqué], nature juridique 7364, commune PONTOISE)",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.862584832997527
+    },
+    {
+     "n": 16,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Qualification minimale exigée : E3 – Classe 4 (l'entreprise n'a que Qualifelec E2)",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "CCTP Lot N°1 ELEC-IndA",
+      "page": 11,
+      "citation": "La qualification des entreprises soumissionnaires devra être au minimum : E3 – Classe 4 suivant CCAP."
+     },
+     "sortie": "Exigence notée (1 au total).",
+     "jetons_entree": 1072,
+     "jetons_sortie": 2001,
+     "jetons_cache_lus": 38616,
+     "cout_usd": 0.026550599999999997,
+     "duree_s": 10.171370458090678
+    },
+    {
+     "n": 17,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Liste de références équivalentes (postes HT-BT, distributions de sécurité) à fournir dans le mémoire technique",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "CCTP Lot N°1 ELEC-IndA",
+      "page": 11,
+      "citation": "Les entreprises devront fournir une liste de référence équivalente dans leur mémoire technique, notamment en ce qui concerne les postes HT-BT et les distributions de sécurité."
+     },
+     "sortie": "Exigence notée (2 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 4.795799031853676e-05
+    },
+    {
+     "n": 18,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Visite sur site obligatoire (8 ou 15 décembre 2026 à 10h) avec attestation de visite",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "26NOVO25 - RC",
+      "page": 7,
+      "citation": "DATE DE VISITE : mardi 08 décembre 2026 ou mardi 15 décembre 2026 à 10H00"
+     },
+     "sortie": "Exigence notée (3 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 2.62079993262887e-05
+    },
+    {
+     "n": 19,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Attestations d'assurance responsabilité civile et professionnelle à fournir avec la candidature",
+      "type": "piece",
+      "eliminatoire": true,
+      "piece": "26NOVO25 - RC",
+      "page": 6,
+      "citation": "Autres : Attestations d’Assurance Responsabilité Civile + d’Assurance Professionnelle"
+     },
+     "sortie": "Exigence notée (4 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.2999982573091984e-05
+    },
+    {
+     "n": 20,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Mémoire technique et organisationnel exigé dans l'offre",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "26NOVO25 - RC",
+      "page": 7,
+      "citation": "Un mémoire technique et organisationnel du soumissionnaire conforme aux exigences du CCTP et aux critères d’évaluation du présent marché"
+     },
+     "sortie": "Exigence notée (5 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.2083968613296747e-05
+    },
+    {
+     "n": 21,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Attestation d'assurance décennale à produire par le candidat retenu sous 10 jours",
+      "type": "piece",
+      "eliminatoire": true,
+      "piece": "26NOVO25 - RC",
+      "page": 10,
+      "citation": "Une attestation d'assurance décennale devra également être produite dans le même délai."
+     },
+     "sortie": "Exigence notée (6 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 2.1625019144266844e-05
+    },
+    {
+     "n": 22,
+     "outil": "noter_date",
+     "entree": {
+      "nature": "remise",
+      "date": "2027-01-05T12:00:00",
+      "piece": "26NOVO25 - RC",
+      "page": 1,
+      "citation": "mardi 05 janvier 2027 à 12h00"
+     },
+     "sortie": "Date notée (1 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 3.0333001632243395e-05
+    },
+    {
+     "n": 23,
+     "outil": "noter_date",
+     "entree": {
+      "nature": "visite",
+      "date": "2026-12-08T10:00:00",
+      "piece": "26NOVO25 - RC",
+      "page": 7,
+      "citation": "DATE DE VISITE : mardi 08 décembre 2026 ou mardi 15 décembre 2026 à 10H00"
+     },
+     "sortie": "Date notée (2 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.154094934463501e-05
+    },
+    {
+     "n": 24,
+     "outil": "noter_critere",
+     "entree": {
+      "texte": "Valeur technique 60 % (structure de l'organisation 20 %, valeur technique et méthodologique 30 %, environnement-hygiène-sécurité 10 %) ; Prix 40 %"
+     },
+     "sortie": "Critère noté (1 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 7.874972652643919e-06
+    },
+    {
+     "n": 25,
+     "outil": "terminer",
+     "entree": {
+      "decision": "no-go",
+      "raisons": [
+       "Le CCTP (art. 1.2.3, p. 11) exige une qualification minimale E3 – Classe 4. L'entreprise n'a que Qualifelec E2, donc elle est sous le niveau demandé. Ce point est éliminatoire.",
+       "Le CCTP demande une liste de références équivalentes, notamment sur les postes HT-BT et les distributions de sécurité. Les références de l'entreprise sont des travaux de rénovation scolaire, un gymnase et une alarme incendie d'hôpital. Aucune ne porte sur des groupes électrogènes, de la HT-BT ou de…",
+       "Le CCTP renvoie au CCAP pour cette qualification, mais le CCAP n'en parle pas (articles lus : 1 à 11 et 15 à 19, sans mention). Le niveau E3 – Classe 4 reste donc à faire confirmer auprès de l'acheteur.",
+       "La visite sur site est obligatoire, le 08/12/2026 (dans 12 jours) ou le 15/12/2026 à 10h. L'attestation de visite du DCE est illisible (fichier .doc non lu).",
+       "La remise des offres est fixée au 05/01/2027 à 12h, dans 40 jours. Les critères sont la valeur technique à 60 % et le prix à 40 %. Le marché est de 28 mois, avec des pénalités de retard non plafonnées.",
+       "Les assurances (responsabilité civile et décennale) sont en place. L'acheteur Hôpital NOVO est vérifié (SIREN [SIREN masqué]). Ces points ne compensent pas le manque de qualification."
+      ]
+     },
+     "sortie": "Analyse terminée.",
+     "jetons_entree": 2359,
+     "jetons_sortie": 722,
+     "jetons_cache_lus": 39686,
+     "cout_usd": 0.0170851,
+     "duree_s": 5.680214207968675
+    }
+   ],
+   "memoire": null
+  }
+ }
+}

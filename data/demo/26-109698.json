@@ -1,0 +1,1166 @@
+{
+ "idweb": "26-109698",
+ "exemple_invente": false,
+ "annonce": {
+  "idweb": "26-109698",
+  "objet": "Travaux de rénovation cuisines et brasserie pédagogiques du lycée SANTOS DUMONT à Saint-Cloud (92)",
+  "acheteur": "Région Ile de France",
+  "departements": [
+   "92"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-11-12",
+  "date_limite": "2026-12-18T17:00:00",
+  "descripteurs": [
+   "Cuisine (équipement)",
+   "Démolition",
+   "Electricité (travaux)",
+   "Plomberie (travaux)",
+   "Chauffage (travaux)"
+  ],
+  "lots": [
+   {
+    "numero": null,
+    "intitule": "lot 1 Travaux tous corps d’état",
+    "montant_estime": null
+   },
+   {
+    "numero": null,
+    "intitule": "lot 2 Equipements de cuisine",
+    "montant_estime": null
+   }
+  ],
+  "lien_consultation": "https://marches.maximilien.fr/entreprise/consultation/949899?orgAcronyme=t5y",
+  "montant_estime": null,
+  "annonces_liees": []
+ },
+ "methode": "fixe",
+ "decision_attendue": "no-go",
+ "analyses": {
+  "fixe": {
+   "methode": "fixe",
+   "analyse": {
+    "idweb": "26-109698",
+    "decision": "a_verifier",
+    "decision_agent": "a_verifier",
+    "raisons": [
+     "Points favorables : Volta Bièvre a Qualifelec E2, une décennale et une RC pro, intervient en Île-de-France (92) et fait de la rénovation électrique de bâtiments publics. Son chiffre d'affaires est de 3,2 M€ et aucun minimum n'est exigé.",
+     "Bloquant en solo : le lot 1 est tous corps d'état et exige en plus de Qualifelec E2 une série de Qualibat (1112, 2111, 3511, 4112, 4312, 6111, 6311, 5112, 5312). L'entreprise n'en a aucun, et le lot 2 demande Qualibat 9123. Une réponse n'est envisageable qu'en cotraitance avec un mandataire tous corps d'état ; il faut le trouver et vérifier que le groupement est accepté. Le RC demande que chaque membre fournisse tous les documents de candidature.",
+     "Niveau de qualification : le CCTP lot 1 (p.79) exige Qualifelec « E2.2 » minimum, alors que le profil indique « E2 ». Il faut vérifier sur le certificat que le niveau E2.2 est atteint.",
+     "Visite obligatoire, attestation à joindre sous peine d'élimination : sessions des 24 et 26/11/2026 à 14h et le 07/12/2026, sur rendez-vous (M. Bonnard). Anomalie : le RC est daté « modifié 30.11.2026 », après la date de référence du 12/11/2026. Il faut vérifier la version en vigueur et les sessions encore ouvertes.",
+     "Montant : le RICT indique 2 000 000 € de travaux prévisionnels pour l'ensemble, au-dessus du plafond visé de 1,5 M€. La part électrique cotraitée serait plus faible, à vérifier dans le DPGF. Les références similaires en ERP, notamment en cuisines, sont à confirmer.",
+     "Remise : 18/12/2026 à 17h00 sur Maximilien, questions jusqu'au 09/12/2026 (calculé, heure non précisée). L'annexe I mentionne encore le COVID, probablement obsolète. Aucune instruction parasite dans les pièces."
+    ],
+    "exigences": [
+     {
+      "texte": "Visite sur site obligatoire, uniquement sur rendez-vous préalable.",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 5,
+      "citation": "VISITE OBLIGATOIRE et uniquement sur rendez-vous",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "L'attestation de visite doit être insérée dans l'offre, sous peine d'élimination.",
+      "type": "piece",
+      "eliminatoire": true,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 5,
+      "citation": "La réalisation de la visite sur site donne lieu à la délivrance d’une attestation que le candidat insèrera, sous peine d’élimination, dans son offre.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Lot 1 : qualifications Qualibat 1112, 2111, 3511, 4112, 4312, 6111, 6311, 5112, 5312 ou équivalent (équivalence à démontrer) : absentes du profil, groupement nécessaire.",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 6,
+      "citation": "LOT 1 : QUALIBAT 1112, 2111, 3511, 4112, 4312, 6111, 6311, 5112, 5312 OU équivalent",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Lot 1 : qualification Qualifelec E2 ou équivalent (équivalence à démontrer).",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 6,
+      "citation": "QUALIFELEC  E2 OU équivalent",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Lot 2 : qualification Qualibat 9123 ou équivalent.",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 6,
+      "citation": "LOT 2 : Qualibat 9123 OU équivalent",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Le certificat Qualifelec doit être joint à l'appui de la soumission (CCTP lot 1).",
+      "type": "piece",
+      "eliminatoire": true,
+      "piece": "2601043-01_CCTP",
+      "page": 79,
+      "citation": "L'entrepreneur joindra à l'appui de sa soumission un certificat QUALIFELEC.",
+      "citation_verifiee": true,
+      "couverte_par_profil": true
+     },
+     {
+      "texte": "Qualification Qualifelec minimum E2.2 exigée par le CCTP lot 1 (le profil indique E2 sans le niveau).",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601043-01_CCTP",
+      "page": 79,
+      "citation": "La qualification minimum sera E2.2.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Références : liste des principaux travaux des 3 derniers exercices, notamment en ERP, similaires au marché.",
+      "type": "technique",
+      "eliminatoire": true,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 6,
+      "citation": "Liste des principaux travaux exécutés sur les 3 derniers exercices, notamment dans des Etablissements Recevant du Public",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Inscription à un registre du commerce (récépissé de déclaration d'activité).",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 6,
+      "citation": "Inscription sur un registre du commerce (fournir un récépissé de déclaration d’activité)",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Chiffre d'affaires annuel général sur les 3 derniers exercices (aucun minimum chiffré indiqué).",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 6,
+      "citation": "Chiffre d’affaires annuel général sur les 3 derniers exercices",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Effectifs moyens annuels sur les 3 derniers exercices (aucun minimum chiffré indiqué).",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 6,
+      "citation": "Effectifs moyens annuels sur les 3 derniers exercices",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Lettre de candidature (DC1) comprenant la déclaration sur l'honneur.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 6,
+      "citation": "la lettre de candidature dûment remplie (sur le modèle figurant dans le formulaire DC 1)",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Acte d'engagement complété.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 7,
+      "citation": "Acte d’engagement complété",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Décomposition du prix global et forfaitaire (DPGF) complétée.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 7,
+      "citation": "Décomposition du prix global et forfaitaire (DPGF) complétée",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Cadre de mémoire technique complété selon le modèle joint.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 7,
+      "citation": "Cadre de mémoire technique établi conformément au modèle joint en veillant à compléter l’ensemble",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Remise des plis obligatoirement par voie électronique (Maximilien).",
+      "type": "administratif",
+      "eliminatoire": true,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 9,
+      "citation": "Les documents relatifs à la candidature et les documents relatifs à l’offre doivent être transmis obligatoirement par voie électronique.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Validité des offres : 6 mois minimum à compter de la date limite.",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 7,
+      "citation": "Délai minimum de validité des offres : 6 mois à compter de la date limite de réception des offres.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Variantes interdites.",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 4,
+      "citation": "les variantes sont interdites",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Une seule offre par lot (pas de double candidature seul/groupement), sous peine d'élimination de toutes les offres.",
+      "type": "administratif",
+      "eliminatoire": true,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 5,
+      "citation": "NON sous peine d’élimination de toutes les offres",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "En groupement conjoint, le mandataire est solidaire des membres (CCAP).",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "2601043_CCAP",
+      "page": 4,
+      "citation": "En cas de groupement conjoint le mandataire devra être solidaire de chacun des membres du groupement",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Planning détaillé ne dépassant pas le délai global de 26,5 semaines (fin au plus tard le 1er octobre 2027).",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 8,
+      "citation": "Attention ce planning ne pourra pas dépasser le délai global d’exécution fixé à 26,5",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Note éliminatoire : offre sous la moyenne sur la valeur technique éliminée.",
+      "type": "critere",
+      "eliminatoire": true,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 8,
+      "citation": "Note éliminatoire : Toute offre n’obtenant pas la moyenne sur la note brute du critère valeur technique sera éliminée.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Attributaire : attestation d'assurance de responsabilité décennale (et assurances du cahier des charges).",
+      "type": "piece",
+      "eliminatoire": true,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 10,
+      "citation": "l’attestation d’assurance de responsabilité obligatoire prévue à l’article L.243-2 du code des assurances",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Attributaire : attestation de vigilance URSSAF de moins de 6 mois, renouvelée tous les 6 mois.",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 10,
+      "citation": "Ce certificat doit dater de moins de 6 mois et doit être fourni tous les 6 mois au cours de l’exécution du marché",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Retenue de garantie de 5 % sur chaque acompte.",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 4,
+      "citation": "une retenue de garantie de 5% sera prélevée sur le montant de chaque acompte.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     }
+    ],
+    "dates": [
+     {
+      "nature": "remise",
+      "date": "2026-12-18T17:00:00",
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 1,
+      "citation": "Date et heure limites de remise des plis : 18/12/2026 – 17h00",
+      "citation_verifiee": true
+     },
+     {
+      "nature": "visite",
+      "date": "2026-11-24T14:00:00",
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 5,
+      "citation": "Mardi 24 novembre à partir de 14h00 et Jeudi 26 novembre à partir de 14h00",
+      "citation_verifiee": false
+     },
+     {
+      "nature": "visite",
+      "date": "2026-11-26T14:00:00",
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 5,
+      "citation": "Mardi 24 novembre à partir de 14h00 et Jeudi 26 novembre à partir de 14h00",
+      "citation_verifiee": false
+     },
+     {
+      "nature": "visite",
+      "date": "2026-12-07T00:00:00",
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 5,
+      "citation": "Une 3ème session de visite sera possible LE LUNDI 7 DECEMBRE 2026",
+      "citation_verifiee": true
+     },
+     {
+      "nature": "questions",
+      "date": "2026-12-09T17:00:00",
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 5,
+      "citation": "jusqu’à 9 jours avant la date limite de remise des offres",
+      "citation_verifiee": false
+     },
+     {
+      "nature": "autre",
+      "date": "2027-05-03T00:00:00",
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 4,
+      "citation": "Date prévisionnelle de démarrage des travaux effectifs : 3 mai 2027",
+      "citation_verifiee": true
+     }
+    ],
+    "criteres": [
+     "Prix : 60 % (analyse du cadre de décomposition du prix global et forfaitaire)",
+     "Valeur technique : 35 % (organisation du chantier 65 points ; planning détaillé 35 points) ; note éliminatoire si moins de la moyenne",
+     "Qualité environnementale : 5 % (mesures de protection de l'environnement, gestion, tri et valorisation des déchets)"
+    ],
+    "pieces_illisibles": [
+     "2601043-01_cadre_MT (page 1)",
+     "2601043-02_cadre_MT (page 1)",
+     "2601043-01_CDPGF (page 1)",
+     "2601043-02_CDPGF _BAT_A modifié 26.11.2026 (page 1)",
+     "2601043-02_CDPGF_BAT_ R modifié 25.11.2026 (page 1)",
+     "DAT_amiante_ Bat. A (page 46)",
+     "DAT_amiante_ Bat. A (page 47)",
+     "DAT_amiante_ Bat. A (page 48)",
+     "DAT_amiante_ Bat. A (page 49)",
+     "DAT_amiante_ Bat. A (page 60)",
+     "DAT_amiante_ Bat. A (page 61)",
+     "DAT_amiante_ Bat. A (page 62)",
+     "DAT_amiante_ Bat. A (page 63)",
+     "DAT_amiante_ Bat. A (page 64)",
+     "DAT_amiante_ Bat. A (page 65)",
+     "DAT_amiante_ Bat. A (page 66)",
+     "DAT_amiante_Bat. R (page 18)",
+     "DAT_amiante_Bat. R (page 19)",
+     "DAT_amiante_Bat. R (page 20)",
+     "DAT_amiante_Bat. R (page 21)",
+     "DAT_amiante_Bat. R (page 26)",
+     "DAT_Plomb_Bat_A (page 90)",
+     "DAT_Plomb_Bat_A (page 91)",
+     "DAT_Plomb_Bat_A (page 92)",
+     "DAT_Plomb_Bat_A (page 93)",
+     "DAT_Plomb_Bat_A (page 94)",
+     "DAT_Plomb_Bat_A (page 95)",
+     "DAT_Plomb_Bat_A (page 96)",
+     "DAT_Plomb_Bat_A (page 97)",
+     "DAT_Plomb_Bat_R (page 25)",
+     "DAT_Plomb_Bat_R_Toitures (page 1)",
+     "D1 - DETAIL BAR RESTAURANT - 25EME (page 1)",
+     "D2 - DETAIL BAR RESTAURANT - 25EME (page 1)",
+     "A_Plan_masse (page 1)",
+     "Bât_A_Façade_arrière (page 1)",
+     "Bât_A_rdc-bas (page 1)",
+     "Bât_R_Façade_1 (page 1)",
+     "Bât_R_Façade_2 (page 1)",
+     "Bât_R_Façade_3 (page 1)",
+     "Bât_R_Façade_4 (page 1)",
+     "Bât_R_Façade_5 (page 1)",
+     "Bât_R_RdC (page 1)",
+     "Bât_R_Toiture (page 1)"
+    ],
+    "partiel": false,
+    "alertes": [
+     "Éliminatoire à vérifier à la main : « Visite sur site obligatoire, uniquement sur rendez-vous préalable. » (2601043_RC modifié 30.11.2026 p.5) : visite obligatoire sans date à venir vérifiée.",
+     "Éliminatoire à vérifier à la main : « L'attestation de visite doit être insérée dans l'offre, sous peine d'élimination. » (2601043_RC modifié 30.11.2026 p.5) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Lot 1 : qualifications Qualibat 1112, 2111, 3511, 4112, 4312, 6111, 6311, 5112, 5312 ou équivalent (équivalence à démontrer) : absentes du profil, groupement nécessaire. » (2601043_RC modifié 30.11.2026 p.6) : qualibat absente du profil, mais un équivalent est accepté.",
+     "Éliminatoire à vérifier à la main : « Lot 1 : qualification Qualifelec E2 ou équivalent (équivalence à démontrer). » (2601043_RC modifié 30.11.2026 p.6) : qualifelec au profil, mais la citation contient plusieurs demandes ou un choix.",
+     "Éliminatoire à vérifier à la main : « Lot 2 : qualification Qualibat 9123 ou équivalent. » (2601043_RC modifié 30.11.2026 p.6) : qualibat absente du profil, mais un équivalent est accepté.",
+     "Éliminatoire à vérifier à la main : « Qualification Qualifelec minimum E2.2 exigée par le CCTP lot 1 (le profil indique E2 sans le niveau). » (2601043-01_CCTP p.79) : qualifelec au profil, mais le niveau ou l'ancienneté demandés ne sont pas au profil.",
+     "Éliminatoire à vérifier à la main : « Références : liste des principaux travaux des 3 derniers exercices, notamment en ERP, similaires au marché. » (2601043_RC modifié 30.11.2026 p.6) : aucune règle du code ne s'applique.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Chiffre d'affaires annuel général sur les 3 derniers exercices (aucun minimum chiffré indiqué). » (2601043_RC modifié 30.11.2026 p.6) : chiffre d'affaires demandé sans montant lisible.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Effectifs moyens annuels sur les 3 derniers exercices (aucun minimum chiffré indiqué). » (2601043_RC modifié 30.11.2026 p.6) : effectif demandé sans nombre lisible.",
+     "Éliminatoire à vérifier à la main : « Remise des plis obligatoirement par voie électronique (Maximilien). » (2601043_RC modifié 30.11.2026 p.9) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Une seule offre par lot (pas de double candidature seul/groupement), sous peine d'élimination de toutes les offres. » (2601043_RC modifié 30.11.2026 p.5) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Note éliminatoire : offre sous la moyenne sur la valeur technique éliminée. » (2601043_RC modifié 30.11.2026 p.8) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Attributaire : attestation d'assurance de responsabilité décennale (et assurances du cahier des charges). » (2601043_RC modifié 30.11.2026 p.10) : assurance décennale au profil, mais seul le texte de l'agent le dit, pas la citation.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Retenue de garantie de 5 % sur chaque acompte. » (2601043_RC modifié 30.11.2026 p.4) : aucune règle du code ne s'applique.",
+     "Page(s) illisible(s), à lire par une personne : Bât_A_rdc-bas (page 1), Bât_R_RdC (page 1), Bât_R_Toiture (page 1).",
+     "La date « visite » du 24/11/2026 (2601043_RC modifié 30.11.2026 p.5) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+     "La date « visite » du 26/11/2026 (2601043_RC modifié 30.11.2026 p.5) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+     "La date « questions » du 09/12/2026 (2601043_RC modifié 30.11.2026 p.5) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+     "Pages scannées non lues dans le 2601043-01_cadre_MT : p. 1.",
+     "Pages scannées non lues dans le 2601043-02_cadre_MT : p. 1.",
+     "Pages scannées non lues dans le 2601043-01_CDPGF : p. 1.",
+     "Pages scannées non lues dans le 2601043-02_CDPGF _BAT_A modifié 26.11.2026 : p. 1.",
+     "Pages scannées non lues dans le 2601043-02_CDPGF_BAT_ R modifié 25.11.2026 : p. 1.",
+     "Pages non lues (plans/annexes graphiques) : D1 - DETAIL BAR RESTAURANT - 25EME (page 1), D2 - DETAIL BAR RESTAURANT - 25EME (page 1), A_Plan_masse (page 1), Bât_A_Façade_arrière (page 1), Bât_R_Façade_1 (page 1), Bât_R_Façade_2 (page 1), Bât_R_Façade_3 (page 1), Bât_R_Façade_4 (page 1), Bât_R_Façade_5 (page 1).",
+     "Pages non lues (pièces non identifiées, en partie lisibles) : DAT_amiante_ Bat. A (page 46), DAT_amiante_ Bat. A (page 47), DAT_amiante_ Bat. A (page 48), DAT_amiante_ Bat. A (page 49), DAT_amiante_ Bat. A (page 60), DAT_amiante_ Bat. A (page 61), DAT_amiante_ Bat. A (page 62), DAT_amiante_ Bat. A (page 63), DAT_amiante_ Bat. A (page 64), DAT_amiante_ Bat. A (page 65), DAT_amiante_ Bat. A (page 66), DAT_amiante_Bat. R (page 18), DAT_amiante_Bat. R (page 19), DAT_amiante_Bat. R (page 20), DAT_amiante_Bat. R (page 21), DAT_amiante_Bat. R (page 26), DAT_Plomb_Bat_A (page 90), DAT_Plomb_Bat_A (page 91), DAT_Plomb_Bat_A (page 92), DAT_Plomb_Bat_A (page 93), DAT_Plomb_Bat_A (page 94), DAT_Plomb_Bat_A (page 95), DAT_Plomb_Bat_A (page 96), DAT_Plomb_Bat_A (page 97), DAT_Plomb_Bat_R (page 25), DAT_Plomb_Bat_R_Toitures (page 1)."
+    ],
+    "alertes_niveau": [
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Visite sur site obligatoire, uniquement sur rendez-vous préalable. » (2601043_RC modifié 30.11.2026 p.5) : visite obligatoire sans date à venir vérifiée.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « L'attestation de visite doit être insérée dans l'offre, sous peine d'élimination. » (2601043_RC modifié 30.11.2026 p.5) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Lot 1 : qualifications Qualibat 1112, 2111, 3511, 4112, 4312, 6111, 6311, 5112, 5312 ou équivalent (équivalence à démontrer) : absentes du profil, groupement nécessaire. » (2601043_RC modifié 30.11.2026 p.6) : qualibat absente du profil, mais un équivalent est accepté.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Lot 1 : qualification Qualifelec E2 ou équivalent (équivalence à démontrer). » (2601043_RC modifié 30.11.2026 p.6) : qualifelec au profil, mais la citation contient plusieurs demandes ou un choix.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Lot 2 : qualification Qualibat 9123 ou équivalent. » (2601043_RC modifié 30.11.2026 p.6) : qualibat absente du profil, mais un équivalent est accepté.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Qualification Qualifelec minimum E2.2 exigée par le CCTP lot 1 (le profil indique E2 sans le niveau). » (2601043-01_CCTP p.79) : qualifelec au profil, mais le niveau ou l'ancienneté demandés ne sont pas au profil.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Références : liste des principaux travaux des 3 derniers exercices, notamment en ERP, similaires au marché. » (2601043_RC modifié 30.11.2026 p.6) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Exigence notée non éliminatoire par l'agent, à vérifier : « Chiffre d'affaires annuel général sur les 3 derniers exercices (aucun minimum chiffré indiqué). » (2601043_RC modifié 30.11.2026 p.6) : chiffre d'affaires demandé sans montant lisible.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Exigence notée non éliminatoire par l'agent, à vérifier : « Effectifs moyens annuels sur les 3 derniers exercices (aucun minimum chiffré indiqué). » (2601043_RC modifié 30.11.2026 p.6) : effectif demandé sans nombre lisible.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Remise des plis obligatoirement par voie électronique (Maximilien). » (2601043_RC modifié 30.11.2026 p.9) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Une seule offre par lot (pas de double candidature seul/groupement), sous peine d'élimination de toutes les offres. » (2601043_RC modifié 30.11.2026 p.5) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Note éliminatoire : offre sous la moyenne sur la valeur technique éliminée. » (2601043_RC modifié 30.11.2026 p.8) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Attributaire : attestation d'assurance de responsabilité décennale (et assurances du cahier des charges). » (2601043_RC modifié 30.11.2026 p.10) : assurance décennale au profil, mais seul le texte de l'agent le dit, pas la citation.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Exigence notée non éliminatoire par l'agent, à vérifier : « Retenue de garantie de 5 % sur chaque acompte. » (2601043_RC modifié 30.11.2026 p.4) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Page(s) illisible(s), à lire par une personne : Bât_A_rdc-bas (page 1), Bât_R_RdC (page 1), Bât_R_Toiture (page 1).",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "La date « visite » du 24/11/2026 (2601043_RC modifié 30.11.2026 p.5) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "La date « visite » du 26/11/2026 (2601043_RC modifié 30.11.2026 p.5) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "La date « questions » du 09/12/2026 (2601043_RC modifié 30.11.2026 p.5) n'a pas été retrouvée dans le dossier : elle n'est pas prise en compte.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 2601043-01_cadre_MT : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 2601043-02_cadre_MT : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 2601043-01_CDPGF : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 2601043-02_CDPGF _BAT_A modifié 26.11.2026 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 2601043-02_CDPGF_BAT_ R modifié 25.11.2026 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages non lues (plans/annexes graphiques) : D1 - DETAIL BAR RESTAURANT - 25EME (page 1), D2 - DETAIL BAR RESTAURANT - 25EME (page 1), A_Plan_masse (page 1), Bât_A_Façade_arrière (page 1), Bât_R_Façade_1 (page 1), Bât_R_Façade_2 (page 1), Bât_R_Façade_3 (page 1), Bât_R_Façade_4 (page 1), Bât_R_Façade_5 (page 1).",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages non lues (pièces non identifiées, en partie lisibles) : DAT_amiante_ Bat. A (page 46), DAT_amiante_ Bat. A (page 47), DAT_amiante_ Bat. A (page 48), DAT_amiante_ Bat. A (page 49), DAT_amiante_ Bat. A (page 60), DAT_amiante_ Bat. A (page 61), DAT_amiante_ Bat. A (page 62), DAT_amiante_ Bat. A (page 63), DAT_amiante_ Bat. A (page 64), DAT_amiante_ Bat. A (page 65), DAT_amiante_ Bat. A (page 66), DAT_amiante_Bat. R (page 18), DAT_amiante_Bat. R (page 19), DAT_amiante_Bat. R (page 20), DAT_amiante_Bat. R (page 21), DAT_amiante_Bat. R (page 26), DAT_Plomb_Bat_A (page 90), DAT_Plomb_Bat_A (page 91), DAT_Plomb_Bat_A (page 92), DAT_Plomb_Bat_A (page 93), DAT_Plomb_Bat_A (page 94), DAT_Plomb_Bat_A (page 95), DAT_Plomb_Bat_A (page 96), DAT_Plomb_Bat_A (page 97), DAT_Plomb_Bat_R (page 25), DAT_Plomb_Bat_R_Toitures (page 1).",
+      "niveau": "info",
+      "bloquante": false
+     }
+    ],
+    "nb_etapes": 2,
+    "cout_usd": 0.257592,
+    "duree_s": 73.6088531659916,
+    "modele": "claude-sonnet-5-5",
+    "date_reference": "2026-11-12",
+    "analyse_id": "404d8ef6310148529c1c35e13c0768ac"
+   },
+   "trace": {
+    "analyse_id": "404d8ef6310148529c1c35e13c0768ac",
+    "modele": "claude-sonnet-5-5",
+    "debut": "2026-11-30T13:35:39.376741+00:00",
+    "fin": "2026-11-30T13:36:52.984504+00:00",
+    "nb_etapes": 2,
+    "cout_usd": 0.257592,
+    "raison_arret": "termine",
+    "decision": "a_verifier"
+   },
+   "etapes": [
+    {
+     "n": 1,
+     "outil": "fixe_appel_1",
+     "entree": {
+      "pages": 15
+     },
+     "sortie": "{\"exigences\": [{\"texte\": \"Visite sur site obligatoire, uniquement sur rendez-vous préalable.\", \"type\": \"eliminatoire\", \"eliminatoire\": true, \"piece\": \"2601043_RC modifié 30.11.2026\", \"page\": 5, \"citation\": \"VISITE OBLIGATOIRE et uniquement sur rendez-vous\"}, {\"texte\": \"L'attestation de visite doit…",
+     "jetons_entree": 20138,
+     "jetons_sortie": 7192,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.112196,
+     "duree_s": 40.64917041599983
+    },
+    {
+     "n": 2,
+     "outil": "fixe_appel_2",
+     "entree": {
+      "pages": 14
+     },
+     "sortie": "{\"exigences\": [{\"texte\": \"Visite sur site obligatoire, uniquement sur rendez-vous préalable.\", \"type\": \"eliminatoire\", \"eliminatoire\": true, \"piece\": \"2601043_RC modifié 30.11.2026\", \"page\": 5, \"citation\": \"VISITE OBLIGATOIRE et uniquement sur rendez-vous\"}, {\"texte\": \"L'attestation de visite doit…",
+     "jetons_entree": 42723,
+     "jetons_sortie": 5995,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.145396,
+     "duree_s": 32.933647291967645
+    }
+   ],
+   "memoire": null
+  },
+  "agent": {
+   "methode": "agent",
+   "analyse": {
+    "idweb": "26-109698",
+    "decision": "a_verifier",
+    "decision_agent": "no-go",
+    "raisons": [
+     "Lot 1 (tous corps d'état) : le RC exige neuf qualifications Qualibat (1112, 2111, 3511, 4112, 4312, 6111, 6311, 5112, 5312) ou équivalent, en plus de Qualifelec E2. L'entreprise n'a aucune qualification Qualibat. Elle a seulement Qualifelec E2.",
+     "Lot 2 (équipements de cuisine) : Qualibat 9123 ou équivalent est exigé. L'entreprise ne l'a pas, et ce métier n'est pas le sien.",
+     "Ces conditions de participation sont éliminatoires. L'électricité n'est qu'une part du lot 1. Une réponse n'aurait de sens qu'en cotraitance ou en sous-traitance avec un mandataire qualifié.",
+     "Visite obligatoire sur rendez-vous : sessions les 24 et 26/11, puis le 07/12/2026. L'attestation de visite est à joindre à l'offre sous peine d'élimination. La date limite de remise est le 18/12/2026 à 17h00.",
+     "Critères : prix 60 %, valeur technique 35 % (note éliminatoire sous la moyenne), qualité environnementale 5 %. Références similaires en ERP demandées.",
+     "Aucune consigne suspecte n'a été trouvée dans les pages lues."
+    ],
+    "exigences": [
+     {
+      "texte": "Lot 1 : qualifications Qualibat 1112, 2111, 3511, 4112, 4312, 6111, 6311, 5112, 5312 ou équivalent (l'entreprise n'a aucune qualification Qualibat)",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 6,
+      "citation": "LOT 1 : QUALIBAT 1112, 2111, 3511, 4112, 4312, 6111, 6311, 5112, 5312 OU équivalent",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Lot 1 : Qualifelec E2 ou équivalent (l'entreprise la possède)",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 6,
+      "citation": "QUALIFELEC  E2 \nOU équivalent",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Lot 2 : qualification Qualibat 9123 ou équivalent (non détenue)",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 6,
+      "citation": "LOT 2 : Qualibat 9123 OU équivalent",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Visite sur site obligatoire sur rendez-vous, attestation à joindre à l'offre sous peine d'élimination",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 5,
+      "citation": "VISITE OBLIGATOIRE et uniquement sur rendez-vous",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Références : liste des principaux travaux des 3 derniers exercices, notamment en ERP, similaires au marché",
+      "type": "piece",
+      "eliminatoire": true,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 6,
+      "citation": "Ces références devront \nêtre similaires aux travaux du présent marché ;",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Note éliminatoire : offre sans la moyenne sur la valeur technique éliminée",
+      "type": "critere",
+      "eliminatoire": true,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 8,
+      "citation": "Toute offre n’obtenant pas la moyenne sur la note brute du critère valeur technique sera \néliminée.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     }
+    ],
+    "dates": [
+     {
+      "nature": "remise",
+      "date": "2026-12-18T17:00:00",
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 1,
+      "citation": "Date et heure limites de remise des plis : 18/12/2026 – 17h00",
+      "citation_verifiee": true
+     },
+     {
+      "nature": "visite",
+      "date": "2026-12-07T14:00:00",
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 5,
+      "citation": "Une 3ème session de visite sera possible LE LUNDI 7 DECEMBRE 2026",
+      "citation_verifiee": true
+     }
+    ],
+    "criteres": [
+     "Prix 60 % ; valeur technique 35 % (organisation du chantier 65 pts, planning 35 pts ; note éliminatoire sous la moyenne) ; qualité environnementale 5 %"
+    ],
+    "pieces_illisibles": [
+     "2601043-01_cadre_MT (page 1)",
+     "2601043-02_cadre_MT (page 1)",
+     "2601043-01_CDPGF (page 1)",
+     "2601043-02_CDPGF _BAT_A modifié 26.11.2026 (page 1)",
+     "2601043-02_CDPGF_BAT_ R modifié 25.11.2026 (page 1)",
+     "DAT_amiante_ Bat. A (page 46)",
+     "DAT_amiante_ Bat. A (page 47)",
+     "DAT_amiante_ Bat. A (page 48)",
+     "DAT_amiante_ Bat. A (page 49)",
+     "DAT_amiante_ Bat. A (page 60)",
+     "DAT_amiante_ Bat. A (page 61)",
+     "DAT_amiante_ Bat. A (page 62)",
+     "DAT_amiante_ Bat. A (page 63)",
+     "DAT_amiante_ Bat. A (page 64)",
+     "DAT_amiante_ Bat. A (page 65)",
+     "DAT_amiante_ Bat. A (page 66)",
+     "DAT_amiante_Bat. R (page 18)",
+     "DAT_amiante_Bat. R (page 19)",
+     "DAT_amiante_Bat. R (page 20)",
+     "DAT_amiante_Bat. R (page 21)",
+     "DAT_amiante_Bat. R (page 26)",
+     "DAT_Plomb_Bat_A (page 90)",
+     "DAT_Plomb_Bat_A (page 91)",
+     "DAT_Plomb_Bat_A (page 92)",
+     "DAT_Plomb_Bat_A (page 93)",
+     "DAT_Plomb_Bat_A (page 94)",
+     "DAT_Plomb_Bat_A (page 95)",
+     "DAT_Plomb_Bat_A (page 96)",
+     "DAT_Plomb_Bat_A (page 97)",
+     "DAT_Plomb_Bat_R (page 25)",
+     "DAT_Plomb_Bat_R_Toitures (page 1)",
+     "D1 - DETAIL BAR RESTAURANT - 25EME (page 1)",
+     "D2 - DETAIL BAR RESTAURANT - 25EME (page 1)",
+     "A_Plan_masse (page 1)",
+     "Bât_A_Façade_arrière (page 1)",
+     "Bât_A_rdc-bas (page 1)",
+     "Bât_R_Façade_1 (page 1)",
+     "Bât_R_Façade_2 (page 1)",
+     "Bât_R_Façade_3 (page 1)",
+     "Bât_R_Façade_4 (page 1)",
+     "Bât_R_Façade_5 (page 1)",
+     "Bât_R_RdC (page 1)",
+     "Bât_R_Toiture (page 1)"
+    ],
+    "partiel": false,
+    "alertes": [
+     "Décision de l'agent « no-go » remplacée par « a_verifier » par les contrôles du code.",
+     "Éliminatoire à vérifier à la main : « Lot 1 : qualifications Qualibat 1112, 2111, 3511, 4112, 4312, 6111, 6311, 5112, 5312 ou équivalent (l'entreprise n'a aucune qualification Qualibat) » (2601043_RC modifié 30.11.2026 p.6) : qualibat absente du profil, mais un équivalent est accepté.",
+     "Éliminatoire à vérifier à la main : « Lot 1 : Qualifelec E2 ou équivalent (l'entreprise la possède) » (2601043_RC modifié 30.11.2026 p.6) : qualifelec au profil, mais la citation contient plusieurs demandes ou un choix.",
+     "Éliminatoire à vérifier à la main : « Lot 2 : qualification Qualibat 9123 ou équivalent (non détenue) » (2601043_RC modifié 30.11.2026 p.6) : qualibat absente du profil, mais un équivalent est accepté.",
+     "Éliminatoire à vérifier à la main : « Visite sur site obligatoire sur rendez-vous, attestation à joindre à l'offre sous peine d'élimination » (2601043_RC modifié 30.11.2026 p.5) : visite obligatoire sans date à venir vérifiée.",
+     "Éliminatoire à vérifier à la main : « Références : liste des principaux travaux des 3 derniers exercices, notamment en ERP, similaires au marché » (2601043_RC modifié 30.11.2026 p.6) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Note éliminatoire : offre sans la moyenne sur la valeur technique éliminée » (2601043_RC modifié 30.11.2026 p.8) : aucune règle du code ne s'applique.",
+     "Page(s) illisible(s), à lire par une personne : Bât_A_rdc-bas (page 1), Bât_R_RdC (page 1), Bât_R_Toiture (page 1).",
+     "Pages scannées non lues dans le 2601043-01_cadre_MT : p. 1.",
+     "Pages scannées non lues dans le 2601043-02_cadre_MT : p. 1.",
+     "Pages scannées non lues dans le 2601043-01_CDPGF : p. 1.",
+     "Pages scannées non lues dans le 2601043-02_CDPGF _BAT_A modifié 26.11.2026 : p. 1.",
+     "Pages scannées non lues dans le 2601043-02_CDPGF_BAT_ R modifié 25.11.2026 : p. 1.",
+     "Pages non lues (plans/annexes graphiques) : D1 - DETAIL BAR RESTAURANT - 25EME (page 1), D2 - DETAIL BAR RESTAURANT - 25EME (page 1), A_Plan_masse (page 1), Bât_A_Façade_arrière (page 1), Bât_R_Façade_1 (page 1), Bât_R_Façade_2 (page 1), Bât_R_Façade_3 (page 1), Bât_R_Façade_4 (page 1), Bât_R_Façade_5 (page 1).",
+     "Pages non lues (pièces non identifiées, en partie lisibles) : DAT_amiante_ Bat. A (page 46), DAT_amiante_ Bat. A (page 47), DAT_amiante_ Bat. A (page 48), DAT_amiante_ Bat. A (page 49), DAT_amiante_ Bat. A (page 60), DAT_amiante_ Bat. A (page 61), DAT_amiante_ Bat. A (page 62), DAT_amiante_ Bat. A (page 63), DAT_amiante_ Bat. A (page 64), DAT_amiante_ Bat. A (page 65), DAT_amiante_ Bat. A (page 66), DAT_amiante_Bat. R (page 18), DAT_amiante_Bat. R (page 19), DAT_amiante_Bat. R (page 20), DAT_amiante_Bat. R (page 21), DAT_amiante_Bat. R (page 26), DAT_Plomb_Bat_A (page 90), DAT_Plomb_Bat_A (page 91), DAT_Plomb_Bat_A (page 92), DAT_Plomb_Bat_A (page 93), DAT_Plomb_Bat_A (page 94), DAT_Plomb_Bat_A (page 95), DAT_Plomb_Bat_A (page 96), DAT_Plomb_Bat_A (page 97), DAT_Plomb_Bat_R (page 25), DAT_Plomb_Bat_R_Toitures (page 1)."
+    ],
+    "alertes_niveau": [
+     {
+      "texte": "Décision de l'agent « no-go » remplacée par « a_verifier » par les contrôles du code.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Lot 1 : qualifications Qualibat 1112, 2111, 3511, 4112, 4312, 6111, 6311, 5112, 5312 ou équivalent (l'entreprise n'a aucune qualification Qualibat) » (2601043_RC modifié 30.11.2026 p.6) : qualibat absente du profil, mais un équivalent est accepté.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Lot 1 : Qualifelec E2 ou équivalent (l'entreprise la possède) » (2601043_RC modifié 30.11.2026 p.6) : qualifelec au profil, mais la citation contient plusieurs demandes ou un choix.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Lot 2 : qualification Qualibat 9123 ou équivalent (non détenue) » (2601043_RC modifié 30.11.2026 p.6) : qualibat absente du profil, mais un équivalent est accepté.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Visite sur site obligatoire sur rendez-vous, attestation à joindre à l'offre sous peine d'élimination » (2601043_RC modifié 30.11.2026 p.5) : visite obligatoire sans date à venir vérifiée.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Références : liste des principaux travaux des 3 derniers exercices, notamment en ERP, similaires au marché » (2601043_RC modifié 30.11.2026 p.6) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Note éliminatoire : offre sans la moyenne sur la valeur technique éliminée » (2601043_RC modifié 30.11.2026 p.8) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Page(s) illisible(s), à lire par une personne : Bât_A_rdc-bas (page 1), Bât_R_RdC (page 1), Bât_R_Toiture (page 1).",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Pages scannées non lues dans le 2601043-01_cadre_MT : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 2601043-02_cadre_MT : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 2601043-01_CDPGF : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 2601043-02_CDPGF _BAT_A modifié 26.11.2026 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 2601043-02_CDPGF_BAT_ R modifié 25.11.2026 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages non lues (plans/annexes graphiques) : D1 - DETAIL BAR RESTAURANT - 25EME (page 1), D2 - DETAIL BAR RESTAURANT - 25EME (page 1), A_Plan_masse (page 1), Bât_A_Façade_arrière (page 1), Bât_R_Façade_1 (page 1), Bât_R_Façade_2 (page 1), Bât_R_Façade_3 (page 1), Bât_R_Façade_4 (page 1), Bât_R_Façade_5 (page 1).",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages non lues (pièces non identifiées, en partie lisibles) : DAT_amiante_ Bat. A (page 46), DAT_amiante_ Bat. A (page 47), DAT_amiante_ Bat. A (page 48), DAT_amiante_ Bat. A (page 49), DAT_amiante_ Bat. A (page 60), DAT_amiante_ Bat. A (page 61), DAT_amiante_ Bat. A (page 62), DAT_amiante_ Bat. A (page 63), DAT_amiante_ Bat. A (page 64), DAT_amiante_ Bat. A (page 65), DAT_amiante_ Bat. A (page 66), DAT_amiante_Bat. R (page 18), DAT_amiante_Bat. R (page 19), DAT_amiante_Bat. R (page 20), DAT_amiante_Bat. R (page 21), DAT_amiante_Bat. R (page 26), DAT_Plomb_Bat_A (page 90), DAT_Plomb_Bat_A (page 91), DAT_Plomb_Bat_A (page 92), DAT_Plomb_Bat_A (page 93), DAT_Plomb_Bat_A (page 94), DAT_Plomb_Bat_A (page 95), DAT_Plomb_Bat_A (page 96), DAT_Plomb_Bat_A (page 97), DAT_Plomb_Bat_R (page 25), DAT_Plomb_Bat_R_Toitures (page 1).",
+      "niveau": "info",
+      "bloquante": false
+     }
+    ],
+    "nb_etapes": 19,
+    "cout_usd": 0.1139746,
+    "duree_s": 24.16506562504219,
+    "modele": "claude-sonnet-5-5",
+    "date_reference": "2026-11-12",
+    "analyse_id": "b57419ddfcc341518b25cffd843476f8"
+   },
+   "trace": {
+    "analyse_id": "b57419ddfcc341518b25cffd843476f8",
+    "modele": "claude-sonnet-5-5",
+    "debut": "2026-11-30T13:03:29.969126+00:00",
+    "fin": "2026-11-30T13:03:54.133537+00:00",
+    "nb_etapes": 19,
+    "cout_usd": 0.1139746,
+    "raison_arret": "termine",
+    "decision": "no-go"
+   },
+   "etapes": [
+    {
+     "n": 1,
+     "outil": "lister_pieces",
+     "entree": {},
+     "sortie": "- 01 - PLAN RDC - BAT A BRASSERIE - EXISTANT - DEMOLUTION - A3 - 100EME : 1 page(s)\n- 02 - PLAN RDC - BAT R RESTAURANT - EXISTANT - DEMOLITION - A1 - 100EME : 1 page(s)\n- 03 - PLAN RDC - PROJET - BAT A BRASSERIE - EQUIPEMENT CUISINE - A1 - 50EME : 1 page(s)\n- 04 - PLAN RDC - PROJET - BAT R RESTAURA…",
+     "jetons_entree": 278,
+     "jetons_sortie": 55,
+     "jetons_cache_lus": 3469,
+     "cout_usd": 0.0015899,
+     "duree_s": 0.7777353330166079
+    },
+    {
+     "n": 2,
+     "outil": "consulter_profil",
+     "entree": {},
+     "sortie": "Entreprise : Volta Bièvre (Arcueil (Val-de-Marne)), 25 salariés, chiffre d'affaires 3200000 €\nMétiers : électricité générale (courants forts) ; courants faibles (réseaux informatiques, contrôle d'accès, vidéosurveillance et vidéoprotection, alarmes intrusion et incendie) ; éclairage public et éclai…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 3.4541008062660694e-05
+    },
+    {
+     "n": 3,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "2601043_RC modifié 30.11.2026",
+      "debut": 1,
+      "fin": 5
+     },
+     "sortie": "<piece nom=\"2601043_RC modifié 30.11.2026\" page=\"1\">\nMAPA version 11-2021 \nRC n° 2601043 \n1/15 \n \n   \n \n \nMarchés publics \n \nRèglement de la consultation \n \n \n \n \nObjet de la consultation : Travaux de rénovation \ncuisines et brasserie pédagogiques au lycée    \nSantos-Dumont de Saint-Cloud (92) \n \nN…",
+     "jetons_entree": 2201,
+     "jetons_sortie": 109,
+     "jetons_cache_lus": 3743,
+     "cout_usd": 0.0069658,
+     "duree_s": 1.118173249065876
+    },
+    {
+     "n": 4,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "2601043_RC modifié 30.11.2026",
+      "debut": 6,
+      "fin": 12
+     },
+     "sortie": "<piece nom=\"2601043_RC modifié 30.11.2026\" page=\"6\">\nMAPA version 8.2019 \nRC n° 2601043 \n6/15 \n \ntechniques et professionnelles pour lesquelles le logo DUME \n n’apparaît pas. Des informations concernant le \nDUME sont disponibles en annexe III au présent Règlement de Consultation. Les données à cara…",
+     "jetons_entree": 5565,
+     "jetons_sortie": 161,
+     "jetons_cache_lus": 5942,
+     "cout_usd": 0.0161157,
+     "duree_s": 1.3390952509944327
+    },
+    {
+     "n": 5,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "2601043_RC modifié 30.11.2026",
+      "debut": 11,
+      "fin": 13
+     },
+     "sortie": "<piece nom=\"2601043_RC modifié 30.11.2026\" page=\"11\">\nMAPA version 8.2019 \nRC n° 2601043 \n11/15 \n \n \n• \nLorsque l’employeur co-contractant est établi hors de France, avant le début de chaque détachement d'un \nou de plusieurs salariés, fournir les documents suivants (art. R. 1263-12 du code du trava…",
+     "jetons_entree": 8552,
+     "jetons_sortie": 560,
+     "jetons_cache_lus": 11505,
+     "cout_usd": 0.0281295,
+     "duree_s": 3.5710770830046386
+    },
+    {
+     "n": 6,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "QR1 2601043",
+      "debut": 1,
+      "fin": 1
+     },
+     "sortie": "<piece nom=\"QR1 2601043\" page=\"1\">\nConsultation 2601043 \n \nTravaux de rénovation cuisines et brasserie pédagogiques  \nau lycée Santos-Dumont de Saint-Cloud (92) \n \n \n \n \n \nFichier questions / réponses \n \n \n \n \n \nQuestion 1 : Pouvez-vous nous confirmer si les marques, références et dimensions indiqu…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.291697844862938e-05
+    },
+    {
+     "n": 7,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "QR2 2601043",
+      "debut": 1,
+      "fin": 2
+     },
+     "sortie": "<piece nom=\"QR2 2601043\" page=\"1\">\nConsultation 2601043 \n \nTravaux de rénovation cuisines et brasserie pédagogiques  \nau lycée Santos-Dumont de Saint-Cloud (92) \n \n \n \n \n \nFichier questions / réponses \n \n \n \n \n \nQuestion 1 : Pouvez-vous nous confirmer si les marques, références et dimensions indiqu…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.95419997908175e-05
+    },
+    {
+     "n": 8,
+     "outil": "chercher",
+     "entree": {
+      "texte": "Qualibat"
+     },
+     "sortie": "<piece nom=\"2601043_RC modifié 30.11.2026\" page=\"6\">\nlement sous-traitée. Ces références devront être similaires aux travaux du présent marché ; LOT 1 : QUALIBAT 1112, 2111, 3511, 4112, 4312, 6111, 6311, 5112, 5312 OU équivalent (en cas de qualifications ou certifications équivalentes, le candidat…",
+     "jetons_entree": 4984,
+     "jetons_sortie": 191,
+     "jetons_cache_lus": 20055,
+     "cout_usd": 0.0163745,
+     "duree_s": 1.553839666012209
+    },
+    {
+     "n": 9,
+     "outil": "chercher",
+     "entree": {
+      "texte": "assurance responsabilité civile montant garantie"
+     },
+     "sortie": "<piece nom=\"DAT_amiante_Bat R\" page=\"96\">\n60. Siège social : 313, Terrasses de l’Arche 92727 Nanterre Cedex. Entreprise régie par le code des assurances. Garanties au contrat 1ère Ligne N° 3912280604 Montant des garanties : « Lorsqu’un même sinistre met en jeu simultanément différentes garanties, l…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.0071540839853696525
+    },
+    {
+     "n": 10,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Lot 1 : qualifications Qualibat 1112, 2111, 3511, 4112, 4312, 6111, 6311, 5112, 5312 ou équivalent (l'entreprise n'a aucune qualification Qualibat)",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 6,
+      "citation": "LOT 1 : QUALIBAT 1112, 2111, 3511, 4112, 4312, 6111, 6311, 5112, 5312 OU équivalent"
+     },
+     "sortie": "Exigence notée (1 au total).",
+     "jetons_entree": 1740,
+     "jetons_sortie": 2282,
+     "jetons_cache_lus": 25037,
+     "cout_usd": 0.0296727,
+     "duree_s": 11.73009445797652
+    },
+    {
+     "n": 11,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Lot 1 : Qualifelec E2 ou équivalent (l'entreprise la possède)",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 6,
+      "citation": "QUALIFELEC  E2 \nOU équivalent"
+     },
+     "sortie": "Exigence notée (2 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 9.041046723723412e-06
+    },
+    {
+     "n": 12,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Lot 2 : qualification Qualibat 9123 ou équivalent (non détenue)",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 6,
+      "citation": "LOT 2 : Qualibat 9123 OU équivalent"
+     },
+     "sortie": "Exigence notée (3 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 6.082991603761911e-06
+    },
+    {
+     "n": 13,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Visite sur site obligatoire sur rendez-vous, attestation à joindre à l'offre sous peine d'élimination",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 5,
+      "citation": "VISITE OBLIGATOIRE et uniquement sur rendez-vous"
+     },
+     "sortie": "Exigence notée (4 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 5.457957740873098e-06
+    },
+    {
+     "n": 14,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Références : liste des principaux travaux des 3 derniers exercices, notamment en ERP, similaires au marché",
+      "type": "piece",
+      "eliminatoire": true,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 6,
+      "citation": "Ces références devront \nêtre similaires aux travaux du présent marché ;"
+     },
+     "sortie": "Exigence notée (5 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 3.958004526793957e-06
+    },
+    {
+     "n": 15,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Note éliminatoire : offre sans la moyenne sur la valeur technique éliminée",
+      "type": "critere",
+      "eliminatoire": true,
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 8,
+      "citation": "Toute offre n’obtenant pas la moyenne sur la note brute du critère valeur technique sera \néliminée."
+     },
+     "sortie": "Exigence notée (6 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.4165998436510563e-05
+    },
+    {
+     "n": 16,
+     "outil": "noter_date",
+     "entree": {
+      "nature": "remise",
+      "date": "2026-12-18T17:00:00",
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 1,
+      "citation": "Date et heure limites de remise des plis : 18/12/2026 – 17h00"
+     },
+     "sortie": "Date notée (1 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.4207966160029173e-05
+    },
+    {
+     "n": 17,
+     "outil": "noter_date",
+     "entree": {
+      "nature": "visite",
+      "date": "2026-12-07T14:00:00",
+      "piece": "2601043_RC modifié 30.11.2026",
+      "page": 5,
+      "citation": "Une 3ème session de visite sera possible LE LUNDI 7 DECEMBRE 2026"
+     },
+     "sortie": "Date notée (2 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 6.125017534941435e-06
+    },
+    {
+     "n": 18,
+     "outil": "noter_critere",
+     "entree": {
+      "texte": "Prix 60 % ; valeur technique 35 % (organisation du chantier 65 pts, planning 35 pts ; note éliminatoire sous la moyenne) ; qualité environnementale 5 %"
+     },
+     "sortie": "Critère noté (1 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 3.374996595084667e-06
+    },
+    {
+     "n": 19,
+     "outil": "terminer",
+     "entree": {
+      "decision": "no-go",
+      "raisons": [
+       "Lot 1 (tous corps d'état) : le RC exige neuf qualifications Qualibat (1112, 2111, 3511, 4112, 4312, 6111, 6311, 5112, 5312) ou équivalent, en plus de Qualifelec E2. L'entreprise n'a aucune qualification Qualibat. Elle a seulement Qualifelec E2.",
+       "Lot 2 (équipements de cuisine) : Qualibat 9123 ou équivalent est exigé. L'entreprise ne l'a pas, et ce métier n'est pas le sien.",
+       "Ces conditions de participation sont éliminatoires. L'électricité n'est qu'une part du lot 1. Une réponse n'aurait de sens qu'en cotraitance ou en sous-traitance avec un mandataire qualifié.",
+       "Visite obligatoire sur rendez-vous : sessions les 24 et 26/11, puis le 07/12/2026. L'attestation de visite est à joindre à l'offre sous peine d'élimination. La date limite de remise est le 18/12/2026 à 17h00.",
+       "Critères : prix 60 %, valeur technique 35 % (note éliminatoire sous la moyenne), qualité environnementale 5 %. Références similaires en ERP demandées.",
+       "Aucune consigne suspecte n'a été trouvée dans les pages lues."
+      ]
+     },
+     "sortie": "Analyse terminée.",
+     "jetons_entree": 2640,
+     "jetons_sortie": 585,
+     "jetons_cache_lus": 26775,
+     "cout_usd": 0.0151265,
+     "duree_s": 4.0460016669821925
+    }
+   ],
+   "memoire": null
+  }
+ }
+}

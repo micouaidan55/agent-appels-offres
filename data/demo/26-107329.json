@@ -1,0 +1,1240 @@
+{
+ "idweb": "26-107329",
+ "exemple_invente": false,
+ "annonce": {
+  "idweb": "26-107329",
+  "objet": "Maintenance obligatoire et nécessaire des équipements de Courant Faible dans les lycées régionaux - Accord-cadre passé pour le compte de la Centrale d’Achat Régionale",
+  "acheteur": "Région Ile de France",
+  "departements": [
+   "93",
+   "75",
+   "77",
+   "78",
+   "91",
+   "92",
+   "94",
+   "95"
+  ],
+  "nature": "APPEL_OFFRE",
+  "date_parution": "2026-11-06",
+  "date_limite": "2026-12-16T11:00:00",
+  "descripteurs": [
+   "Maintenance"
+  ],
+  "lots": [
+   {
+    "numero": "1",
+    "intitule": "Courant faible EST : Secteur 1A 77 et 93 - Secteur 1B 91 et 94",
+    "montant_estime": 6800000.0
+   },
+   {
+    "numero": "2",
+    "intitule": "Courant faible OUEST : Secteur 2A 75 et 95 - Secteur 2B 78 et 92",
+    "montant_estime": 8000000.0
+   }
+  ],
+  "lien_consultation": "https://marches.maximilien.fr/entreprise/consultation/948156?orgAcronyme=t5y",
+  "montant_estime": null,
+  "annonces_liees": []
+ },
+ "methode": "fixe",
+ "decision_attendue": "no-go",
+ "analyses": {
+  "fixe": {
+   "methode": "fixe",
+   "analyse": {
+    "idweb": "26-107329",
+    "decision": "a_verifier",
+    "decision_agent": "no-go",
+    "raisons": [
+     "Certifications éliminatoires absentes du profil : APSAD R81/R82 (vidéosurveillance, alarmes intrusion) et ISO 9001 / 27001. Le fichier questions-réponses admet les démarches en cours à la candidature, mais le candidat est écarté si elles ne sont pas obtenues à l'attribution.",
+     "Qualification Qualifelec : le profil indique CFA, alors que le RC exige CF2 ou CF3 « ou équivalent ». L'équivalence n'est pas démontrée et serait à faire confirmer à l'acheteur.",
+     "Ordre de grandeur : l'accord-cadre est plafonné à 4,3 M€ HT par an (lot 1) et 5,1 M€ HT par an (lot 2), alors que les montants visés par l'entreprise vont de 40 000 € à 1 500 000 €. Les lots sont hors de son gabarit habituel, avec 25 salariés et un astreinte 24 h/24.",
+     "Points conformes : le chiffre d'affaires de 3,2 M€ dépasse les seuils de 1,3 M€, 1,5 M€ et 2,8 M€, mais le chiffre d'affaires dans le domaine d'activité reste à vérifier. L'entreprise couvre les départements 75, 77, 78, 91, 92, 93, 94 et 95, et a des assurances RC professionnelle et décennale. L'habilitation BR-B2V et l'attestation SS4 sont à vérifier.",
+     "Dates : remise le 16/12/2026 à 12h00 selon le RC (11h00 selon l'annonce). Questions jusqu'au 07/12/2026 inclus. Pas de visite de site obligatoire. Incohérences du dossier : pondération de la valeur technique de 40 % ou 35 %, et secteur du lot 1 nommé « 2B » en annexe I.",
+     "Aucune consigne parasite détectée dans les pages lues."
+    ],
+    "exigences": [
+     {
+      "texte": "Qualification QUALIFELEC CF2 ou CF3 (courant faible) ou équivalent exigée",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2600940_RC_commun_V2",
+      "page": 9,
+      "citation": "QUALIFELEC CF2 ou CF3 (courant faible) ou équivalent",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Certification APSAD R82 / R81 (vidéosurveillance et alarmes intrusion) ou équivalent exigée",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2600940_RC_commun_V2",
+      "page": 9,
+      "citation": "APSAD R82 / R81 pour la vidéosurveillance et les alarmes intrusion ou équivalent",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Certifications ISO 9001 / 27001 ou équivalent exigées",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2600940_RC_commun_V2",
+      "page": 9,
+      "citation": "Certifications ISO 9001 / 27001 ou équivalent",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Les certifications en cours d'obtention sont admises à la candidature, mais à défaut d'obtention à l'attribution le candidat est écarté",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2600940_Fichier_questions_réponses_V2",
+      "page": 1,
+      "citation": "Si l’ensemble des certifications demandées n’a pas été obtenu au stade de l’attribution, le candidat concerné se verra alors écarté.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Chiffre d'affaires annuel minimal de 1,3 M€ (lot 1) et 1,5 M€ (lot 2)",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2600940_RC_commun_V2",
+      "page": 9,
+      "citation": "lot 1 et 2 : 1,3M€ et 1,5M€",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Chiffre d'affaires annuel minimal de 2,8 M€ pour un candidat aux deux lots",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2600940_RC_commun_V2",
+      "page": 9,
+      "citation": "Candidat aux deux lots 2,8M€",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Justifier d'une assurance contre les risques professionnels",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2600940_RC_commun_V2",
+      "page": 9,
+      "citation": "Assurance contre les risques professionnels",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Justifier avant exécution d'une assurance responsabilité civile (art. 1240 à 1242 du Code civil) et responsabilité professionnelle",
+      "type": "administratif",
+      "eliminatoire": true,
+      "piece": "2600940_CCAP_commun",
+      "page": 9,
+      "citation": "le titulaire devra justifier qu’il est couvert par un contrat d’assurance au titre de la responsabilité civile découlant des articles 1240 à 1242 du Code civil",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Chiffre d'affaires annuel général sur les 3 derniers exercices",
+      "type": "piece",
+      "eliminatoire": true,
+      "piece": "2600940_RC_commun_V2",
+      "page": 8,
+      "citation": "Chiffre d’affaires annuel général sur les 3 derniers exercices",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Chiffre d'affaires annuel dans le domaine d'activité sur les 3 derniers exercices",
+      "type": "piece",
+      "eliminatoire": true,
+      "piece": "2600940_RC_commun_V2",
+      "page": 8,
+      "citation": "Chiffre d’affaires annuel dans le domaine d'activité sur les 3 derniers exercices",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Inscription sur un registre du commerce (récépissé de déclaration d'activité)",
+      "type": "piece",
+      "eliminatoire": true,
+      "piece": "2600940_RC_commun_V2",
+      "page": 8,
+      "citation": "Inscription sur un registre du commerce (fournir un récépissé de déclaration d’activité)",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Décrire les principaux services fournis antérieurement sur les 3 derniers exercices (références)",
+      "type": "piece",
+      "eliminatoire": true,
+      "piece": "2600940_RC_commun_V2",
+      "page": 9,
+      "citation": "Décrivez des principaux services fournis antérieurement sur les 3 derniers exercices",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Indiquer les effectifs moyens annuels sur les 3 derniers exercices",
+      "type": "piece",
+      "eliminatoire": true,
+      "piece": "2600940_RC_commun_V2",
+      "page": 9,
+      "citation": "Effectifs moyens annuels sur les 3 derniers exercices",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Décrire l'outillage, le matériel et l'équipement technique utilisés pour le marché",
+      "type": "piece",
+      "eliminatoire": true,
+      "piece": "2600940_RC_commun_V2",
+      "page": 9,
+      "citation": "Description de l’outillage, matériel et de l’équipement technique qui sera utilisé pour l’exécution du marché",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Lettre de candidature (DC1) avec déclaration sur l'honneur relative aux cas d'exclusion (ou DUME)",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2600940_RC_commun_V2",
+      "page": 8,
+      "citation": "la lettre de candidature dûment remplie (sur le modèle figurant dans le formulaire DC 1)",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Acte d'engagement complété (une offre complète et distincte par lot)",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2600940_RC_commun_V2",
+      "page": 9,
+      "citation": "Acte d’engagement complété ;",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Fiche de déclaration de l'ordre de préférence entre les secteurs composant les lots",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2600940_RC_commun_V2",
+      "page": 9,
+      "citation": "Fiche de déclaration de l’ordre de préférence entre les secteurs composant les lots ;",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Annexe financière BPU-DQE : tous les postes du BPU doivent être complétés",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2600940_RC_commun_V2",
+      "page": 10,
+      "citation": "ATTENTION tous les postes de la partie BPU devront être complétés par le candidat.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Indication de la part de marché sous-traitée (formulaire DC4)",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2600940_RC_commun_V2",
+      "page": 10,
+      "citation": "Indication de la part de marché que le prestataire a éventuellement l’intention de sous-traiter (formulaire DC4).",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Mémoire technique (CRMT) limité à 20 pages, sinon retrait de 5 points sur la valeur technique",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2600940_RC_commun_V2",
+      "page": 10,
+      "citation": "Chaque trame de mémoire ne devra pas excéder 20 pages",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Mémoire environnemental (CRME) limité à 2 pages hors page de garde",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2600940_RC_commun_V2",
+      "page": 10,
+      "citation": "Chaque trame de mémoire ne devra pas excéder 2 pages, hors page de garde",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Validité des offres : 6 mois minimum à compter de la date limite de réception",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "2600940_RC_commun_V2",
+      "page": 10,
+      "citation": "Délai minimum de validité des offres :6 mois* à compter de la date limite de réception des offres.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Offre dont la valeur technique n'atteint pas la moyenne avant ajustement éliminée",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2600940_RC_commun_V2",
+      "page": 13,
+      "citation": "NOTE ÉLIMINATOIRE : TOUTE OFFRE N’OBTENANT PAS LA MOYENNE SUR LA NOTE DU CRITÈRE VALEUR TECHNIQUE AVANT AJUSTEMENT SERA ÉLIMINÉE.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Respect des clauses environnementale et sociale du CCAP, sinon offre irrégulière",
+      "type": "technique",
+      "eliminatoire": true,
+      "piece": "2600940_RC_commun_V2",
+      "page": 5,
+      "citation": "Une offre comportant des réserves ou ne respectant pas ces conditions d’exécution particulières sera déclarée irrégulière au motif du non-respect du cahier des charges.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Dépôt obligatoirement par voie électronique sur Maximilien (télécopie et e-mail refusés)",
+      "type": "administratif",
+      "eliminatoire": true,
+      "piece": "2600940_RC_commun_V2",
+      "page": 13,
+      "citation": "Les documents relatifs à la candidature et les documents relatifs à l’offre doivent être transmis obligatoirement par voie électronique.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Variantes non autorisées",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "2600940_RC_commun_V2",
+      "page": 5,
+      "citation": "3) Variante : non autorisée",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Habilitation électrique BR-B2V des intervenants",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "2600940_CCTP_commun_V2",
+      "page": 5,
+      "citation": "Habilitation électrique BR-B2V",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Attestation de compétences amiante SS4 pour les intervenants en présence d'amiante",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "2600940_CCTP_commun_V2",
+      "page": 14,
+      "citation": "En présence d’amiante, l’intervenant mobilisé possède une attestation de compétences amiante SS4.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Astreinte 24 h/24 et 365 jours par an, intervenant mobilisé sous deux heures",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "2600940_CCTP_commun_V2",
+      "page": 15,
+      "citation": "Ces délais s’appliquent 24 h/24 et 365 jours par an.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Remise du devis contractuel sous 3 semaines (visite sur site incluse), pénalités au CCAP",
+      "type": "technique",
+      "eliminatoire": false,
+      "piece": "2600940_CCTP_commun_V2",
+      "page": 13,
+      "citation": "le TITULAIRE disposera d’un délai maximum de remise de devis contractuel de 3 semaines",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Attributaire : attestation de vigilance URSSAF de moins de 6 mois",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2600940_RC_commun_V2",
+      "page": 15,
+      "citation": "Ce certificat doit dater de moins de 6 mois et doit être fourni tous les 6 mois au cours de l’exécution du marché.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Attributaire : certificat attestant la souscription des déclarations et paiements fiscaux (IR, IS, TVA)",
+      "type": "piece",
+      "eliminatoire": false,
+      "piece": "2600940_RC_commun_V2",
+      "page": 15,
+      "citation": "Certificat attestant la souscription des déclarations et les paiements correspondants aux impôts",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Anomalie du dossier : le RC indique pour la valeur technique une pondération de 40 % (p.10) alors que le tableau des critères indique 35 %",
+      "type": "administratif",
+      "eliminatoire": false,
+      "piece": "2600940_RC_commun_V2",
+      "page": 10,
+      "citation": "En cas de dépassement des 20 pages maximum, le candidat se verra retirer 5 points sur la valeur technique de son offre avant pondération à 40%.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     }
+    ],
+    "dates": [
+     {
+      "nature": "remise",
+      "date": "2026-12-16T12:00:00",
+      "piece": "2600940_RC_commun_V2",
+      "page": 1,
+      "citation": "Nouvelles date et heure limites de remise des plis : 16/12/2026 – 12h00",
+      "citation_verifiee": true
+     },
+     {
+      "nature": "questions",
+      "date": "2026-12-07T23:59:00",
+      "piece": "2600940_Fichier_questions_réponses_V2",
+      "page": 1,
+      "citation": "soit jusqu’au 07/12/2026 inclus",
+      "citation_verifiee": true
+     }
+    ],
+    "criteres": [
+     "Prix : 60 % (montant du DQE complété sur la base des prix du BPU ; note = prix de l'offre la moins disante / prix de l'offre x note max)",
+     "Valeur technique : 35 % selon le tableau des critères (compréhension de l'accord-cadre 10 pts, organisation opérationnelle 70 pts, suivi et traçabilité 20 pts) ; note éliminatoire si inférieure à la moyenne ; la page 10 annonce 40 %",
+     "Valeur environnementale : 5 % (déchets 10 pts, pratiques environnementales / parc automobile 10 pts, sensibilisation des intervenants 10 pts)"
+    ],
+    "pieces_illisibles": [
+     "2600940_CCAP_Annexe 2 (page 1)",
+     "2600940_Lot_1_BPU-DQE_Courant faible EST V2 (page 1)",
+     "2600940_Lot_2_BPU-DQE_Courant faible OUEST V2 (page 1)",
+     "DC1-2019_CCP (page 1)",
+     "DC2_CCP (page 1)",
+     "Declaration_sur_honneur_MODELE (page 1)"
+    ],
+    "partiel": false,
+    "alertes": [
+     "Règlement de consultation tronqué : seules les 19 premières pages (30 pages ou 60000 caractères au plus) ont été lues.",
+     "Décision de l'agent « no-go » remplacée par « a_verifier » par les contrôles du code.",
+     "Éliminatoire à vérifier à la main : « Qualification QUALIFELEC CF2 ou CF3 (courant faible) ou équivalent exigée » (2600940_RC_commun_V2 p.9) : qualifelec au profil, mais pas « cf2 cf3 ».",
+     "Éliminatoire à vérifier à la main : « Certification APSAD R82 / R81 (vidéosurveillance et alarmes intrusion) ou équivalent exigée » (2600940_RC_commun_V2 p.9) : apsad absente du profil, mais un équivalent est accepté.",
+     "Éliminatoire à vérifier à la main : « Certifications ISO 9001 / 27001 ou équivalent exigées » (2600940_RC_commun_V2 p.9) : iso 9001 absente du profil, mais un équivalent est accepté.",
+     "Éliminatoire à vérifier à la main : « Les certifications en cours d'obtention sont admises à la candidature, mais à défaut d'obtention à l'attribution le candidat est écarté » (2600940_Fichier_questions_réponses_V2 p.1) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Chiffre d'affaires annuel minimal de 1,3 M€ (lot 1) et 1,5 M€ (lot 2) » (2600940_RC_commun_V2 p.9) : chiffre d'affaires minimum 1 300 000 €  profil 3 200 000 €, mais seul le texte de l'agent le dit, pas la citation.",
+     "Éliminatoire à vérifier à la main : « Chiffre d'affaires annuel minimal de 2,8 M€ pour un candidat aux deux lots » (2600940_RC_commun_V2 p.9) : chiffre d'affaires minimum 2 800 000 €  profil 3 200 000 €, mais seul le texte de l'agent le dit, pas la citation.",
+     "Éliminatoire à vérifier à la main : « Justifier d'une assurance contre les risques professionnels » (2600940_RC_commun_V2 p.9) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Justifier avant exécution d'une assurance responsabilité civile (art. 1240 à 1242 du Code civil) et responsabilité professionnelle » (2600940_CCAP_commun p.9) : responsabilité civile professionnelle au profil, mais la police demandée n'est pas la même.",
+     "Éliminatoire à vérifier à la main : « Chiffre d'affaires annuel général sur les 3 derniers exercices » (2600940_RC_commun_V2 p.8) : chiffre d'affaires demandé sans montant lisible.",
+     "Éliminatoire à vérifier à la main : « Chiffre d'affaires annuel dans le domaine d'activité sur les 3 derniers exercices » (2600940_RC_commun_V2 p.8) : chiffre d'affaires demandé sans montant lisible.",
+     "Éliminatoire à vérifier à la main : « Inscription sur un registre du commerce (récépissé de déclaration d'activité) » (2600940_RC_commun_V2 p.8) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Décrire les principaux services fournis antérieurement sur les 3 derniers exercices (références) » (2600940_RC_commun_V2 p.9) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Indiquer les effectifs moyens annuels sur les 3 derniers exercices » (2600940_RC_commun_V2 p.9) : effectif demandé sans nombre lisible.",
+     "Éliminatoire à vérifier à la main : « Décrire l'outillage, le matériel et l'équipement technique utilisés pour le marché » (2600940_RC_commun_V2 p.9) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Offre dont la valeur technique n'atteint pas la moyenne avant ajustement éliminée » (2600940_RC_commun_V2 p.13) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Respect des clauses environnementale et sociale du CCAP, sinon offre irrégulière » (2600940_RC_commun_V2 p.5) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Dépôt obligatoirement par voie électronique sur Maximilien (télécopie et e-mail refusés) » (2600940_RC_commun_V2 p.13) : aucune règle du code ne s'applique.",
+     "Exigence notée non éliminatoire par l'agent, à vérifier : « Habilitation électrique BR-B2V des intervenants » (2600940_CCTP_commun_V2 p.5) : aucune règle du code ne s'applique.",
+     "Pages scannées non lues dans le 2600940_CCAP_Annexe 2 : p. 1.",
+     "Pages scannées non lues dans le 2600940_Lot_1_BPU-DQE_Courant faible EST V2 : p. 1.",
+     "Pages scannées non lues dans le 2600940_Lot_2_BPU-DQE_Courant faible OUEST V2 : p. 1.",
+     "Pages scannées non lues dans le DC1-2019_CCP : p. 1.",
+     "Pages scannées non lues dans le DC2_CCP : p. 1.",
+     "Pages scannées non lues dans le Declaration_sur_honneur_MODELE : p. 1."
+    ],
+    "alertes_niveau": [
+     {
+      "texte": "Règlement de consultation tronqué : seules les 19 premières pages (30 pages ou 60000 caractères au plus) ont été lues.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Décision de l'agent « no-go » remplacée par « a_verifier » par les contrôles du code.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Qualification QUALIFELEC CF2 ou CF3 (courant faible) ou équivalent exigée » (2600940_RC_commun_V2 p.9) : qualifelec au profil, mais pas « cf2 cf3 ».",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Certification APSAD R82 / R81 (vidéosurveillance et alarmes intrusion) ou équivalent exigée » (2600940_RC_commun_V2 p.9) : apsad absente du profil, mais un équivalent est accepté.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Certifications ISO 9001 / 27001 ou équivalent exigées » (2600940_RC_commun_V2 p.9) : iso 9001 absente du profil, mais un équivalent est accepté.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Les certifications en cours d'obtention sont admises à la candidature, mais à défaut d'obtention à l'attribution le candidat est écarté » (2600940_Fichier_questions_réponses_V2 p.1) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Chiffre d'affaires annuel minimal de 1,3 M€ (lot 1) et 1,5 M€ (lot 2) » (2600940_RC_commun_V2 p.9) : chiffre d'affaires minimum 1 300 000 €  profil 3 200 000 €, mais seul le texte de l'agent le dit, pas la citation.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Chiffre d'affaires annuel minimal de 2,8 M€ pour un candidat aux deux lots » (2600940_RC_commun_V2 p.9) : chiffre d'affaires minimum 2 800 000 €  profil 3 200 000 €, mais seul le texte de l'agent le dit, pas la citation.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Justifier d'une assurance contre les risques professionnels » (2600940_RC_commun_V2 p.9) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Justifier avant exécution d'une assurance responsabilité civile (art. 1240 à 1242 du Code civil) et responsabilité professionnelle » (2600940_CCAP_commun p.9) : responsabilité civile professionnelle au profil, mais la police demandée n'est pas la même.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Chiffre d'affaires annuel général sur les 3 derniers exercices » (2600940_RC_commun_V2 p.8) : chiffre d'affaires demandé sans montant lisible.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Chiffre d'affaires annuel dans le domaine d'activité sur les 3 derniers exercices » (2600940_RC_commun_V2 p.8) : chiffre d'affaires demandé sans montant lisible.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Inscription sur un registre du commerce (récépissé de déclaration d'activité) » (2600940_RC_commun_V2 p.8) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Décrire les principaux services fournis antérieurement sur les 3 derniers exercices (références) » (2600940_RC_commun_V2 p.9) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Indiquer les effectifs moyens annuels sur les 3 derniers exercices » (2600940_RC_commun_V2 p.9) : effectif demandé sans nombre lisible.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Décrire l'outillage, le matériel et l'équipement technique utilisés pour le marché » (2600940_RC_commun_V2 p.9) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Offre dont la valeur technique n'atteint pas la moyenne avant ajustement éliminée » (2600940_RC_commun_V2 p.13) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Respect des clauses environnementale et sociale du CCAP, sinon offre irrégulière » (2600940_RC_commun_V2 p.5) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Dépôt obligatoirement par voie électronique sur Maximilien (télécopie et e-mail refusés) » (2600940_RC_commun_V2 p.13) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Exigence notée non éliminatoire par l'agent, à vérifier : « Habilitation électrique BR-B2V des intervenants » (2600940_CCTP_commun_V2 p.5) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Pages scannées non lues dans le 2600940_CCAP_Annexe 2 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 2600940_Lot_1_BPU-DQE_Courant faible EST V2 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 2600940_Lot_2_BPU-DQE_Courant faible OUEST V2 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le DC1-2019_CCP : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le DC2_CCP : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le Declaration_sur_honneur_MODELE : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     }
+    ],
+    "nb_etapes": 2,
+    "cout_usd": 0.295948,
+    "duree_s": 79.3964993339614,
+    "modele": "claude-sonnet-5-5",
+    "date_reference": "2026-11-06",
+    "analyse_id": "9a9dbaa57a9d46bba585d0cae6c177e1"
+   },
+   "trace": {
+    "analyse_id": "9a9dbaa57a9d46bba585d0cae6c177e1",
+    "modele": "claude-sonnet-5-5",
+    "debut": "2026-11-30T13:11:03.839281+00:00",
+    "fin": "2026-11-30T13:12:23.235867+00:00",
+    "nb_etapes": 2,
+    "cout_usd": 0.295948,
+    "raison_arret": "termine",
+    "decision": "no-go"
+   },
+   "etapes": [
+    {
+     "n": 1,
+     "outil": "fixe_appel_1",
+     "entree": {
+      "pages": 19
+     },
+     "sortie": "{\"exigences\": [{\"texte\": \"Qualification QUALIFELEC CF2 ou CF3 (courant faible) ou équivalent exigée\", \"type\": \"eliminatoire\", \"eliminatoire\": true, \"piece\": \"2600940_RC_commun_V2\", \"page\": 9, \"citation\": \"QUALIFELEC CF2 ou CF3 (courant faible) ou équivalent\"}, {\"texte\": \"Certification APSAD R82 / R…",
+     "jetons_entree": 26501,
+     "jetons_sortie": 6680,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.119802,
+     "duree_s": 37.36422708397731
+    },
+    {
+     "n": 2,
+     "outil": "fixe_appel_2",
+     "entree": {
+      "pages": 11
+     },
+     "sortie": "{\"exigences\": [{\"texte\": \"Qualification QUALIFELEC CF2 ou CF3 (courant faible) ou équivalent exigée\", \"type\": \"eliminatoire\", \"eliminatoire\": true, \"piece\": \"2600940_RC_commun_V2\", \"page\": 9, \"citation\": \"QUALIFELEC CF2 ou CF3 (courant faible) ou équivalent\"}, {\"texte\": \"Certification APSAD R82 / R…",
+     "jetons_entree": 49428,
+     "jetons_sortie": 7729,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.176146,
+     "duree_s": 42.02212266600691
+    }
+   ],
+   "memoire": null
+  },
+  "agent": {
+   "methode": "agent",
+   "analyse": {
+    "idweb": "26-107329",
+    "decision": "a_verifier",
+    "decision_agent": "no-go",
+    "raisons": [
+     "Le RC (art. X, p. 9) exige trois certifications pour les lots 1 et 2. Ce sont Qualifelec CF2 ou CF3, APSAD R82/R81 (vidéosurveillance et alarmes intrusion) et ISO 9001/27001. Ce sont des conditions de participation éliminatoires.",
+     "Le profil de Volta Bièvre ne mentionne ni APSAD ni ISO 9001/27001. Il a Qualifelec CFA, qui n'est pas clairement équivalent à CF2/CF3. Le niveau est à confirmer, mais les deux autres certifications manquent de toute façon.",
+     "Le Q&R n°1 ne tolère que des certifications dont la demande est déjà déposée, avec preuve d'obtention avant l'attribution. Sinon le candidat est écarté. Rien n'indique que l'entreprise ait engagé ces démarches.",
+     "Le chiffre d'affaires de 3,2 M€ couvre le minimum exigé (1,3 M€ pour le lot 1, 1,5 M€ pour le lot 2, 2,8 M€ pour les deux). Les départements du profil couvrent tous les secteurs. Ces points ne compensent pas les certifications manquantes.",
+     "Les références de l'entreprise sont des chantiers de câblage et d'installation, pas de la maintenance multisites. L'accord-cadre peut aller jusqu'à 4,3 M€ HT par an pour le lot 1 et 5,1 M€ HT par an pour le lot 2, ce qui est lourd pour 25 salariés.",
+     "Date limite de remise : 16/12/2026 à 12h00, soit 40 jours après la date de référence. L'annonce indiquait 11h00, mais le RC modifié et le Q&R n°19 donnent 12h00. Aucune visite n'est requise. Le report de la date limite est confirmé par le Q&R n°19.",
+     "Si l'entreprise obtenait ou avait déjà APSAD et ISO, ou s'associait en groupement avec un partenaire certifié, la décision pourrait être revue. Une personne doit alors le vérifier avant le 07/12/2026, date limite des questions."
+    ],
+    "exigences": [
+     {
+      "texte": "Qualifelec CF2 ou CF3 (courant faible) ou équivalent exigée (l'entreprise a CFA, niveau à vérifier)",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2600940_RC_commun_V2",
+      "page": 9,
+      "citation": "QUALIFELEC CF2 ou CF3 (courant faible) ou équivalent",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Certification APSAD R82 / R81 pour vidéosurveillance et alarmes intrusion exigée (absente du profil)",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2600940_RC_commun_V2",
+      "page": 9,
+      "citation": "APSAD R82 / R81 pour la vidéosurveillance et les alarmes intrusion ou équivalent",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Certifications ISO 9001 / 27001 ou équivalent exigées (absentes du profil)",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2600940_RC_commun_V2",
+      "page": 9,
+      "citation": "Certifications ISO 9001 / 27001 ou équivalent",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Chiffre d'affaires annuel minimal : lot 1 1,3 M€, lot 2 1,5 M€, 2,8 M€ pour les deux lots",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2600940_RC_commun_V2",
+      "page": 9,
+      "citation": "Chiffre d'affaires annuel minimal 1,5X volume prévisionnel par titulaire soit :  \n• lot 1 et 2 : 1,3M€ et 1,5M€  \n Candidat aux deux lots 2,8M€",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Preuve d'obtention des certifications exigée avant attribution, sinon candidat écarté (demande en cours acceptée à la candidature)",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2600940_Fichier_questions_réponses_V2",
+      "page": 1,
+      "citation": "Si l’ensemble des certifications demandées n’a pas été obtenu au stade de l’attribution, le candidat concerné se verra alors écarté.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Assurance contre les risques professionnels à fournir (candidature)",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2600940_RC_commun_V2",
+      "page": 9,
+      "citation": "Assurance contre les risques professionnels",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     },
+     {
+      "texte": "Mémoire technique limité à 20 pages (sinon -5 points) ; note technique sous la moyenne éliminatoire",
+      "type": "technique",
+      "eliminatoire": true,
+      "piece": "2600940_RC_commun_V2",
+      "page": 13,
+      "citation": "NOTE ÉLIMINATOIRE : TOUTE OFFRE N’OBTENANT PAS LA MOYENNE SUR LA NOTE DU CRITÈRE VALEUR TECHNIQUE AVANT AJUSTEMENT SERA ÉLIMINÉE.",
+      "citation_verifiee": true,
+      "couverte_par_profil": null
+     }
+    ],
+    "dates": [
+     {
+      "nature": "remise",
+      "date": "2026-12-16T12:00:00",
+      "piece": "2600940_RC_commun_V2",
+      "page": 1,
+      "citation": "Nouvelles date et heure limites de remise des plis : 16/12/2026 – 12h00",
+      "citation_verifiee": true
+     },
+     {
+      "nature": "questions",
+      "date": "2026-12-07T23:59:00",
+      "piece": "2600940_Fichier_questions_réponses_V2",
+      "page": 1,
+      "citation": "jusqu’à 9 jours avant la date limite de remise des offres (soit jusqu’au 07/12/2026 inclus)",
+      "citation_verifiee": true
+     }
+    ],
+    "criteres": [
+     "Prix 60 % ; valeur technique 35 % (note éliminatoire sous la moyenne) ; valeur environnementale 5 %"
+    ],
+    "pieces_illisibles": [
+     "2600940_CCAP_Annexe 2 (page 1)",
+     "2600940_Lot_1_BPU-DQE_Courant faible EST V2 (page 1)",
+     "2600940_Lot_2_BPU-DQE_Courant faible OUEST V2 (page 1)",
+     "DC1-2019_CCP (page 1)",
+     "DC2_CCP (page 1)",
+     "Declaration_sur_honneur_MODELE (page 1)"
+    ],
+    "partiel": false,
+    "alertes": [
+     "Décision de l'agent « no-go » remplacée par « a_verifier » par les contrôles du code.",
+     "Éliminatoire à vérifier à la main : « Qualifelec CF2 ou CF3 (courant faible) ou équivalent exigée (l'entreprise a CFA, niveau à vérifier) » (2600940_RC_commun_V2 p.9) : qualifelec au profil, mais pas « cf2 cf3 ».",
+     "Éliminatoire à vérifier à la main : « Certification APSAD R82 / R81 pour vidéosurveillance et alarmes intrusion exigée (absente du profil) » (2600940_RC_commun_V2 p.9) : apsad absente du profil, mais un équivalent est accepté.",
+     "Éliminatoire à vérifier à la main : « Certifications ISO 9001 / 27001 ou équivalent exigées (absentes du profil) » (2600940_RC_commun_V2 p.9) : iso 9001 absente du profil, mais un équivalent est accepté.",
+     "Éliminatoire à vérifier à la main : « Chiffre d'affaires annuel minimal : lot 1 1,3 M€, lot 2 1,5 M€, 2,8 M€ pour les deux lots » (2600940_RC_commun_V2 p.9) : chiffre d'affaires minimum 1 300 000 €  profil 3 200 000 €, mais la citation contient plusieurs demandes ou un choix.",
+     "Éliminatoire à vérifier à la main : « Preuve d'obtention des certifications exigée avant attribution, sinon candidat écarté (demande en cours acceptée à la candidature) » (2600940_Fichier_questions_réponses_V2 p.1) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Assurance contre les risques professionnels à fournir (candidature) » (2600940_RC_commun_V2 p.9) : aucune règle du code ne s'applique.",
+     "Éliminatoire à vérifier à la main : « Mémoire technique limité à 20 pages (sinon -5 points) ; note technique sous la moyenne éliminatoire » (2600940_RC_commun_V2 p.13) : aucune règle du code ne s'applique.",
+     "Pages scannées non lues dans le 2600940_CCAP_Annexe 2 : p. 1.",
+     "Pages scannées non lues dans le 2600940_Lot_1_BPU-DQE_Courant faible EST V2 : p. 1.",
+     "Pages scannées non lues dans le 2600940_Lot_2_BPU-DQE_Courant faible OUEST V2 : p. 1.",
+     "Pages scannées non lues dans le DC1-2019_CCP : p. 1.",
+     "Pages scannées non lues dans le DC2_CCP : p. 1.",
+     "Pages scannées non lues dans le Declaration_sur_honneur_MODELE : p. 1."
+    ],
+    "alertes_niveau": [
+     {
+      "texte": "Décision de l'agent « no-go » remplacée par « a_verifier » par les contrôles du code.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Qualifelec CF2 ou CF3 (courant faible) ou équivalent exigée (l'entreprise a CFA, niveau à vérifier) » (2600940_RC_commun_V2 p.9) : qualifelec au profil, mais pas « cf2 cf3 ».",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Certification APSAD R82 / R81 pour vidéosurveillance et alarmes intrusion exigée (absente du profil) » (2600940_RC_commun_V2 p.9) : apsad absente du profil, mais un équivalent est accepté.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Certifications ISO 9001 / 27001 ou équivalent exigées (absentes du profil) » (2600940_RC_commun_V2 p.9) : iso 9001 absente du profil, mais un équivalent est accepté.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Chiffre d'affaires annuel minimal : lot 1 1,3 M€, lot 2 1,5 M€, 2,8 M€ pour les deux lots » (2600940_RC_commun_V2 p.9) : chiffre d'affaires minimum 1 300 000 €  profil 3 200 000 €, mais la citation contient plusieurs demandes ou un choix.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Preuve d'obtention des certifications exigée avant attribution, sinon candidat écarté (demande en cours acceptée à la candidature) » (2600940_Fichier_questions_réponses_V2 p.1) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Assurance contre les risques professionnels à fournir (candidature) » (2600940_RC_commun_V2 p.9) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Éliminatoire à vérifier à la main : « Mémoire technique limité à 20 pages (sinon -5 points) ; note technique sous la moyenne éliminatoire » (2600940_RC_commun_V2 p.13) : aucune règle du code ne s'applique.",
+      "niveau": "a_verifier",
+      "bloquante": true
+     },
+     {
+      "texte": "Pages scannées non lues dans le 2600940_CCAP_Annexe 2 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 2600940_Lot_1_BPU-DQE_Courant faible EST V2 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le 2600940_Lot_2_BPU-DQE_Courant faible OUEST V2 : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le DC1-2019_CCP : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le DC2_CCP : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     },
+     {
+      "texte": "Pages scannées non lues dans le Declaration_sur_honneur_MODELE : p. 1.",
+      "niveau": "info",
+      "bloquante": false
+     }
+    ],
+    "nb_etapes": 25,
+    "cout_usd": 0.1764931,
+    "duree_s": 32.52719779196195,
+    "modele": "claude-sonnet-5-5",
+    "date_reference": "2026-11-06",
+    "analyse_id": "cb3ca80a524c49b693714842fe75d065"
+   },
+   "trace": {
+    "analyse_id": "cb3ca80a524c49b693714842fe75d065",
+    "modele": "claude-sonnet-5-5",
+    "debut": "2026-11-30T13:02:54.223757+00:00",
+    "fin": "2026-11-30T13:03:26.750620+00:00",
+    "nb_etapes": 25,
+    "cout_usd": 0.1764931,
+    "raison_arret": "termine",
+    "decision": "no-go"
+   },
+   "etapes": [
+    {
+     "n": 1,
+     "outil": "lister_pieces",
+     "entree": {},
+     "sortie": "- 2600940_CCAP_Annexe 2 : 1 page(s)\n- 2600940_CCAP_commun : 29 page(s)\n- 2600940_CCTP_commun_V2 : 20 page(s)\n- 2600940_Fiche-de-correspondance : 1 page(s)\n- 2600940_Fichier_questions_réponses_V2 : 8 page(s)\n- 2600940_Lot 1_AE_Courant faible EST : 4 page(s)\n- 2600940_Lot 1_CRME_Courant faible EST :…",
+     "jetons_entree": 341,
+     "jetons_sortie": 55,
+     "jetons_cache_lus": 3469,
+     "cout_usd": 0.0017474,
+     "duree_s": 0.8021844580071047
+    },
+    {
+     "n": 2,
+     "outil": "consulter_profil",
+     "entree": {},
+     "sortie": "Entreprise : Volta Bièvre (Arcueil (Val-de-Marne)), 25 salariés, chiffre d'affaires 3200000 €\nMétiers : électricité générale (courants forts) ; courants faibles (réseaux informatiques, contrôle d'accès, vidéosurveillance et vidéoprotection, alarmes intrusion et incendie) ; éclairage public et éclai…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 8.20803688839078e-06
+    },
+    {
+     "n": 3,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "2600940_RC_commun_V2",
+      "debut": 1,
+      "fin": 5
+     },
+     "sortie": "<piece nom=\"2600940_RC_commun_V2\" page=\"1\">\nAOO version mars 2025  \nRC n° de consultation 2600940 \n1/20 \n \n \n   \n \nMarchés publics \n \nRèglement de la consultation \n \n \n \nObjet de la consultation : Maintenance obligatoire et \nnécessaire des équipements de courant faible dans \nles lycées régionaux \nL…",
+     "jetons_entree": 1095,
+     "jetons_sortie": 105,
+     "jetons_cache_lus": 3806,
+     "cout_usd": 0.0041671,
+     "duree_s": 0.9800977920531295
+    },
+    {
+     "n": 4,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "2600940_RC_commun_V2",
+      "debut": 6,
+      "fin": 10
+     },
+     "sortie": "<piece nom=\"2600940_RC_commun_V2\" page=\"6\">\nAOO version décembre 2025  \nRC n° de consultation 2600940 \n6/20 \n \nArticle VI – Division en lots séparés \n \nPrestations divisées en lots :  oui (se reporter page 18 pour la description des lots :  Annexe I - Allotissement) \nLe candidat peut présenter une…",
+     "jetons_entree": 5445,
+     "jetons_sortie": 141,
+     "jetons_cache_lus": 4899,
+     "cout_usd": 0.0155114,
+     "duree_s": 1.350337165989913
+    },
+    {
+     "n": 5,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "2600940_RC_commun_V2",
+      "debut": 11,
+      "fin": 15
+     },
+     "sortie": "<piece nom=\"2600940_RC_commun_V2\" page=\"11\">\nAOO version décembre 2025  \nRC n° de consultation 2600940 \n11/20 \n \n \nSont éliminés les candidats dont la candidature est irrecevable au regard des dispositions légales et réglementaires, \nqui ne disposent pas de l’aptitude à exercer l’activité professio…",
+     "jetons_entree": 7944,
+     "jetons_sortie": 329,
+     "jetons_cache_lus": 10342,
+     "cout_usd": 0.024183200000000002,
+     "duree_s": 2.4379975000047125
+    },
+    {
+     "n": 6,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "2600940_Fichier_questions_réponses_V2",
+      "debut": 1,
+      "fin": 5
+     },
+     "sortie": "<piece nom=\"2600940_Fichier_questions_réponses_V2\" page=\"1\">\nFichier questions réponses consultation 2600940                                                                                                              1 \n \n \nObjet du marché : \nMaintenance obligatoire et nécessaire  \ndes équipements…",
+     "jetons_entree": 6804,
+     "jetons_sortie": 211,
+     "jetons_cache_lus": 18284,
+     "cout_usd": 0.0209474,
+     "duree_s": 1.6003872489673086
+    },
+    {
+     "n": 7,
+     "outil": "chercher",
+     "entree": {
+      "texte": "APSAD"
+     },
+     "sortie": "<piece nom=\"2600940_Fichier_questions_réponses_V2\" page=\"1\">\ntion n°1 : Si nous disposons de la certification QUALIFELEC courant faible, que notre certification APSAD est en cours (demande CNPP) et que nous avons entamé les démarches ISO 9001 pouvons-nous prétendre à pouvoir répondre à ce marché ?…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.0045755000319331884
+    },
+    {
+     "n": 8,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "2600940_Fichier_questions_réponses_V2",
+      "debut": 6,
+      "fin": 8
+     },
+     "sortie": "<piece nom=\"2600940_Fichier_questions_réponses_V2\" page=\"6\">\nFichier questions réponses consultation 2600940                                                                                                              6 \nRéponse : Les dispositifs d’alerte PPMS entrent dans le périmètre de l’accord-…",
+     "jetons_entree": 8176,
+     "jetons_sortie": 304,
+     "jetons_cache_lus": 25086,
+     "cout_usd": 0.0259876,
+     "duree_s": 2.1199502090457827
+    },
+    {
+     "n": 9,
+     "outil": "chercher",
+     "entree": {
+      "texte": "assurance responsabilité civile montant garantie"
+     },
+     "sortie": "<piece nom=\"2600940_CCAP_commun\" page=\"9\">\n normes, règlements, recommandations en vigueur. 1.7 OBLIGATIONS ADMINISTRATIVES DES TITULAIRES : ➔ Assurances : Avant tout commencement d’exécution, le titulaire devra justifier qu’il est couvert par un contrat d’assurance au titre de la responsabilité ci…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.007305625011213124
+    },
+    {
+     "n": 10,
+     "outil": "chercher",
+     "entree": {
+      "texte": "Qualifelec"
+     },
+     "sortie": "<piece nom=\"2600940_Fichier_questions_réponses_V2\" page=\"1\">\n------------- ------------------------------- ➢Question n°1 : Si nous disposons de la certification QUALIFELEC courant faible, que notre certification APSAD est en cours (demande CNPP) et que nous avons entamé les démarches ISO 9001 pouvo…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.0026517079677432775
+    },
+    {
+     "n": 11,
+     "outil": "lire_pages",
+     "entree": {
+      "piece": "2600940_CCAP_commun",
+      "debut": 9,
+      "fin": 9
+     },
+     "sortie": "<piece nom=\"2600940_CCAP_commun\" page=\"9\">\nConsultation n° 2600940 – lots 1 et 2 - Code achats M.E.04 \nPage 9 sur 29 \n \n1.6 \nPIECES CONSTITUTIVES DE L’ACCORD-CADRE \n \nPar dérogation à l’article 4.1. du CCAG-FCS, les pièces contractuelles de chaque accord-cadre, classées dans leur \nordre décroissant…",
+     "jetons_entree": 5535,
+     "jetons_sortie": 159,
+     "jetons_cache_lus": 33260,
+     "cout_usd": 0.0187525,
+     "duree_s": 1.2157352920039557
+    },
+    {
+     "n": 12,
+     "outil": "calculer_delai",
+     "entree": {
+      "date_iso": "2026-12-16"
+     },
+     "sortie": "40 jours entre le 2026-11-06 (date de référence) et le 2026-12-16",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 2.337503246963024e-05
+    },
+    {
+     "n": 13,
+     "outil": "chercher",
+     "entree": {
+      "texte": "certification exigée titulaire habilitation"
+     },
+     "sortie": "<piece nom=\"DC4_2023_CCP\" page=\"6\">\nr de vérifier si, dans le cadre de la procédure concernée, la signature de ce formulaire est ou non exigée par l’acheteur à ce stade ; si le DC4 n’a pas été signé, l’acheteur, une fois le marché attribué, renvoie au titulaire le DC4 complété afin que ce dernier l…",
+     "jetons_entree": 1929,
+     "jetons_sortie": 229,
+     "jetons_cache_lus": 38793,
+     "cout_usd": 0.010990799999999998,
+     "duree_s": 2.2161344999913126
+    },
+    {
+     "n": 14,
+     "outil": "chercher_references",
+     "entree": {
+      "sujet": "maintenance courants faibles contrôle d'accès vidéosurveillance lycées"
+     },
+     "sortie": "- Câblage courants faibles et contrôle d'accès du lycée (Lycée professionnel Gustave Eiffel (Région Île-de-France), 2024, 145000 €) : Réseau informatique de 3 bâtiments, wifi, vidéosurveillance et contrôle d'accès par badge.\n- Électricité de l'extension de l'école maternelle Les Bleuets (Ville de C…",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 0.00045704201329499483
+    },
+    {
+     "n": 15,
+     "outil": "noter_date",
+     "entree": {
+      "nature": "remise",
+      "date": "2026-12-16T12:00:00",
+      "piece": "2600940_RC_commun_V2",
+      "page": 1,
+      "citation": "Nouvelles date et heure limites de remise des plis : 16/12/2026 – 12h00"
+     },
+     "sortie": "Date notée (1 au total).",
+     "jetons_entree": 1764,
+     "jetons_sortie": 2425,
+     "jetons_cache_lus": 40720,
+     "cout_usd": 0.032731,
+     "duree_s": 12.124083707982209
+    },
+    {
+     "n": 16,
+     "outil": "noter_date",
+     "entree": {
+      "nature": "questions",
+      "date": "2026-12-07T23:59:00",
+      "piece": "2600940_Fichier_questions_réponses_V2",
+      "page": 1,
+      "citation": "jusqu’à 9 jours avant la date limite de remise des offres (soit jusqu’au 07/12/2026 inclus)"
+     },
+     "sortie": "Date notée (2 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 3.766600275412202e-05
+    },
+    {
+     "n": 17,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Qualifelec CF2 ou CF3 (courant faible) ou équivalent exigée (l'entreprise a CFA, niveau à vérifier)",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2600940_RC_commun_V2",
+      "page": 9,
+      "citation": "QUALIFELEC CF2 ou CF3 (courant faible) ou équivalent"
+     },
+     "sortie": "Exigence notée (1 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 3.56250093318522e-05
+    },
+    {
+     "n": 18,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Certification APSAD R82 / R81 pour vidéosurveillance et alarmes intrusion exigée (absente du profil)",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2600940_RC_commun_V2",
+      "page": 9,
+      "citation": "APSAD R82 / R81 pour la vidéosurveillance et les alarmes intrusion ou équivalent"
+     },
+     "sortie": "Exigence notée (2 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 2.412503818050027e-05
+    },
+    {
+     "n": 19,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Certifications ISO 9001 / 27001 ou équivalent exigées (absentes du profil)",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2600940_RC_commun_V2",
+      "page": 9,
+      "citation": "Certifications ISO 9001 / 27001 ou équivalent"
+     },
+     "sortie": "Exigence notée (3 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.2583041097968817e-05
+    },
+    {
+     "n": 20,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Chiffre d'affaires annuel minimal : lot 1 1,3 M€, lot 2 1,5 M€, 2,8 M€ pour les deux lots",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2600940_RC_commun_V2",
+      "page": 9,
+      "citation": "Chiffre d'affaires annuel minimal 1,5X volume prévisionnel par titulaire soit :  \n• lot 1 et 2 : 1,3M€ et 1,5M€  \n Candidat aux deux lots 2,8M€"
+     },
+     "sortie": "Exigence notée (4 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 2.6999972760677338e-05
+    },
+    {
+     "n": 21,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Preuve d'obtention des certifications exigée avant attribution, sinon candidat écarté (demande en cours acceptée à la candidature)",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2600940_Fichier_questions_réponses_V2",
+      "page": 1,
+      "citation": "Si l’ensemble des certifications demandées n’a pas été obtenu au stade de l’attribution, le candidat concerné se verra alors écarté."
+     },
+     "sortie": "Exigence notée (5 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 2.400000812485814e-05
+    },
+    {
+     "n": 22,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Assurance contre les risques professionnels à fournir (candidature)",
+      "type": "eliminatoire",
+      "eliminatoire": true,
+      "piece": "2600940_RC_commun_V2",
+      "page": 9,
+      "citation": "Assurance contre les risques professionnels"
+     },
+     "sortie": "Exigence notée (6 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.6000005416572094e-05
+    },
+    {
+     "n": 23,
+     "outil": "noter_exigence",
+     "entree": {
+      "texte": "Mémoire technique limité à 20 pages (sinon -5 points) ; note technique sous la moyenne éliminatoire",
+      "type": "technique",
+      "eliminatoire": true,
+      "piece": "2600940_RC_commun_V2",
+      "page": 13,
+      "citation": "NOTE ÉLIMINATOIRE : TOUTE OFFRE N’OBTENANT PAS LA MOYENNE SUR LA NOTE DU CRITÈRE VALEUR TECHNIQUE AVANT AJUSTEMENT SERA ÉLIMINÉE."
+     },
+     "sortie": "Exigence notée (7 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 1.2000033166259527e-05
+    },
+    {
+     "n": 24,
+     "outil": "noter_critere",
+     "entree": {
+      "texte": "Prix 60 % ; valeur technique 35 % (note éliminatoire sous la moyenne) ; valeur environnementale 5 %"
+     },
+     "sortie": "Critère noté (1 au total).",
+     "jetons_entree": 0,
+     "jetons_sortie": 0,
+     "jetons_cache_lus": 0,
+     "cout_usd": 0.0,
+     "duree_s": 8.124974556267262e-06
+    },
+    {
+     "n": 25,
+     "outil": "terminer",
+     "entree": {
+      "decision": "no-go",
+      "raisons": [
+       "Le RC (art. X, p. 9) exige trois certifications pour les lots 1 et 2. Ce sont Qualifelec CF2 ou CF3, APSAD R82/R81 (vidéosurveillance et alarmes intrusion) et ISO 9001/27001. Ce sont des conditions de participation éliminatoires.",
+       "Le profil de Volta Bièvre ne mentionne ni APSAD ni ISO 9001/27001. Il a Qualifelec CFA, qui n'est pas clairement équivalent à CF2/CF3. Le niveau est à confirmer, mais les deux autres certifications manquent de toute façon.",
+       "Le Q&R n°1 ne tolère que des certifications dont la demande est déjà déposée, avec preuve d'obtention avant l'attribution. Sinon le candidat est écarté. Rien n'indique que l'entreprise ait engagé ces démarches.",
+       "Le chiffre d'affaires de 3,2 M€ couvre le minimum exigé (1,3 M€ pour le lot 1, 1,5 M€ pour le lot 2, 2,8 M€ pour les deux). Les départements du profil couvrent tous les secteurs. Ces points ne compensent pas les certifications manquantes.",
+       "Les références de l'entreprise sont des chantiers de câblage et d'installation, pas de la maintenance multisites. L'accord-cadre peut aller jusqu'à 4,3 M€ HT par an pour le lot 1 et 5,1 M€ HT par an pour le lot 2, ce qui est lourd pour 25 salariés.",
+       "Date limite de remise : 16/12/2026 à 12h00, soit 40 jours après la date de référence. L'annonce indiquait 11h00, mais le RC modifié et le Q&R n°19 donnent 12h00. Aucune visite n'est requise. Le report de la date limite est confirmé par le Q&R n°19.",
+       "Si l'entreprise obtenait ou avait déjà APSAD et ISO, ou s'associait en groupement avec un partenaire certifié, la décision pourrait être revue. Une personne doit alors le vérifier avant le 07/12/2026, date limite des questions."
+      ]
+     },
+     "sortie": "Analyse terminée.",
+     "jetons_entree": 2823,
+     "jetons_sortie": 1017,
+     "jetons_cache_lus": 42482,
+     "cout_usd": 0.0214747,
+     "duree_s": 7.6396076250239275
+    }
+   ],
+   "memoire": null
+  }
+ }
+}

@@ -1,0 +1,9 @@
+# Lu par Streamlit depuis le dossier de lancement (racine du dépôt, en local comme sur Render).
+[client]
+# Pas de trace Python ni de message d'erreur brut dans la page publique.
+showErrorDetails = "none"
+# Pas de menu de développement (« Deploy », relancer…) pour les visiteurs.
+toolbarMode = "viewer"
+
+[browser]
+gatherUsageStats = false

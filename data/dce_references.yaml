@@ -1,0 +1,65 @@
+# Les 10 DCE du jeu d'évaluation (Task 12). Téléchargés par Michael le 30/11/2026 dans data/dce/<idweb>/ (ignoré par git).
+# Six du premier choix ; quatre secours choisis par Michael (« Prends des secours ») à la place de 26-107353 et 26-105969
+# (AWS : CAPTCHA) et de 26-113085 et 26-114175 (achatpublic : compte exigé).
+# Chaque archive a été ouverte et son règlement (ou son acte d'engagement) relu : objet et acheteur correspondent à l'annonce.
+# Le profil (data/profil.yaml) est figé à partir de ce jeu : son empreinte SHA-256 est dans config.EMPREINTE_PROFIL.
+- idweb: 26-107329
+  acheteur: Région Ile de France
+  objet: Maintenance obligatoire et nécessaire des équipements de Courant Faible dans les lycées régionaux - Accord-cadre passé pour le compte de la Centrale d’Achat Régionale
+  lien: https://marches.maximilien.fr/entreprise/consultation/948156?orgAcronyme=t5y
+  plateforme: Maximilien
+  date_parution: '2026-11-06'
+- idweb: 26-111809
+  acheteur: COMMUNE DE BEZONS
+  objet: 2619 - MAINTENANCE, EXTENSION ET MODERNISATION DU SYSTÈME DE VIDÉOPROTECTION DE LA COMMUNE DE BEZONS (95870)
+  lien: https://marches.maximilien.fr/entreprise/consultation/950233?orgAcronyme=z6n
+  plateforme: Maximilien
+  date_parution: '2026-11-19'
+- idweb: 26-109698
+  acheteur: Région Ile de France
+  objet: Travaux de rénovation cuisines et brasserie pédagogiques du lycée SANTOS DUMONT à Saint-Cloud (92)
+  lien: https://marches.maximilien.fr/entreprise/consultation/949899?orgAcronyme=t5y
+  plateforme: Maximilien
+  date_parution: '2026-11-12'
+- idweb: 26-113172
+  acheteur: REGION ILE DE FRANCE
+  objet: 'Marché de travaux : Rénovation du gymnase existant'
+  lien: https://marches.maximilien.fr/?page=Entreprise.EntrepriseAdvancedSearch&AllCons&id=950836&orgAcronyme=t5y
+  plateforme: Maximilien
+  date_parution: '2026-11-22'
+- idweb: 26-114381
+  acheteur: 95 CH
+  objet: 26NOVO25 CONSTRUCTION D’UNE CENTRALE DE GROUPES ELECTROGENES ET SECURISATION ELECTRIQUE DE L’HÔPITAL NOVO - SITE DE PONTOISE - RELANCE LOT ELECTRICITE
+  lien: https://www.marches-publics.gouv.fr/entreprise/consultation/3108977?orgAcronyme=x7c
+  plateforme: PLACE (État)
+  date_parution: '2026-11-26'
+- idweb: 26-112240
+  acheteur: BIJPAC
+  objet: Travaux d'amélioration de l'éclairage de la Grand Chambre de la Cour de Cassation
+  lien: https://www.marches-publics.gouv.fr/?page=Entreprise.EntrepriseAdvancedSearch&AllCons&id=3097412&orgAcronyme=d3f
+  plateforme: PLACE (État)
+  date_parution: '2026-11-19'
+- idweb: 26-107259
+  acheteur: Commune de Viry-Chatillon
+  objet: ENTRETIEN, MAINTENANCE, TRAVAUX ET GESTION DES INSTALLATIONS D’ÉCLAIRAGE SPORTIF EXTÉRIEUR DE LA VILLE DE VIRY-CHATILLON
+  lien: https://marches.maximilien.fr/entreprise/consultation/950217?orgAcronyme=a5g
+  plateforme: Maximilien
+  date_parution: '2026-11-05'
+- idweb: 26-113791
+  acheteur: Commune de Bezons
+  objet: Aménagement d'une sente piétonne et du square Albert 1er sur la commune de Bezons (95870).
+  lien: https://marches.maximilien.fr/?page=Entreprise.EntrepriseAdvancedSearch&AllCons&id=951309&orgAcronyme=z6n
+  plateforme: Maximilien
+  date_parution: '2026-11-24'
+- idweb: 26-114149
+  acheteur: Ministère de la Justice - DIPACOM
+  objet: Travaux de rénovation d'un des sanitaires publics (hommes / femmes) au Palais de Justice de Paris.
+  lien: https://www.marches-publics.gouv.fr/?page=Entreprise.EntrepriseAdvancedSearch&AllCons&id=3082739&orgAcronyme=d3f
+  plateforme: PLACE (État)
+  date_parution: '2026-11-24'
+- idweb: 26-110500
+  acheteur: Mobilier national – Manufactures nationales de Sèvres, des Gobelins, de Beauvais et de la Savonnerie
+  objet: Rénovation du bâtiment Chabrol - Manufacture des Gobelins
+  lien: https://www.marches-publics.gouv.fr/?page=Entreprise.EntrepriseAdvancedSearch&AllCons&id=3103917&orgAcronyme=f5j
+  plateforme: PLACE (État)
+  date_parution: '2026-11-13'
