@@ -15,7 +15,7 @@ Beaucoup de PME ne répondent jamais aux marchés publics. Surveiller les annonc
 
 **Rien n'est déposé ni envoyé** : l'assistant prépare, une personne relit et décide.
 
-Démo en ligne : LIEN_RENDER
+Démo en ligne : https://agent-appels-offres.onrender.com
 
 ![Démo : veille du jour, décision sur un dossier, comparaison agent / pipeline fixe, tableau de bord](docs/demo.gif)
 
